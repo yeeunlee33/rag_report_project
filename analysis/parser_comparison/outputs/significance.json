@@ -1,0 +1,42 @@
+{
+  "mcnemar_exact_two_sided": {
+    "pymupdf4llm vs docling": {
+      "only_a": 2,
+      "only_b": 42,
+      "p": 0.0
+    },
+    "pymupdf4llm vs upstage": {
+      "only_a": 0,
+      "only_b": 44,
+      "p": 0.0
+    },
+    "pymupdf4llm vs llamaparse": {
+      "only_a": 2,
+      "only_b": 41,
+      "p": 0.0
+    },
+    "docling vs upstage": {
+      "only_a": 1,
+      "only_b": 5,
+      "p": 0.2188
+    },
+    "docling vs llamaparse": {
+      "only_a": 10,
+      "only_b": 9,
+      "p": 1.0
+    },
+    "upstage vs llamaparse": {
+      "only_a": 9,
+      "only_b": 4,
+      "p": 0.2668
+    }
+  },
+  "bootstrap_first_place": {
+    "pymupdf4llm": 0.0,
+    "docling": 0.115,
+    "upstage": 0.667,
+    "llamaparse": 0.218
+  },
+  "n_boot": 10000,
+  "seed": 0
+}

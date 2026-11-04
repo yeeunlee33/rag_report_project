@@ -1,0 +1,189 @@
+[
+  {
+    "sample": 1,
+    "needle": "4,011",
+    "presence": {
+      "raw": false,
+      "html": false,
+      "headers": false,
+      "toc": false,
+      "captions_sources": false,
+      "financial_statements": false,
+      "tables_charts": false,
+      "disclaimers": false,
+      "page_numbers": false,
+      "markdown": false,
+      "final": false
+    }
+  },
+  {
+    "sample": 1,
+    "needle": "3,987",
+    "presence": {
+      "raw": false,
+      "html": false,
+      "headers": false,
+      "toc": false,
+      "captions_sources": false,
+      "financial_statements": false,
+      "tables_charts": false,
+      "disclaimers": false,
+      "page_numbers": false,
+      "markdown": false,
+      "final": false
+    }
+  },
+  {
+    "sample": 1,
+    "needle": "30-50K",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": true,
+      "tables_charts": true,
+      "disclaimers": true,
+      "page_numbers": true,
+      "markdown": true,
+      "final": true
+    }
+  },
+  {
+    "sample": 2,
+    "needle": "Lattice Semiconductor",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": false,
+      "tables_charts": false,
+      "disclaimers": false,
+      "page_numbers": false,
+      "markdown": false,
+      "final": false
+    }
+  },
+  {
+    "sample": 2,
+    "needle": "ZTE",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": true,
+      "tables_charts": true,
+      "disclaimers": true,
+      "page_numbers": true,
+      "markdown": true,
+      "final": true
+    }
+  },
+  {
+    "sample": 2,
+    "needle": "CFIUS",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": false,
+      "tables_charts": false,
+      "disclaimers": false,
+      "page_numbers": false,
+      "markdown": false,
+      "final": false
+    }
+  },
+  {
+    "sample": 3,
+    "needle": "6,271",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": true,
+      "tables_charts": true,
+      "disclaimers": true,
+      "page_numbers": true,
+      "markdown": true,
+      "final": true
+    }
+  },
+  {
+    "sample": 3,
+    "needle": "684MW",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": true,
+      "tables_charts": true,
+      "disclaimers": true,
+      "page_numbers": true,
+      "markdown": true,
+      "final": true
+    }
+  },
+  {
+    "sample": 3,
+    "needle": "것으로 보인다.",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": true,
+      "tables_charts": true,
+      "disclaimers": true,
+      "page_numbers": true,
+      "markdown": true,
+      "final": false
+    }
+  },
+  {
+    "sample": 4,
+    "needle": "Papua LNG",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": false,
+      "tables_charts": false,
+      "disclaimers": false,
+      "page_numbers": false,
+      "markdown": false,
+      "final": false
+    }
+  },
+  {
+    "sample": 4,
+    "needle": "Ksi Lisims",
+    "presence": {
+      "raw": true,
+      "html": true,
+      "headers": true,
+      "toc": true,
+      "captions_sources": true,
+      "financial_statements": false,
+      "tables_charts": false,
+      "disclaimers": false,
+      "page_numbers": false,
+      "markdown": false,
+      "final": false
+    }
+  }
+]

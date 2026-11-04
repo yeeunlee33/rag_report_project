@@ -1,0 +1,106 @@
+[
+  {
+    "id": "fixed_lng_table",
+    "filename": "260331_DS투자증권_조선_보냉재-LNG 시대의 교집합.pdf",
+    "firm": "DS투자증권",
+    "sector": "조선",
+    "page": 7,
+    "why": "한 셀에 뭉친 표 (LNG 계약 현황)"
+  },
+  {
+    "id": "packed_1",
+    "filename": "260420_iM증권_지주회사_지배구조 변화의 서막(주주총회 Review 및 향...pdf",
+    "firm": "iM증권",
+    "sector": "지주회사",
+    "page": 31,
+    "why": "한 셀에 뭉친 표 + 서술형 셀 (감사위원 경력)"
+  },
+  {
+    "id": "packed_2",
+    "filename": "260408_유진투자증권_건설_원전, 조연은 없다.pdf",
+    "firm": "유진투자증권",
+    "sector": "건설",
+    "page": 7,
+    "why": "간트 차트형 표 (원전 공사기간 막대)"
+  },
+  {
+    "id": "misaligned_1",
+    "filename": "260420_IBK투자증권_건설_HBM과 원전의 공통점.pdf",
+    "firm": "IBK투자증권",
+    "sector": "건설",
+    "page": 16,
+    "why": "병합 행 머리 Peer 비교표"
+  },
+  {
+    "id": "misaligned_2",
+    "filename": "260407_교보증권_자동차_2026년 4월 째 주 자동차_이차전지 Weekl.pdf",
+    "firm": "교보증권",
+    "sector": "자동차",
+    "page": 3,
+    "why": "밸류에이션 표 + 선 그래프 2개"
+  },
+  {
+    "id": "aligned_2",
+    "filename": "260406_키움증권_제약_제약_바이오_의료기기_ Kiwoom Healthcare 종...pdf",
+    "firm": "키움증권",
+    "sector": "제약",
+    "page": 1,
+    "why": "달력형 표 + 막대 그래프 + 신고가 표"
+  },
+  {
+    "id": "fixed_timeline_table",
+    "filename": "260330_유안타증권_반도체_Semicon China 2026_ 중국의 공급 병목과 한...pdf",
+    "firm": "유안타증권",
+    "sector": "반도체",
+    "page": 8,
+    "why": "정책 연혁 표 (서술형 셀)"
+  },
+  {
+    "id": "ok_2",
+    "filename": "260402_IBK투자증권_자동차_검색은 먼저 반등했고, 2차전지 주가는 아직 ...pdf",
+    "firm": "IBK투자증권",
+    "sector": "자동차",
+    "page": 2,
+    "why": "다단 머리행 표 + 데이터 라벨 막대 그래프"
+  },
+  {
+    "id": "fin_multiheader_3",
+    "filename": "260406_대신증권_자동차부품_자동차 1Q26 Preview _ 저점 매수 & 비중확대.pdf",
+    "firm": "대신증권",
+    "sector": "자동차부품",
+    "page": 30,
+    "why": "연도×분기 실적 추정표"
+  },
+  {
+    "id": "graph_1",
+    "filename": "260408_키움증권_증권_1Q26 Pre_ 모두 사이좋게 역대급 실적.pdf",
+    "firm": "키움증권",
+    "sector": "증권",
+    "page": 14,
+    "why": "추출 단계에서 표 숫자 전체 누락 (분기실적)"
+  },
+  {
+    "id": "graph_2",
+    "filename": "260331_하나증권_항공운송_전쟁 장기화 시나리오에서의 운송주 투자 전...pdf",
+    "firm": "하나증권",
+    "sector": "항공운송",
+    "page": 2,
+    "why": "데이터 라벨 막대 그래프 + 선 그래프"
+  },
+  {
+    "id": "fixed_graph_missing",
+    "filename": "260415_SK증권_반도체_NAND 공급 부족 심화, 우리도 증설이 필요해.pdf",
+    "firm": "SK증권",
+    "sector": "반도체",
+    "page": 2,
+    "why": "추출 누락 그래프 수치 (NAND)"
+  },
+  {
+    "id": "fixed_prose_numbers",
+    "filename": "260423_하나증권_조선_데이터센터향 중속엔진 공급계약 확인.pdf",
+    "firm": "하나증권",
+    "sector": "조선",
+    "page": 1,
+    "why": "본문 수치 (계약금액·용량)"
+  }
+]

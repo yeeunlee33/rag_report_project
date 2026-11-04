@@ -214,3 +214,15 @@ data/
 
 # Test files
 tests/
+
+# 파서 비교 실험용 별도 환경
+.venv-docling/
+
+# 분석 산출물 중 리포트 원문(페이지 PDF·이미지·전체 텍스트)과 대용량 파일은 올리지 않는다
+analysis/parser_comparison/sample_pdfs/
+analysis/parser_comparison/pages/
+analysis/parser_comparison/review/img/
+analysis/parser_comparison/outputs/*/
+analysis/preprocessing_audit/sample_*
+analysis/preprocessing_audit/preserve_comparison/blocks.jsonl
+analysis/preprocessing_audit/preserve_comparison/sample_*

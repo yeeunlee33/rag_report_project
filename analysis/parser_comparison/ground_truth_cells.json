@@ -1,0 +1,1296 @@
+{
+  "created": "2026-11-04T10:15:58.284Z",
+  "method": "셀 단위(행 이름, 열 이름, 값). 후보는 원문 이미지로 작성하고, 사람이 200dpi 원문 이미지와 텍스트 레이어 위치 표시로 판정. 파서 출력은 보지 않음.",
+  "pages": [
+    {
+      "id": "fixed_lng_table",
+      "filename": "260331_DS투자증권_조선_보냉재-LNG 시대의 교집합.pdf",
+      "page": 7,
+      "note": "",
+      "cells": [
+        {
+          "table": "주요 LNG 프로젝트별 계약 물량 현황",
+          "row": "Ksi Lisims (FLNG 1)",
+          "col": "국적",
+          "value": "캐나다",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "Ksi Lisims (FLNG 1)",
+            "col": "국적",
+            "value": "캐나다"
+          },
+          "note": ""
+        },
+        {
+          "table": "주요 LNG 프로젝트별 계약 물량 현황",
+          "row": "Papua LNG",
+          "col": "계약 용량(MPTA)",
+          "value": "3.2",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "Papua LNG",
+            "col": "계약 용량(MPTA)",
+            "value": "3.2"
+          },
+          "note": ""
+        },
+        {
+          "table": "주요 LNG 프로젝트별 계약 물량 현황",
+          "row": "Papua LNG",
+          "col": "계약율(%)",
+          "value": "57",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "Papua LNG",
+            "col": "계약율(%)",
+            "value": "57"
+          },
+          "note": ""
+        },
+        {
+          "table": "주요 LNG 프로젝트별 계약 물량 현황",
+          "row": "Abadi LNG",
+          "col": "계약 용량(MPTA)",
+          "value": "-",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "Abadi LNG",
+            "col": "계약 용량(MPTA)",
+            "value": "-"
+          },
+          "note": ""
+        },
+        {
+          "table": "주요 LNG 프로젝트별 계약 물량 현황",
+          "row": "Magnolia LNG Trains 1-4",
+          "col": "예상 FID 시점",
+          "value": "2028",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "Magnolia LNG Trains 1-4",
+            "col": "예상 FID 시점",
+            "value": "2028"
+          },
+          "note": ""
+        },
+        {
+          "table": "주요 LNG 프로젝트별 계약 물량 현황",
+          "row": "Port Fourchon LNG Phase 1",
+          "col": "최대 용량(MPTA)",
+          "value": "10.0",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "Port Fourchon LNG Phase 1",
+            "col": "최대 용량(MPTA)",
+            "value": "10.0"
+          },
+          "note": ""
+        },
+        {
+          "table": "주요 LNG 프로젝트별 계약 물량 현황",
+          "row": "Altamira Onshore - Fast LNG 2",
+          "col": "진행 단계",
+          "value": "U/C",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "Altamira Onshore - Fast LNG 2",
+            "col": "진행 단계",
+            "value": "U/C"
+          },
+          "note": ""
+        },
+        {
+          "table": "주요 LNG 프로젝트별 계약 물량 현황",
+          "row": "Alaska LNG",
+          "col": "계약 용량(MPTA)",
+          "value": "13.0",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "Alaska LNG",
+            "col": "계약 용량(MPTA)",
+            "value": "13.0"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "packed_1",
+      "filename": "260420_iM증권_지주회사_지배구조 변화의 서막(주주총회 Review 및 향...pdf",
+      "page": 31,
+      "note": "",
+      "cells": [
+        {
+          "table": "표28. 두산 감사위원회 위원 현황",
+          "row": "허경욱",
+          "col": "경력",
+          "value": "법무법인 태평양 고문 (2015~현재) 서울대 국제대학원 초빙교수 (2013~2017) 한국OECD대표부 특명전권대사(2010~2013) 기획재정부 제1차관(2009~2010)",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "허경욱",
+            "col": "경력",
+            "value": "법무법인 태평양 고문 (2015~현재) 서울대 국제대학원 초빙교수 (2013~2017) 한국OECD대표부 특명전권대사(2010~2013) 기획재정부 제1차관(2009~2010)"
+          },
+          "note": ""
+        },
+        {
+          "table": "표28. 두산 감사위원회 위원 현황",
+          "row": "허경욱",
+          "col": "회계·재무전문가 관련 > 해당 여부",
+          "value": "예",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "허경욱",
+            "col": "회계·재무전문가 관련 > 해당 여부",
+            "value": "예"
+          },
+          "note": ""
+        },
+        {
+          "table": "표28. 두산 감사위원회 위원 현황",
+          "row": "허경욱",
+          "col": "회계·재무전문가 관련 > 관련 경력",
+          "value": "기획재정부 제1차관 (2009~2010) 대통령실 국책과제 1비서관 (2008~2009) 기획재정부 국제금융차관보(2007) 기획예산처 산업재정심의관 (2004) IMF Senior Economist (2001~2004) 재정경제부 국제기구과 과장(1998) World Bank Young Professional (1988)",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "허경욱",
+            "col": "회계·재무전문가 관련 > 관련 경력",
+            "value": "기획재정부 제1차관 (2009~2010) 대통령실 국책과제 1비서관 (2008~2009) 기획재정부 국제금융차관보(2007) 기획예산처 산업재정심의관 (2004) IMF Senior Economist (2001~2004) 재정경제부 국제기구과 과장(1998) World Bank Young Professional (1988)"
+          },
+          "note": ""
+        },
+        {
+          "table": "표28. 두산 감사위원회 위원 현황",
+          "row": "윤웅걸",
+          "col": "경력",
+          "value": "법무법인 평산 대표변호사 (2019~현재) 전주지방검찰청장(2018~2019) 제주지방검찰청장(2017~2018) 대검찰청 기획조정부장(2015~2017)",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "윤웅걸",
+            "col": "경력",
+            "value": "법무법인 평산 대표변호사 (2019~현재) 전주지방검찰청장(2018~2019) 제주지방검찰청장(2017~2018) 대검찰청 기획조정부장(2015~2017)"
+          },
+          "note": ""
+        },
+        {
+          "table": "표28. 두산 감사위원회 위원 현황",
+          "row": "김혜성",
+          "col": "사외이사 여부",
+          "value": "예",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "김혜성",
+            "col": "사외이사 여부",
+            "value": "예"
+          },
+          "note": ""
+        },
+        {
+          "table": "표28. 두산 감사위원회 위원 현황",
+          "row": "박선현",
+          "col": "경력",
+          "value": "서울대학교 경영대학 교수(2014~현재) Northwestern University (Kellogg) 방문학자 (2019~2020) University of Southern California (USC) 조교수 (2012~2014) Daimler Chrysler 재무 관리자 (2003 ~ 2007)",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "박선현",
+            "col": "경력",
+            "value": "서울대학교 경영대학 교수(2014~현재) Northwestern University (Kellogg) 방문학자 (2019~2020) University of Southern California (USC) 조교수 (2012~2014) Daimler Chrysler 재무 관리자 (2003 ~ 2007)"
+          },
+          "note": ""
+        },
+        {
+          "table": "표29. 두산 감사위원회위원 선출기준 및 충족여부",
+          "row": "위원 중 1명 이상은 회계 또는 재무전문가",
+          "col": "선출기준의 충족여부",
+          "value": "충족(허경욱 위원)",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "위원 중 1명 이상은 회계 또는 재무전문가",
+            "col": "선출기준의 충족여부",
+            "value": "충족(허경욱 위원)"
+          },
+          "note": ""
+        },
+        {
+          "table": "표29. 두산 감사위원회위원 선출기준 및 충족여부",
+          "row": "위원 중 1명 이상은 회계 또는 재무전문가",
+          "col": "관련 법령 등",
+          "value": "상법 제542조의11 제2항",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "위원 중 1명 이상은 회계 또는 재무전문가",
+            "col": "관련 법령 등",
+            "value": "상법 제542조의11 제2항"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "packed_2",
+      "filename": "260408_유진투자증권_건설_원전, 조연은 없다.pdf",
+      "page": 7,
+      "note": "",
+      "cells": [
+        {
+          "table": "국내 건설사 대형원전 Track-Record",
+          "row": "고리 > #1,2",
+          "col": "공사기간",
+          "value": "1970~1983",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "고리 > #1,2",
+            "col": "공사기간",
+            "value": "1970~1983"
+          },
+          "note": ""
+        },
+        {
+          "table": "국내 건설사 대형원전 Track-Record",
+          "row": "고리 > #3,4",
+          "col": "시공 컨소시엄",
+          "value": "현대",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "고리 > #3,4",
+            "col": "시공 컨소시엄",
+            "value": "현대"
+          },
+          "note": ""
+        },
+        {
+          "table": "국내 건설사 대형원전 Track-Record",
+          "row": "한빛 > #5,6",
+          "col": "시공 컨소시엄",
+          "value": "현대(73%), DL(27%)",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "한빛 > #5,6",
+            "col": "시공 컨소시엄",
+            "value": "현대(73%), DL(27%)"
+          },
+          "note": ""
+        },
+        {
+          "table": "국내 건설사 대형원전 Track-Record",
+          "row": "한빛 > #5,6",
+          "col": "비고",
+          "value": "舊 영광 #5,6",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "한빛 > #5,6",
+            "col": "비고",
+            "value": "舊 영광 #5,6"
+          },
+          "note": ""
+        },
+        {
+          "table": "국내 건설사 대형원전 Track-Record",
+          "row": "새울 > #1,2",
+          "col": "비고",
+          "value": "舊 신고리 #3,4",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "새울 > #1,2",
+            "col": "비고",
+            "value": "舊 신고리 #3,4"
+          },
+          "note": ""
+        },
+        {
+          "table": "국내 건설사 대형원전 Track-Record",
+          "row": "신한울 > #3,4",
+          "col": "공사기간",
+          "value": "2024~",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "신한울 > #3,4",
+            "col": "공사기간",
+            "value": "2024~"
+          },
+          "note": ""
+        },
+        {
+          "table": "국내 건설사 대형원전 Track-Record",
+          "row": "체코 두코바니 > #1~2",
+          "col": "시공 컨소시엄",
+          "value": "대우(55%), 두산(45%)",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "체코 두코바니 > #1~2",
+            "col": "시공 컨소시엄",
+            "value": "대우(55%), 두산(45%)"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "misaligned_1",
+      "filename": "260420_IBK투자증권_건설_HBM과 원전의 공통점.pdf",
+      "page": 16,
+      "note": "",
+      "cells": [
+        {
+          "table": "표 3. 원전 EPC 글로벌 Peer 기업 비교",
+          "row": "현재주가 (원, $)",
+          "col": "삼성물산 (한국)",
+          "value": "301,500",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "현재주가 (원, $)",
+            "col": "삼성물산 (한국)",
+            "value": "301,500"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 3. 원전 EPC 글로벌 Peer 기업 비교",
+          "row": "시가총액 (M$)",
+          "col": "Vinci (프랑스)",
+          "value": "92,346",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "시가총액 (M$)",
+            "col": "Vinci (프랑스)",
+            "value": "92,346"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 3. 원전 EPC 글로벌 Peer 기업 비교",
+          "row": "주가수익율 (%) > 3M",
+          "col": "KBR (미국)",
+          "value": "-17.9",
+          "status": "ok",
+          "verdict": "corrected_after_review",
+          "original": {
+            "row": "주가수익률 (%) > 3M",
+            "col": "KBR (미국)",
+            "value": "-17.9"
+          },
+          "note": "검토 후 정정: 원문 표기는 '주가수 익율'(텍스트 레이어 확인). 초안 작성자 오기."
+        },
+        {
+          "table": "표 3. 원전 EPC 글로벌 Peer 기업 비교",
+          "row": "P/E (배) > 2025A",
+          "col": "대우건설 (한국)",
+          "value": "-",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "P/E (배) > 2025A",
+            "col": "대우건설 (한국)",
+            "value": "-"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 3. 원전 EPC 글로벌 Peer 기업 비교",
+          "row": "EV/EBITDA (배) > 2027E",
+          "col": "업계 평균",
+          "value": "9.8",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "EV/EBITDA (배) > 2027E",
+            "col": "업계 평균",
+            "value": "9.8"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 3. 원전 EPC 글로벌 Peer 기업 비교",
+          "row": "영업이익 성장률 (%) > 2026E",
+          "col": "Fluor (미국)",
+          "value": "250.1",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "영업이익 성장률 (%) > 2026E",
+            "col": "Fluor (미국)",
+            "value": "250.1"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 3. 원전 EPC 글로벌 Peer 기업 비교",
+          "row": "매출액성장률 (%) > 2025A",
+          "col": "현대건설 (한국)",
+          "value": "-4.9",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "매출액성장률 (%) > 2025A",
+            "col": "현대건설 (한국)",
+            "value": "-4.9"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "misaligned_2",
+      "filename": "260407_교보증권_자동차_2026년 4월 째 주 자동차_이차전지 Weekl.pdf",
+      "page": 3,
+      "note": "",
+      "cells": [
+        {
+          "table": "[도표 8] 글로벌 자동차 Valuation Table",
+          "row": "TOYOTA",
+          "col": "주가수익률(%) > 1W",
+          "value": "-0.2",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "TOYOTA",
+            "col": "주가수익률(%) > 1W",
+            "value": "-0.2"
+          },
+          "note": ""
+        },
+        {
+          "table": "[도표 8] 글로벌 자동차 Valuation Table",
+          "row": "TESLA",
+          "col": "시가총액 (백만달러)",
+          "value": "1,323,933",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "TESLA",
+            "col": "시가총액 (백만달러)",
+            "value": "1,323,933"
+          },
+          "note": ""
+        },
+        {
+          "table": "[도표 8] 글로벌 자동차 Valuation Table",
+          "row": "NISSAN",
+          "col": "P/E(x) > 2026E",
+          "value": "-",
+          "status": "drop",
+          "verdict": "drop",
+          "original": {
+            "row": "NISSAN",
+            "col": "P/E(x) > 2026E",
+            "value": "-"
+          },
+          "note": ""
+        },
+        {
+          "table": "[도표 8] 글로벌 자동차 Valuation Table",
+          "row": "GM",
+          "col": "종가 (달러)",
+          "value": "73.4",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "GM",
+            "col": "종가 (달러)",
+            "value": "73.4"
+          },
+          "note": ""
+        },
+        {
+          "table": "[도표 8] 글로벌 자동차 Valuation Table",
+          "row": "STELLANTIS",
+          "col": "주가수익률(%) > 6M",
+          "value": "-30.7",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "STELLANTIS",
+            "col": "주가수익률(%) > 6M",
+            "value": "-30.7"
+          },
+          "note": ""
+        },
+        {
+          "table": "[도표 8] 글로벌 자동차 Valuation Table",
+          "row": "BYD",
+          "col": "P/E(x) > 2025",
+          "value": "24.8",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "BYD",
+            "col": "P/E(x) > 2025",
+            "value": "24.8"
+          },
+          "note": ""
+        },
+        {
+          "table": "[도표 8] 글로벌 자동차 Valuation Table",
+          "row": "LI AUTO",
+          "col": "P/B(x) > 2026E",
+          "value": "2.4",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "LI AUTO",
+            "col": "P/B(x) > 2026E",
+            "value": "2.4"
+          },
+          "note": ""
+        },
+        {
+          "table": "[도표 8] 글로벌 자동차 Valuation Table",
+          "row": "AISIN",
+          "col": "EV/EBITDA(x) > 2025",
+          "value": "4.8",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "AISIN",
+            "col": "EV/EBITDA(x) > 2025",
+            "value": "4.8"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "aligned_2",
+      "filename": "260406_키움증권_제약_제약_바이오_의료기기_ Kiwoom Healthcare 종...pdf",
+      "page": 1,
+      "note": "",
+      "cells": [
+        {
+          "table": "지난 한 주간 52주 신고가/신저가 종목 > 신고가",
+          "row": "삼천당제약",
+          "col": "종가(원)",
+          "value": "648,000",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "삼천당제약",
+            "col": "종가(원)",
+            "value": "648,000"
+          },
+          "note": ""
+        },
+        {
+          "table": "지난 한 주간 52주 신고가/신저가 종목 > 신고가",
+          "row": "로킷헬스케어",
+          "col": "시가총액(억 원)",
+          "value": "22,349",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "로킷헬스케어",
+            "col": "시가총액(억 원)",
+            "value": "22,349"
+          },
+          "note": ""
+        },
+        {
+          "table": "지난 한 주간 52주 신고가/신저가 종목 > 신고가",
+          "row": "셀레믹스",
+          "col": "종가(원)",
+          "value": "12,850",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "셀레믹스",
+            "col": "종가(원)",
+            "value": "12,850"
+          },
+          "note": ""
+        },
+        {
+          "table": "지난 한 주간 52주 신고가/신저가 종목 > 신저가",
+          "row": "네이처셀",
+          "col": "시가총액(억 원)",
+          "value": "10,986",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "네이처셀",
+            "col": "시가총액(억 원)",
+            "value": "10,986"
+          },
+          "note": ""
+        },
+        {
+          "table": "지난 한 주간 52주 신고가/신저가 종목 > 신저가",
+          "row": "지아이이노베이션",
+          "col": "종가(원)",
+          "value": "12,530",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "지아이이노베이션",
+            "col": "종가(원)",
+            "value": "12,530"
+          },
+          "note": ""
+        },
+        {
+          "table": "지난 한 주간 52주 신고가/신저가 종목 > 신저가",
+          "row": "휴메딕스",
+          "col": "시가총액(억 원)",
+          "value": "3,655",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "휴메딕스",
+            "col": "시가총액(억 원)",
+            "value": "3,655"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "fixed_timeline_table",
+      "filename": "260330_유안타증권_반도체_Semicon China 2026_ 중국의 공급 병목과 한...pdf",
+      "page": 8,
+      "note": "",
+      "cells": [
+        {
+          "table": "표 1. 미국의 대중 반도체 제재 핵심 타임라인",
+          "row": "2017.9",
+          "col": "정책/조치",
+          "value": "Lattice Semiconductor 인수 불허",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2017.9",
+            "col": "정책/조치",
+            "value": "Lattice Semiconductor 인수 불허"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 미국의 대중 반도체 제재 핵심 타임라인",
+          "row": "2017.9",
+          "col": "핵심 내용",
+          "value": "CFIUS(미국 외국인 투자 위원회) 심사 및 행정명령에 따른 인수 차단. 군사적 활용 가능성 우려와 중국 자본의 미국 반도체 M&A 견제 시작",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2017.9",
+            "col": "핵심 내용",
+            "value": "CFIUS(미국 외국인 투자 위원회) 심사 및 행정명령에 따른 인수 차단. 군사적 활용 가능성 우려와 중국 자본의 미국 반도체 M&A 견제 시작"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 미국의 대중 반도체 제재 핵심 타임라인",
+          "row": "2018.1",
+          "col": "정책/조치",
+          "value": "푸젠진화(Fujian Jinhua) 제재",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2018.1",
+            "col": "정책/조치",
+            "value": "푸젠진화(Fujian Jinhua) 제재"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 미국의 대중 반도체 제재 핵심 타임라인",
+          "row": "2022.10",
+          "col": "핵심 내용",
+          "value": "14nm 로직, 18nm DRAM, 128단 NAND, AI GPU, EUV, EDA (Electronic Design Automation) 수출 금지. 미국인 엔지니어의 중국 fab 지원 제한. 첨단 반도체 개발 동결",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2022.10",
+            "col": "핵심 내용",
+            "value": "14nm 로직, 18nm DRAM, 128단 NAND, AI GPU, EUV, EDA (Electronic Design Automation) 수출 금지. 미국인 엔지니어의 중국 fab 지원 제한. 첨단 반도체 개발 동결"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 미국의 대중 반도체 제재 핵심 타임라인",
+          "row": "2025.7",
+          "col": "정책/조치",
+          "value": "EDA 규제 철회",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2025.7",
+            "col": "정책/조치",
+            "value": "EDA 규제 철회"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 미국의 대중 반도체 제재 핵심 타임라인",
+          "row": "2026.3",
+          "col": "정책/조치",
+          "value": "엔비디아, AMD AI 칩 수출 대상 허가제 도입 검토",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2026.3",
+            "col": "정책/조치",
+            "value": "엔비디아, AMD AI 칩 수출 대상 허가제 도입 검토"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "ok_2",
+      "filename": "260402_IBK투자증권_자동차_검색은 먼저 반등했고, 2차전지 주가는 아직 ...pdf",
+      "page": 2,
+      "note": "",
+      "cells": [
+        {
+          "table": "표 1. 글로벌 주요국 완성차, 전기차 판매량 및 전기차 침투율",
+          "row": "글로벌",
+          "col": "누적 완성차 판매량 > YTD(25.02)",
+          "value": "1,351",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "글로벌",
+            "col": "누적 완성차 판매량 > YTD(25.02)",
+            "value": "1,351"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 글로벌 주요국 완성차, 전기차 판매량 및 전기차 침투율",
+          "row": "중국",
+          "col": "누적 전기차 판매량(EV+PHEV) > YTD(26.02)",
+          "value": "160",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "중국",
+            "col": "누적 전기차 판매량(EV+PHEV) > YTD(26.02)",
+            "value": "160"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 글로벌 주요국 완성차, 전기차 판매량 및 전기차 침투율",
+          "row": "미국",
+          "col": "누적 전기차 판매량(EV+PHEV) > YoY(%)",
+          "value": "-33.5",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "미국",
+            "col": "누적 전기차 판매량(EV+PHEV) > YoY(%)",
+            "value": "-33.5"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 글로벌 주요국 완성차, 전기차 판매량 및 전기차 침투율",
+          "row": "캐나다",
+          "col": "누적 완성차 판매량 > YoY(%)",
+          "value": "-5.9",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "캐나다",
+            "col": "누적 완성차 판매량 > YoY(%)",
+            "value": "-5.9"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 글로벌 주요국 완성차, 전기차 판매량 및 전기차 침투율",
+          "row": "한국",
+          "col": "전기차 침투율 > YTD(26.02)",
+          "value": "18.2",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "한국",
+            "col": "전기차 침투율 > YTD(26.02)",
+            "value": "18.2"
+          },
+          "note": ""
+        },
+        {
+          "table": "표 1. 글로벌 주요국 완성차, 전기차 판매량 및 전기차 침투율",
+          "row": "일본",
+          "col": "전기차 침투율 > YoY(%p)",
+          "value": "0.8",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "일본",
+            "col": "전기차 침투율 > YoY(%p)",
+            "value": "0.8"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "fin_multiheader_3",
+      "filename": "260406_대신증권_자동차부품_자동차 1Q26 Preview _ 저점 매수 & 비중확대.pdf",
+      "page": 30,
+      "note": "",
+      "cells": [
+        {
+          "table": "그림 67. 현대차 실적 추정 및 주요 가정",
+          "row": "매출액",
+          "col": "1Q25",
+          "value": "44,408.0",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "매출액",
+            "col": "1Q25",
+            "value": "44,408.0"
+          },
+          "note": ""
+        },
+        {
+          "table": "그림 67. 현대차 실적 추정 및 주요 가정",
+          "row": "매출액 > 금융",
+          "col": "3Q26E",
+          "value": "8,075.9",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "매출액 > 금융",
+            "col": "3Q26E",
+            "value": "8,075.9"
+          },
+          "note": ""
+        },
+        {
+          "table": "그림 67. 현대차 실적 추정 및 주요 가정",
+          "row": "영업이익",
+          "col": "2027E",
+          "value": "12,871.5",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "영업이익",
+            "col": "2027E",
+            "value": "12,871.5"
+          },
+          "note": ""
+        },
+        {
+          "table": "그림 67. 현대차 실적 추정 및 주요 가정",
+          "row": "영업이익 > 자동차",
+          "col": "1Q25",
+          "value": "2,859.0",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "영업이익 > 자동차",
+            "col": "1Q25",
+            "value": "2,859.0"
+          },
+          "note": ""
+        },
+        {
+          "table": "그림 67. 현대차 실적 추정 및 주요 가정",
+          "row": "영업이익 > 기타 > OPM",
+          "col": "4Q25",
+          "value": "4.3%",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "영업이익 > 기타 > OPM",
+            "col": "4Q25",
+            "value": "4.3%"
+          },
+          "note": ""
+        },
+        {
+          "table": "그림 67. 현대차 실적 추정 및 주요 가정",
+          "row": "지배순이익",
+          "col": "2026E",
+          "value": "10,771.4",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "지배순이익",
+            "col": "2026E",
+            "value": "10,771.4"
+          },
+          "note": ""
+        },
+        {
+          "table": "그림 67. 현대차 실적 추정 및 주요 가정",
+          "row": "지배순이익 > QoQ",
+          "col": "1Q26E",
+          "value": "132.5%",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "지배순이익 > QoQ",
+            "col": "1Q26E",
+            "value": "132.5%"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "graph_1",
+      "filename": "260408_키움증권_증권_1Q26 Pre_ 모두 사이좋게 역대급 실적.pdf",
+      "page": 14,
+      "note": "",
+      "cells": [
+        {
+          "table": "NH투자증권 분기실적 추이 (십억원)",
+          "row": "순영업수익",
+          "col": "1Q25",
+          "value": "515.1",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "순영업수익",
+            "col": "1Q25",
+            "value": "515.1"
+          },
+          "note": ""
+        },
+        {
+          "table": "NH투자증권 분기실적 추이 (십억원)",
+          "row": "순영업수익 > 수수료손익 > 브로커리지",
+          "col": "1Q26E",
+          "value": "309.1",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "순영업수익 > 수수료손익 > 브로커리지",
+            "col": "1Q26E",
+            "value": "309.1"
+          },
+          "note": ""
+        },
+        {
+          "table": "NH투자증권 분기실적 추이 (십억원)",
+          "row": "순영업수익 > 운용 및 기타 > 충당금 등",
+          "col": "4Q25",
+          "value": "(32.1)",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "순영업수익 > 운용 및 기타 > 충당금 등",
+            "col": "4Q25",
+            "value": "(32.1)"
+          },
+          "note": ""
+        },
+        {
+          "table": "NH투자증권 분기실적 추이 (십억원)",
+          "row": "판관비 > 인건비",
+          "col": "2026E",
+          "value": "857.3",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "판관비 > 인건비",
+            "col": "2026E",
+            "value": "857.3"
+          },
+          "note": ""
+        },
+        {
+          "table": "NH투자증권 분기실적 추이 (십억원)",
+          "row": "영업이익",
+          "col": "2025",
+          "value": "1,274.2",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "영업이익",
+            "col": "2025",
+            "value": "1,274.2"
+          },
+          "note": ""
+        },
+        {
+          "table": "NH투자증권 분기실적 추이 (십억원)",
+          "row": "지배주주순이익",
+          "col": "4Q25E",
+          "value": "343.8",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "지배주주순이익",
+            "col": "4Q25E",
+            "value": "343.8"
+          },
+          "note": ""
+        },
+        {
+          "table": "NH투자증권 분기실적 추이 (십억원)",
+          "row": "지배주주순이익 > (YoY)",
+          "col": "2026E",
+          "value": "44%",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "지배주주순이익 > (YoY)",
+            "col": "2026E",
+            "value": "44%"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "graph_2",
+      "filename": "260331_하나증권_항공운송_전쟁 장기화 시나리오에서의 운송주 투자 전...pdf",
+      "page": 2,
+      "note": "",
+      "cells": [
+        {
+          "table": "도표 2. 2025년 주요 항공사 영업이익 (십억원)",
+          "row": "대한항공",
+          "col": "영업이익",
+          "value": "1,539",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "대한항공",
+            "col": "영업이익",
+            "value": "1,539"
+          },
+          "note": ""
+        },
+        {
+          "table": "도표 2. 2025년 주요 항공사 영업이익 (십억원)",
+          "row": "아시아나항공",
+          "col": "영업이익",
+          "value": "-342",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "아시아나항공",
+            "col": "영업이익",
+            "value": "-342"
+          },
+          "note": ""
+        },
+        {
+          "table": "도표 2. 2025년 주요 항공사 영업이익 (십억원)",
+          "row": "제주항공",
+          "col": "영업이익",
+          "value": "-112",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "제주항공",
+            "col": "영업이익",
+            "value": "-112"
+          },
+          "note": ""
+        },
+        {
+          "table": "도표 2. 2025년 주요 항공사 영업이익 (십억원)",
+          "row": "진에어",
+          "col": "영업이익",
+          "value": "-19",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "진에어",
+            "col": "영업이익",
+            "value": "-19"
+          },
+          "note": ""
+        },
+        {
+          "table": "도표 2. 2025년 주요 항공사 영업이익 (십억원)",
+          "row": "티웨이항공",
+          "col": "영업이익",
+          "value": "-265",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "티웨이항공",
+            "col": "영업이익",
+            "value": "-265"
+          },
+          "note": ""
+        },
+        {
+          "table": "도표 2. 2025년 주요 항공사 영업이익 (십억원)",
+          "row": "에어부산",
+          "col": "영업이익",
+          "value": "-5",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "에어부산",
+            "col": "영업이익",
+            "value": "-5"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "fixed_graph_missing",
+      "filename": "260415_SK증권_반도체_NAND 공급 부족 심화, 우리도 증설이 필요해.pdf",
+      "page": 2,
+      "note": "",
+      "cells": [
+        {
+          "table": "최근 3개년 NAND Wafer Input 추이 및 전망 (kpcs)",
+          "row": "2026F",
+          "col": "1Q",
+          "value": "4,011",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2026F",
+            "col": "1Q",
+            "value": "4,011"
+          },
+          "note": ""
+        },
+        {
+          "table": "최근 3개년 NAND Wafer Input 추이 및 전망 (kpcs)",
+          "row": "2026F",
+          "col": "4Q",
+          "value": "3,987",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2026F",
+            "col": "4Q",
+            "value": "3,987"
+          },
+          "note": ""
+        },
+        {
+          "table": "최근 3개년 NAND Wafer Input 추이 및 전망 (kpcs)",
+          "row": "2024",
+          "col": "3Q",
+          "value": "4,602",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2024",
+            "col": "3Q",
+            "value": "4,602"
+          },
+          "note": ""
+        },
+        {
+          "table": "최근 3개년 NAND Wafer Input 추이 및 전망 (kpcs)",
+          "row": "2025",
+          "col": "2Q",
+          "value": "4,014",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "2025",
+            "col": "2Q",
+            "value": "4,014"
+          },
+          "note": ""
+        }
+      ]
+    },
+    {
+      "id": "fixed_prose_numbers",
+      "filename": "260423_하나증권_조선_데이터센터향 중속엔진 공급계약 확인.pdf",
+      "page": 1,
+      "note": "",
+      "cells": [
+        {
+          "table": "본문",
+          "row": "HD현대중공업-Aperion Energy Group 엔진발전기 공급계약",
+          "col": "계약금액",
+          "value": "6,271억원",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "HD현대중공업-Aperion Energy Group 엔진발전기 공급계약",
+            "col": "계약금액",
+            "value": "6,271억원"
+          },
+          "note": ""
+        },
+        {
+          "table": "본문",
+          "row": "HD현대중공업-Aperion Energy Group 엔진발전기 공급계약",
+          "col": "계약 규모",
+          "value": "684MW",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "HD현대중공업-Aperion Energy Group 엔진발전기 공급계약",
+            "col": "계약 규모",
+            "value": "684MW"
+          },
+          "note": ""
+        },
+        {
+          "table": "본문",
+          "row": "HD현대중공업-Aperion Energy Group 엔진발전기 공급계약",
+          "col": "인도 시기",
+          "value": "2028년부터 2030년까지",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "HD현대중공업-Aperion Energy Group 엔진발전기 공급계약",
+            "col": "인도 시기",
+            "value": "2028년부터 2030년까지"
+          },
+          "note": ""
+        },
+        {
+          "table": "본문",
+          "row": "HD현대중공업-Aperion Energy Group 엔진발전기 공급계약",
+          "col": "계약단가",
+          "value": "MW당 9억원",
+          "status": "ok",
+          "verdict": "confirmed",
+          "original": {
+            "row": "HD현대중공업-Aperion Energy Group 엔진발전기 공급계약",
+            "col": "계약단가",
+            "value": "MW당 9억원"
+          },
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "post_review_corrections": [
+    {
+      "date": "2026-11-04",
+      "id": "misaligned_1",
+      "field": "row",
+      "from": "주가수익률 (%) > 3M",
+      "to": "주가수익율 (%) > 3M",
+      "reason": "초안 오기, PDF 텍스트 레이어로 확인"
+    }
+  ]
+}

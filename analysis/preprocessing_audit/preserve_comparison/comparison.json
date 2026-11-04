@@ -1,0 +1,8248 @@
+{
+  "reports": 407,
+  "input_sha256": {
+    "C:\\Users\\kelly\\working\\report_project\\data\\loader_metadata\\reports_cache.json": "ca6879ab906983afd1c60ce5af972fcef09a451c67194dd4ab73815e0c5082c5",
+    "C:\\Users\\kelly\\working\\report_project\\data\\clean_text\\clean_text.json": "7a5bb922e6eb3ed3bd62a78c3e835201c752c31dd58bb025eaef94d565382c91"
+  },
+  "baseline": "saved clean_text.json; current cleaner equivalence verified in prior audit",
+  "totals": {
+    "raw": {
+      "chars": 11229151,
+      "numeric_patterns": 748790,
+      "pipe_lines": 34632
+    },
+    "A": {
+      "chars": 2975400,
+      "numeric_patterns": 92988,
+      "pipe_lines": 0
+    },
+    "B": {
+      "chars": 9926666,
+      "numeric_patterns": 687313,
+      "pipe_lines": 32517
+    }
+  },
+  "block_types": {
+    "prose": 133027,
+    "table": 3023,
+    "visual_context": 3035,
+    "source_note": 7748
+  },
+  "cases": [
+    {
+      "sample": "sample_3",
+      "case": "본문 계약금액",
+      "anchors": [
+        "6,271"
+      ],
+      "raw": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "sample": "sample_3",
+      "case": "본문 공급용량",
+      "anchors": [
+        "684MW"
+      ],
+      "raw": true,
+      "A": true,
+      "B": true
+    },
+    {
+      "sample": "sample_3",
+      "case": "짧은 문장 끝",
+      "anchors": [
+        "것으로 보인다."
+      ],
+      "raw": true,
+      "A": false,
+      "B": true
+    },
+    {
+      "sample": "sample_4",
+      "case": "LNG 계약 행",
+      "anchors": [
+        "Papua LNG",
+        "2029 5.6 3.2 57"
+      ],
+      "raw": true,
+      "A": false,
+      "B": true
+    },
+    {
+      "sample": "sample_2",
+      "case": "정책 연혁 근거",
+      "anchors": [
+        "Lattice Semiconductor",
+        "CFIUS"
+      ],
+      "raw": true,
+      "A": false,
+      "B": true
+    },
+    {
+      "sample": "sample_1",
+      "case": "그래프 분기 수치",
+      "anchors": [
+        "4,011",
+        "3,987"
+      ],
+      "raw": false,
+      "A": false,
+      "B": false
+    },
+    {
+      "sample": "sample_1",
+      "case": "법적 고지 문구(잔존 시 잡음)",
+      "anchors": [
+        "본 보고서는 기관투자가"
+      ],
+      "raw": true,
+      "A": false,
+      "B": false
+    }
+  ],
+  "per_report": [
+    {
+      "filename": "260330_DS투자증권_자동차_지역별 정책 점검_ 한국판 IRA를 기다리며.pdf",
+      "raw": {
+        "chars": 94446,
+        "numeric_patterns": 5525,
+        "pipe_lines": 248
+      },
+      "A": {
+        "chars": 29992,
+        "numeric_patterns": 1017,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 92221,
+        "numeric_patterns": 5523,
+        "pipe_lines": 248
+      },
+      "unverified_tables": 32,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_DS투자증권_조선_보냉재-LNG 시대의 교집합.pdf",
+      "raw": {
+        "chars": 48271,
+        "numeric_patterns": 3252,
+        "pipe_lines": 75
+      },
+      "A": {
+        "chars": 16642,
+        "numeric_patterns": 532,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 46408,
+        "numeric_patterns": 3240,
+        "pipe_lines": 75
+      },
+      "unverified_tables": 14,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260401_DS투자증권_반도체_스팟 조정은 피크아웃과 무관.pdf",
+      "raw": {
+        "chars": 2259,
+        "numeric_patterns": 18,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1486,
+        "numeric_patterns": 12,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1574,
+        "numeric_patterns": 16,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_DS투자증권_기타_모두의 문제가 된 에너지, 패자는 없다.pdf",
+      "raw": {
+        "chars": 15379,
+        "numeric_patterns": 744,
+        "pipe_lines": 8
+      },
+      "A": {
+        "chars": 7010,
+        "numeric_patterns": 65,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 14421,
+        "numeric_patterns": 742,
+        "pipe_lines": 8
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260416_DS투자증권_반도체_낸(NAND)붐온.pdf",
+      "raw": {
+        "chars": 2392,
+        "numeric_patterns": 32,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1610,
+        "numeric_patterns": 26,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1707,
+        "numeric_patterns": 30,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_DS투자증권_음식료_우려 속 기회 찾기.pdf",
+      "raw": {
+        "chars": 49907,
+        "numeric_patterns": 4995,
+        "pipe_lines": 85
+      },
+      "A": {
+        "chars": 5891,
+        "numeric_patterns": 341,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 48572,
+        "numeric_patterns": 4993,
+        "pipe_lines": 85
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260422_DS투자증권_기타_축적된상승근거들의가시화.pdf",
+      "raw": {
+        "chars": 4012,
+        "numeric_patterns": 115,
+        "pipe_lines": 12
+      },
+      "A": {
+        "chars": 1445,
+        "numeric_patterns": 21,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3264,
+        "numeric_patterns": 113,
+        "pipe_lines": 12
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7241,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6947,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260324_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7255,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6961,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260324_IBK투자증권_자동차_현대차, 날개를 달다!.pdf",
+      "raw": {
+        "chars": 85420,
+        "numeric_patterns": 5104,
+        "pipe_lines": 279
+      },
+      "A": {
+        "chars": 101,
+        "numeric_patterns": 10,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 80475,
+        "numeric_patterns": 4937,
+        "pipe_lines": 269
+      },
+      "unverified_tables": 24,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260325_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7257,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6963,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260325_IBK투자증권_제약_커지는 아토피 치료제 시장, 기회는 열려 있...pdf",
+      "raw": {
+        "chars": 3083,
+        "numeric_patterns": 95,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1521,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2335,
+        "numeric_patterns": 69,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7138,
+        "numeric_patterns": 592,
+        "pipe_lines": 61
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6841,
+        "numeric_patterns": 592,
+        "pipe_lines": 61
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_IBK투자증권_석유화학_[IBK 소재 In-Depth] 범용을 넘어서_ 구조적 ...pdf",
+      "raw": {
+        "chars": 36899,
+        "numeric_patterns": 2577,
+        "pipe_lines": 12
+      },
+      "A": {
+        "chars": 22141,
+        "numeric_patterns": 563,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 35172,
+        "numeric_patterns": 2543,
+        "pipe_lines": 12
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_IBK투자증권_자동차_[Europe Tracker] 유럽 자동차 2월_ 급격한 ...pdf",
+      "raw": {
+        "chars": 24604,
+        "numeric_patterns": 2623,
+        "pipe_lines": 67
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 24067,
+        "numeric_patterns": 2622,
+        "pipe_lines": 67
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_IBK투자증권_IT_[IBKS NVIDIA GTC 참관기] 전쟁과 유가의 무...pdf",
+      "raw": {
+        "chars": 26198,
+        "numeric_patterns": 311,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 20041,
+        "numeric_patterns": 188,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 24859,
+        "numeric_patterns": 304,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7264,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6970,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7272,
+        "numeric_patterns": 594,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6978,
+        "numeric_patterns": 594,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_IBK투자증권_바이오_바이오시밀러 규제 완화의 낙수효과.pdf",
+      "raw": {
+        "chars": 2157,
+        "numeric_patterns": 30,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1382,
+        "numeric_patterns": 22,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1803,
+        "numeric_patterns": 28,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260401_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7232,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6938,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7222,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6928,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_IBK투자증권_자동차_검색은 먼저 반등했고, 2차전지 주가는 아직 ...pdf",
+      "raw": {
+        "chars": 5773,
+        "numeric_patterns": 475,
+        "pipe_lines": 73
+      },
+      "A": {
+        "chars": 1502,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5387,
+        "numeric_patterns": 474,
+        "pipe_lines": 73
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7240,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6946,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_IBK투자증권_자동차_[IBKS Monthly] 자동차_2차전지.pdf",
+      "raw": {
+        "chars": 48120,
+        "numeric_patterns": 4375,
+        "pipe_lines": 123
+      },
+      "A": {
+        "chars": 5628,
+        "numeric_patterns": 327,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 46613,
+        "numeric_patterns": 4374,
+        "pipe_lines": 123
+      },
+      "unverified_tables": 17,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7232,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6938,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260407_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7231,
+        "numeric_patterns": 594,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6937,
+        "numeric_patterns": 594,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_IBK투자증권_IT_[IBKS Memory Dynamics] 아직도 메모리가 부...pdf",
+      "raw": {
+        "chars": 21766,
+        "numeric_patterns": 1181,
+        "pipe_lines": 28
+      },
+      "A": {
+        "chars": 10532,
+        "numeric_patterns": 183,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20523,
+        "numeric_patterns": 1170,
+        "pipe_lines": 28
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7227,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6933,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_IBK투자증권_에너지_원유 다음은 알루미늄, 호르무즈 위기의 비철...pdf",
+      "raw": {
+        "chars": 1744,
+        "numeric_patterns": 20,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 987,
+        "numeric_patterns": 11,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1417,
+        "numeric_patterns": 19,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260409_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7205,
+        "numeric_patterns": 594,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6911,
+        "numeric_patterns": 594,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7197,
+        "numeric_patterns": 589,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6903,
+        "numeric_patterns": 589,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7218,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6924,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260414_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7191,
+        "numeric_patterns": 591,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6897,
+        "numeric_patterns": 591,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260415_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7178,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6884,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260416_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7170,
+        "numeric_patterns": 591,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6876,
+        "numeric_patterns": 591,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7169,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6875,
+        "numeric_patterns": 593,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_IBK투자증권_건설_HBM과 원전의 공통점.pdf",
+      "raw": {
+        "chars": 59448,
+        "numeric_patterns": 5144,
+        "pipe_lines": 140
+      },
+      "A": {
+        "chars": 17867,
+        "numeric_patterns": 645,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 55007,
+        "numeric_patterns": 4951,
+        "pipe_lines": 130
+      },
+      "unverified_tables": 14,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7192,
+        "numeric_patterns": 594,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6898,
+        "numeric_patterns": 594,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260421_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7179,
+        "numeric_patterns": 591,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6885,
+        "numeric_patterns": 591,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260422_IBK투자증권_게임_[IBKS Daily] 인터넷_게임.pdf",
+      "raw": {
+        "chars": 7187,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 38,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6893,
+        "numeric_patterns": 592,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_iM증권_건설_강력한 내러티브로 건설주 주가 랠리 발생.pdf",
+      "raw": {
+        "chars": 5551,
+        "numeric_patterns": 195,
+        "pipe_lines": 47
+      },
+      "A": {
+        "chars": 2406,
+        "numeric_patterns": 75,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4658,
+        "numeric_patterns": 181,
+        "pipe_lines": 47
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_iM증권_석유화학_기름뿜뿜 Weekly_ 중동 LNG 타격 최대 수혜자...pdf",
+      "raw": {
+        "chars": 26991,
+        "numeric_patterns": 2127,
+        "pipe_lines": 47
+      },
+      "A": {
+        "chars": 3474,
+        "numeric_patterns": 51,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 25509,
+        "numeric_patterns": 2127,
+        "pipe_lines": 47
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_iM증권_철강금속_Steel Weekly (3월 3주차).pdf",
+      "raw": {
+        "chars": 14673,
+        "numeric_patterns": 1166,
+        "pipe_lines": 25
+      },
+      "A": {
+        "chars": 3656,
+        "numeric_patterns": 170,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 14188,
+        "numeric_patterns": 1166,
+        "pipe_lines": 25
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260324_iM증권_기타_코스닥 액티브 ETF 영향권에 놓인 국내 로보...pdf",
+      "raw": {
+        "chars": 9646,
+        "numeric_patterns": 361,
+        "pipe_lines": 20
+      },
+      "A": {
+        "chars": 4537,
+        "numeric_patterns": 66,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 8679,
+        "numeric_patterns": 347,
+        "pipe_lines": 20
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260325_iM증권_에너지_iM Your Energy_ 트럼프의 이례적인 Total 해...pdf",
+      "raw": {
+        "chars": 13217,
+        "numeric_patterns": 1012,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 2868,
+        "numeric_patterns": 48,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13191,
+        "numeric_patterns": 1012,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260326_iM증권_전기전자_브로드컴, PCB를 병목으로 지목하다.pdf",
+      "raw": {
+        "chars": 4282,
+        "numeric_patterns": 93,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2470,
+        "numeric_patterns": 37,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3359,
+        "numeric_patterns": 79,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_iM증권_제약_한국투자공사(KIC)의 전략적 투자 시사점.pdf",
+      "raw": {
+        "chars": 5747,
+        "numeric_patterns": 142,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 3807,
+        "numeric_patterns": 57,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4824,
+        "numeric_patterns": 128,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_iM증권_기타_한화솔루션 2.4조원 규모 유상증자 Comment.pdf",
+      "raw": {
+        "chars": 5932,
+        "numeric_patterns": 267,
+        "pipe_lines": 15
+      },
+      "A": {
+        "chars": 2485,
+        "numeric_patterns": 54,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5029,
+        "numeric_patterns": 253,
+        "pipe_lines": 15
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_iM증권_반도체_Google Turboquant의 영향.pdf",
+      "raw": {
+        "chars": 2756,
+        "numeric_patterns": 34,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1978,
+        "numeric_patterns": 18,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1925,
+        "numeric_patterns": 20,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_iM증권_자동차_Honda-Sony AFEELA 프로젝트 중단 코멘트.pdf",
+      "raw": {
+        "chars": 3951,
+        "numeric_patterns": 68,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2770,
+        "numeric_patterns": 37,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3062,
+        "numeric_patterns": 54,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_iM증권_제약_아블라야(Avlayah) FDA 허가 코멘트.pdf",
+      "raw": {
+        "chars": 6121,
+        "numeric_patterns": 97,
+        "pipe_lines": 5
+      },
+      "A": {
+        "chars": 3920,
+        "numeric_patterns": 46,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5245,
+        "numeric_patterns": 83,
+        "pipe_lines": 5
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_iM증권_석유화학_기름뿜뿜 Weekly_ 선택과 집중 전략으로 생각...pdf",
+      "raw": {
+        "chars": 26914,
+        "numeric_patterns": 2141,
+        "pipe_lines": 47
+      },
+      "A": {
+        "chars": 1970,
+        "numeric_patterns": 62,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 25418,
+        "numeric_patterns": 2141,
+        "pipe_lines": 47
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_iM증권_철강금속_Steel Weekly (3월 4주차).pdf",
+      "raw": {
+        "chars": 14530,
+        "numeric_patterns": 1158,
+        "pipe_lines": 25
+      },
+      "A": {
+        "chars": 3588,
+        "numeric_patterns": 160,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 14051,
+        "numeric_patterns": 1158,
+        "pipe_lines": 25
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260401_iM증권_반도체_[月刊 반도체 4월] 스태그플레이션 우려 Vs ...pdf",
+      "raw": {
+        "chars": 68477,
+        "numeric_patterns": 4165,
+        "pipe_lines": 91
+      },
+      "A": {
+        "chars": 29962,
+        "numeric_patterns": 745,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 57458,
+        "numeric_patterns": 3280,
+        "pipe_lines": 85
+      },
+      "unverified_tables": 10,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_iM증권_기타_4월 Monthly 에너자이저.pdf",
+      "raw": {
+        "chars": 39568,
+        "numeric_patterns": 2334,
+        "pipe_lines": 92
+      },
+      "A": {
+        "chars": 8473,
+        "numeric_patterns": 141,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 37859,
+        "numeric_patterns": 2334,
+        "pipe_lines": 92
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260402_iM증권_에너지_iM Your Energy_ 종전 이후 원전_재생에너지 ...pdf",
+      "raw": {
+        "chars": 13261,
+        "numeric_patterns": 953,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 3035,
+        "numeric_patterns": 39,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13241,
+        "numeric_patterns": 953,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_iM증권_석유화학_기름뿜뿜 Weekly_ 종전 되더라도 이전의 50~6...pdf",
+      "raw": {
+        "chars": 26398,
+        "numeric_patterns": 2128,
+        "pipe_lines": 47
+      },
+      "A": {
+        "chars": 2971,
+        "numeric_patterns": 61,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 25061,
+        "numeric_patterns": 2128,
+        "pipe_lines": 47
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_iM증권_철강금속_Steel Weekly (4월 1주차).pdf",
+      "raw": {
+        "chars": 14591,
+        "numeric_patterns": 1144,
+        "pipe_lines": 25
+      },
+      "A": {
+        "chars": 3686,
+        "numeric_patterns": 148,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 14114,
+        "numeric_patterns": 1144,
+        "pipe_lines": 25
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260410_iM증권_에너지_iM Your Energy_ 종전 이후에도 하늘의 별 따...pdf",
+      "raw": {
+        "chars": 12539,
+        "numeric_patterns": 944,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 2288,
+        "numeric_patterns": 31,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 12508,
+        "numeric_patterns": 944,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_iM증권_석유화학_[정유_화학] 기름뿜뿜 Weekly_ 설비 타격 + ...pdf",
+      "raw": {
+        "chars": 26709,
+        "numeric_patterns": 2107,
+        "pipe_lines": 47
+      },
+      "A": {
+        "chars": 3091,
+        "numeric_patterns": 52,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 25384,
+        "numeric_patterns": 2107,
+        "pipe_lines": 47
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_iM증권_철강금속_Steel Weekly (4월 2주차).pdf",
+      "raw": {
+        "chars": 14427,
+        "numeric_patterns": 1155,
+        "pipe_lines": 25
+      },
+      "A": {
+        "chars": 3575,
+        "numeric_patterns": 164,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13952,
+        "numeric_patterns": 1155,
+        "pipe_lines": 25
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_iM증권_조선_HD현대그룹_ 사이클 변화에도 견고할 조선업...pdf",
+      "raw": {
+        "chars": 14220,
+        "numeric_patterns": 225,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 10649,
+        "numeric_patterns": 120,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13078,
+        "numeric_patterns": 205,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260415_iM증권_건설_에너지 자립_ 어느때 보다 강력한 내러티브.pdf",
+      "raw": {
+        "chars": 78425,
+        "numeric_patterns": 6243,
+        "pipe_lines": 345
+      },
+      "A": {
+        "chars": 12301,
+        "numeric_patterns": 340,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 32237,
+        "numeric_patterns": 2029,
+        "pipe_lines": 152
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260415_iM증권_전기전자_MLCC 산업, 앞으로 어떤 일이 벌어지게 될까_...pdf",
+      "raw": {
+        "chars": 8239,
+        "numeric_patterns": 418,
+        "pipe_lines": 12
+      },
+      "A": {
+        "chars": 2863,
+        "numeric_patterns": 56,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7211,
+        "numeric_patterns": 404,
+        "pipe_lines": 12
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260416_iM증권_자동차_전쟁 후의 자동차 산업을 가늠해보자.pdf",
+      "raw": {
+        "chars": 61791,
+        "numeric_patterns": 3618,
+        "pipe_lines": 23
+      },
+      "A": {
+        "chars": 29927,
+        "numeric_patterns": 570,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 38885,
+        "numeric_patterns": 1721,
+        "pipe_lines": 11
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_iM증권_철강금속_제한적 반등 국면.pdf",
+      "raw": {
+        "chars": 31291,
+        "numeric_patterns": 2893,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 8996,
+        "numeric_patterns": 434,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4954,
+        "numeric_patterns": 504,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_iM증권_석유화학_기름뿜뿜 Weekly_ 현 고유가에도 과거와는 사...pdf",
+      "raw": {
+        "chars": 27264,
+        "numeric_patterns": 2156,
+        "pipe_lines": 51
+      },
+      "A": {
+        "chars": 3043,
+        "numeric_patterns": 55,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 25906,
+        "numeric_patterns": 2156,
+        "pipe_lines": 51
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_iM증권_지주회사_지배구조 변화의 서막(주주총회 Review 및 향...pdf",
+      "raw": {
+        "chars": 55664,
+        "numeric_patterns": 942,
+        "pipe_lines": 61
+      },
+      "A": {
+        "chars": 41717,
+        "numeric_patterns": 576,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 53395,
+        "numeric_patterns": 928,
+        "pipe_lines": 61
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_iM증권_철강금속_Steel Weekly (4월 3주차).pdf",
+      "raw": {
+        "chars": 13804,
+        "numeric_patterns": 1069,
+        "pipe_lines": 25
+      },
+      "A": {
+        "chars": 3283,
+        "numeric_patterns": 146,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13358,
+        "numeric_patterns": 1069,
+        "pipe_lines": 25
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260421_iM증권_금융_Financial_ Capital, Risk and Return.pdf",
+      "raw": {
+        "chars": 351661,
+        "numeric_patterns": 23978,
+        "pipe_lines": 1065
+      },
+      "A": {
+        "chars": 50888,
+        "numeric_patterns": 802,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 122048,
+        "numeric_patterns": 6850,
+        "pipe_lines": 345
+      },
+      "unverified_tables": 38,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260421_iM증권_석유화학_정유화학 Weekly - 호르무즈 해협 원복에는 ...pdf",
+      "raw": {
+        "chars": 11322,
+        "numeric_patterns": 939,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 2280,
+        "numeric_patterns": 72,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10072,
+        "numeric_patterns": 936,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260421_iM증권_전기전자_패키지기판과 MLCC, 2027년이 보이고 2030년...pdf",
+      "raw": {
+        "chars": 52054,
+        "numeric_patterns": 4380,
+        "pipe_lines": 79
+      },
+      "A": {
+        "chars": 14561,
+        "numeric_patterns": 428,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 25773,
+        "numeric_patterns": 1837,
+        "pipe_lines": 60
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_SK증권_기타_GTC 2026 톺아보기.pdf",
+      "raw": {
+        "chars": 189,
+        "numeric_patterns": 8,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 117,
+        "numeric_patterns": 3,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 179,
+        "numeric_patterns": 8,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_SK증권_제약_Weekly Bio Insight.pdf",
+      "raw": {
+        "chars": 21523,
+        "numeric_patterns": 1448,
+        "pipe_lines": 274
+      },
+      "A": {
+        "chars": 5735,
+        "numeric_patterns": 163,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 21399,
+        "numeric_patterns": 1448,
+        "pipe_lines": 274
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_SK증권_조선_한수위_ 글로벌 지정학 리스크 및 해군 현대...pdf",
+      "raw": {
+        "chars": 19380,
+        "numeric_patterns": 835,
+        "pipe_lines": 112
+      },
+      "A": {
+        "chars": 2865,
+        "numeric_patterns": 60,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 18817,
+        "numeric_patterns": 835,
+        "pipe_lines": 112
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_SK증권_기타_박제민의 QnA.I (3월 4주차).pdf",
+      "raw": {
+        "chars": 5604,
+        "numeric_patterns": 64,
+        "pipe_lines": 24
+      },
+      "A": {
+        "chars": 3015,
+        "numeric_patterns": 17,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5572,
+        "numeric_patterns": 64,
+        "pipe_lines": 24
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260325_SK증권_화장품_Weekly Amazon Beauty Check.pdf",
+      "raw": {
+        "chars": 7843,
+        "numeric_patterns": 502,
+        "pipe_lines": 96
+      },
+      "A": {
+        "chars": 2454,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7590,
+        "numeric_patterns": 502,
+        "pipe_lines": 96
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_SK증권_제약_Weekly Bio Insight.pdf",
+      "raw": {
+        "chars": 22372,
+        "numeric_patterns": 1468,
+        "pipe_lines": 272
+      },
+      "A": {
+        "chars": 6506,
+        "numeric_patterns": 184,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 22253,
+        "numeric_patterns": 1468,
+        "pipe_lines": 272
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_SK증권_조선_한수위_ 미 해군, 중형 무인수상정(MUSV) 양...pdf",
+      "raw": {
+        "chars": 15032,
+        "numeric_patterns": 598,
+        "pipe_lines": 75
+      },
+      "A": {
+        "chars": 3412,
+        "numeric_patterns": 79,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 14554,
+        "numeric_patterns": 598,
+        "pipe_lines": 75
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260401_SK증권_기타_박제민의 QnA.I (4월 1주차).pdf",
+      "raw": {
+        "chars": 5875,
+        "numeric_patterns": 122,
+        "pipe_lines": 24
+      },
+      "A": {
+        "chars": 3288,
+        "numeric_patterns": 76,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5833,
+        "numeric_patterns": 122,
+        "pipe_lines": 24
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260401_SK증권_반도체_물러설 수 없는 주가.pdf",
+      "raw": {
+        "chars": 2931,
+        "numeric_patterns": 122,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1629,
+        "numeric_patterns": 11,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2425,
+        "numeric_patterns": 108,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260401_SK증권_화장품_Weekly Amazon Beauty Check.pdf",
+      "raw": {
+        "chars": 7997,
+        "numeric_patterns": 509,
+        "pipe_lines": 96
+      },
+      "A": {
+        "chars": 2458,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7750,
+        "numeric_patterns": 509,
+        "pipe_lines": 96
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_SK증권_자동차_현대차그룹 3월 판매_ 미국 시장 침체 속 MS ...pdf",
+      "raw": {
+        "chars": 8760,
+        "numeric_patterns": 870,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 3902,
+        "numeric_patterns": 297,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7923,
+        "numeric_patterns": 856,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_SK증권_증권_3월 거래대금 지표_ 흔들린 증시, 버틴 거래...pdf",
+      "raw": {
+        "chars": 4850,
+        "numeric_patterns": 313,
+        "pipe_lines": 6
+      },
+      "A": {
+        "chars": 2212,
+        "numeric_patterns": 74,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4195,
+        "numeric_patterns": 299,
+        "pipe_lines": 6
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_SK증권_기타_ESG 스냅샷 - 3월 자사주 소각 공시 금액 15....pdf",
+      "raw": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_SK증권_제약_제약_바이오 _ Weekly Bio Insight.pdf",
+      "raw": {
+        "chars": 22497,
+        "numeric_patterns": 1463,
+        "pipe_lines": 272
+      },
+      "A": {
+        "chars": 6865,
+        "numeric_patterns": 185,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 22383,
+        "numeric_patterns": 1463,
+        "pipe_lines": 272
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260407_SK증권_기타_전쟁의 시대_ 해답은 K-방산.pdf",
+      "raw": {
+        "chars": 134780,
+        "numeric_patterns": 5228,
+        "pipe_lines": 519
+      },
+      "A": {
+        "chars": 1710,
+        "numeric_patterns": 23,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1992,
+        "numeric_patterns": 53,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_SK증권_반도체_재평가의 목전에서.pdf",
+      "raw": {
+        "chars": 10141,
+        "numeric_patterns": 1067,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 6190,
+        "numeric_patterns": 815,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9482,
+        "numeric_patterns": 1053,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_SK증권_화장품_Weekly Amazon Beauty Check.pdf",
+      "raw": {
+        "chars": 8019,
+        "numeric_patterns": 508,
+        "pipe_lines": 96
+      },
+      "A": {
+        "chars": 2456,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7768,
+        "numeric_patterns": 508,
+        "pipe_lines": 96
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_SK증권_기타_232조 관세 변화 분석, 초고압변압기가 수혜.pdf",
+      "raw": {
+        "chars": 16137,
+        "numeric_patterns": 485,
+        "pipe_lines": 69
+      },
+      "A": {
+        "chars": 8991,
+        "numeric_patterns": 241,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 15525,
+        "numeric_patterns": 471,
+        "pipe_lines": 69
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_SK증권_자동차_기아 CID 2026_ 자율주행·SDV 기반 미래 생...pdf",
+      "raw": {
+        "chars": 8656,
+        "numeric_patterns": 204,
+        "pipe_lines": 8
+      },
+      "A": {
+        "chars": 6283,
+        "numeric_patterns": 127,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7918,
+        "numeric_patterns": 190,
+        "pipe_lines": 8
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_SK증권_제약_제약_바이오 _ Weekly Bio Insight.pdf",
+      "raw": {
+        "chars": 21832,
+        "numeric_patterns": 1415,
+        "pipe_lines": 272
+      },
+      "A": {
+        "chars": 6288,
+        "numeric_patterns": 155,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 21727,
+        "numeric_patterns": 1415,
+        "pipe_lines": 272
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_SK증권_조선_한수위_ LNGC 수주물량 걱정 없고, 기대하는 ...pdf",
+      "raw": {
+        "chars": 14351,
+        "numeric_patterns": 681,
+        "pipe_lines": 72
+      },
+      "A": {
+        "chars": 3542,
+        "numeric_patterns": 102,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13801,
+        "numeric_patterns": 681,
+        "pipe_lines": 72
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260415_SK증권_기타_박제민의 QnA.I (4월 3주차).pdf",
+      "raw": {
+        "chars": 7353,
+        "numeric_patterns": 137,
+        "pipe_lines": 24
+      },
+      "A": {
+        "chars": 4642,
+        "numeric_patterns": 91,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7310,
+        "numeric_patterns": 137,
+        "pipe_lines": 24
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260415_SK증권_반도체_NAND 공급 부족 심화, 우리도 증설이 필요해.pdf",
+      "raw": {
+        "chars": 1872,
+        "numeric_patterns": 36,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1304,
+        "numeric_patterns": 21,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1420,
+        "numeric_patterns": 22,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260415_SK증권_화장품_Weekly Amazon Beauty Check.pdf",
+      "raw": {
+        "chars": 7973,
+        "numeric_patterns": 498,
+        "pipe_lines": 96
+      },
+      "A": {
+        "chars": 2466,
+        "numeric_patterns": 40,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7719,
+        "numeric_patterns": 498,
+        "pipe_lines": 96
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260416_SK증권_건설_애플이 2027년에도 아이폰 생산량을 늘린다면...pdf",
+      "raw": {
+        "chars": 1727,
+        "numeric_patterns": 66,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 966,
+        "numeric_patterns": 18,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1246,
+        "numeric_patterns": 52,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_SK증권_반도체_Be strong.pdf",
+      "raw": {
+        "chars": 2790,
+        "numeric_patterns": 68,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1947,
+        "numeric_patterns": 23,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2308,
+        "numeric_patterns": 54,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_SK증권_제약_제약_바이오 _ Weekly Bio Insight.pdf",
+      "raw": {
+        "chars": 21241,
+        "numeric_patterns": 1405,
+        "pipe_lines": 270
+      },
+      "A": {
+        "chars": 6082,
+        "numeric_patterns": 142,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 21118,
+        "numeric_patterns": 1405,
+        "pipe_lines": 270
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_SK증권_조선_한수위_ 바르질라의 데이터센터향 납품이 만...pdf",
+      "raw": {
+        "chars": 13143,
+        "numeric_patterns": 600,
+        "pipe_lines": 56
+      },
+      "A": {
+        "chars": 3407,
+        "numeric_patterns": 73,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 12627,
+        "numeric_patterns": 600,
+        "pipe_lines": 56
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260422_SK증권_기타_'한한령'은 끝났습니다 - 이전으로의 회귀 아...pdf",
+      "raw": {
+        "chars": 98913,
+        "numeric_patterns": 5090,
+        "pipe_lines": 107
+      },
+      "A": {
+        "chars": 1514,
+        "numeric_patterns": 29,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1652,
+        "numeric_patterns": 32,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260422_SK증권_기타_박제민의 QnA.I (4월 4주차).pdf",
+      "raw": {
+        "chars": 5576,
+        "numeric_patterns": 98,
+        "pipe_lines": 24
+      },
+      "A": {
+        "chars": 2965,
+        "numeric_patterns": 51,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5543,
+        "numeric_patterns": 98,
+        "pipe_lines": 24
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_교보증권_IT_2026년 3월 넷째 주 반도체 Weekly.pdf",
+      "raw": {
+        "chars": 8151,
+        "numeric_patterns": 567,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2305,
+        "numeric_patterns": 53,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7588,
+        "numeric_patterns": 567,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_교보증권_IT_기판 산업 Update_ 티엘비 공장 투어 후기.pdf",
+      "raw": {
+        "chars": 6017,
+        "numeric_patterns": 160,
+        "pipe_lines": 7
+      },
+      "A": {
+        "chars": 3908,
+        "numeric_patterns": 54,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5839,
+        "numeric_patterns": 160,
+        "pipe_lines": 7
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_교보증권_기타_K-컬쳐_ New Era, 글로벌 메인스트림으로.pdf",
+      "raw": {
+        "chars": 29385,
+        "numeric_patterns": 1625,
+        "pipe_lines": 299
+      },
+      "A": {
+        "chars": 1484,
+        "numeric_patterns": 56,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 29108,
+        "numeric_patterns": 1625,
+        "pipe_lines": 299
+      },
+      "unverified_tables": 17,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260324_교보증권_자동차_2026년 3월 넷째 주 자동차_이차전지 Weekly.pdf",
+      "raw": {
+        "chars": 21186,
+        "numeric_patterns": 1542,
+        "pipe_lines": 37
+      },
+      "A": {
+        "chars": 1911,
+        "numeric_patterns": 77,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20428,
+        "numeric_patterns": 1542,
+        "pipe_lines": 37
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_교보증권_IT_2026년 3월 넷째 주 전기전자 Weekly.pdf",
+      "raw": {
+        "chars": 11108,
+        "numeric_patterns": 709,
+        "pipe_lines": 25
+      },
+      "A": {
+        "chars": 1626,
+        "numeric_patterns": 30,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10811,
+        "numeric_patterns": 709,
+        "pipe_lines": 25
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260326_교보증권_유통_2026년 2월 주요 유통업체 및 면세점 매출 동...pdf",
+      "raw": {
+        "chars": 4130,
+        "numeric_patterns": 287,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1529,
+        "numeric_patterns": 73,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3876,
+        "numeric_patterns": 287,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_교보증권_IT_2026년 3월 다섯째 주 반도체 Weekly.pdf",
+      "raw": {
+        "chars": 7095,
+        "numeric_patterns": 540,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1337,
+        "numeric_patterns": 28,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6556,
+        "numeric_patterns": 540,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260331_교보증권_자동차_2026년 3월 다섯째 주 자동차_이차전지 Weekl...pdf",
+      "raw": {
+        "chars": 8485,
+        "numeric_patterns": 657,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1468,
+        "numeric_patterns": 57,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7746,
+        "numeric_patterns": 657,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260401_교보증권_IT_2026년 4월 첫째 주 전기전자 Weekly.pdf",
+      "raw": {
+        "chars": 10942,
+        "numeric_patterns": 707,
+        "pipe_lines": 25
+      },
+      "A": {
+        "chars": 1638,
+        "numeric_patterns": 28,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10647,
+        "numeric_patterns": 707,
+        "pipe_lines": 25
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260402_교보증권_기타_４월호 페로브스카이트.pdf",
+      "raw": {
+        "chars": 7533,
+        "numeric_patterns": 158,
+        "pipe_lines": 17
+      },
+      "A": {
+        "chars": 5710,
+        "numeric_patterns": 113,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7487,
+        "numeric_patterns": 158,
+        "pipe_lines": 17
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260403_교보증권_화장품_미국 아마존 빅스프링 세일 약진 및 수출 데...pdf",
+      "raw": {
+        "chars": 16272,
+        "numeric_patterns": 428,
+        "pipe_lines": 219
+      },
+      "A": {
+        "chars": 1358,
+        "numeric_patterns": 86,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 16141,
+        "numeric_patterns": 428,
+        "pipe_lines": 219
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_교보증권_IT_2026년 4월 첫째 주 반도체 Weekly.pdf",
+      "raw": {
+        "chars": 7284,
+        "numeric_patterns": 574,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 1391,
+        "numeric_patterns": 41,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6751,
+        "numeric_patterns": 574,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_교보증권_건설_페르미 미국 원전, 누가 지을까_.pdf",
+      "raw": {
+        "chars": 91825,
+        "numeric_patterns": 6866,
+        "pipe_lines": 242
+      },
+      "A": {
+        "chars": 26703,
+        "numeric_patterns": 615,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 90639,
+        "numeric_patterns": 6866,
+        "pipe_lines": 242
+      },
+      "unverified_tables": 16,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260407_교보증권_자동차_2026년 4월 째 주 자동차_이차전지 Weekl.pdf",
+      "raw": {
+        "chars": 21246,
+        "numeric_patterns": 1533,
+        "pipe_lines": 37
+      },
+      "A": {
+        "chars": 1871,
+        "numeric_patterns": 70,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20499,
+        "numeric_patterns": 1533,
+        "pipe_lines": 37
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260408_교보증권_IT_2026년 4월 둘째 주 전기전자 Weekly.pdf",
+      "raw": {
+        "chars": 9527,
+        "numeric_patterns": 594,
+        "pipe_lines": 20
+      },
+      "A": {
+        "chars": 1695,
+        "numeric_patterns": 38,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9355,
+        "numeric_patterns": 594,
+        "pipe_lines": 20
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260408_교보증권_IT_2차전지 봄이 오나 봄.pdf",
+      "raw": {
+        "chars": 45597,
+        "numeric_patterns": 4253,
+        "pipe_lines": 96
+      },
+      "A": {
+        "chars": 11074,
+        "numeric_patterns": 283,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 44749,
+        "numeric_patterns": 4253,
+        "pipe_lines": 96
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260408_교보증권_IT_[왜 이 기업일까 4월] AI 반도체 국산화의 원...pdf",
+      "raw": {
+        "chars": 37808,
+        "numeric_patterns": 2055,
+        "pipe_lines": 92
+      },
+      "A": {
+        "chars": 18719,
+        "numeric_patterns": 494,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 37185,
+        "numeric_patterns": 2055,
+        "pipe_lines": 92
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260408_교보증권_기타_1Q26 Preview_ 밀어주고, 끌어주고.pdf",
+      "raw": {
+        "chars": 114597,
+        "numeric_patterns": 8744,
+        "pipe_lines": 339
+      },
+      "A": {
+        "chars": 3990,
+        "numeric_patterns": 83,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 112533,
+        "numeric_patterns": 8744,
+        "pipe_lines": 339
+      },
+      "unverified_tables": 31,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260409_교보증권_건설_건설사 중동 재건 관련 코멘트.pdf",
+      "raw": {
+        "chars": 4455,
+        "numeric_patterns": 107,
+        "pipe_lines": 44
+      },
+      "A": {
+        "chars": 2050,
+        "numeric_patterns": 33,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4329,
+        "numeric_patterns": 107,
+        "pipe_lines": 44
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_교보증권_IT_2026년 4월 둘째 주 반도체 Weekly.pdf",
+      "raw": {
+        "chars": 7269,
+        "numeric_patterns": 583,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1387,
+        "numeric_patterns": 38,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6756,
+        "numeric_patterns": 583,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_교보증권_은행_여전히 유효한 은행주 매수 전략(FY26 1Q Pre...pdf",
+      "raw": {
+        "chars": 30881,
+        "numeric_patterns": 2812,
+        "pipe_lines": 64
+      },
+      "A": {
+        "chars": 6213,
+        "numeric_patterns": 593,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 29821,
+        "numeric_patterns": 2812,
+        "pipe_lines": 64
+      },
+      "unverified_tables": 12,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_교보증권_자동차_테슬라 FSD 유럽 첫 승인, 유럽 자율주행 규...pdf",
+      "raw": {
+        "chars": 2995,
+        "numeric_patterns": 42,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 2357,
+        "numeric_patterns": 32,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2957,
+        "numeric_patterns": 42,
+        "pipe_lines": 4
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_교보증권_IT_AI로 돈을 번다는 것.pdf",
+      "raw": {
+        "chars": 154294,
+        "numeric_patterns": 9865,
+        "pipe_lines": 172
+      },
+      "A": {
+        "chars": 75657,
+        "numeric_patterns": 2832,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 151826,
+        "numeric_patterns": 9865,
+        "pipe_lines": 172
+      },
+      "unverified_tables": 29,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_교보증권_자동차_2026년 4월 둘째 주 자동차_이차전지 Weekly.pdf",
+      "raw": {
+        "chars": 21074,
+        "numeric_patterns": 1511,
+        "pipe_lines": 37
+      },
+      "A": {
+        "chars": 1768,
+        "numeric_patterns": 57,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20314,
+        "numeric_patterns": 1511,
+        "pipe_lines": 37
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260415_교보증권_IT_2026년 4월 셋째 주 전기전자 Weekly.pdf",
+      "raw": {
+        "chars": 9568,
+        "numeric_patterns": 588,
+        "pipe_lines": 20
+      },
+      "A": {
+        "chars": 1708,
+        "numeric_patterns": 31,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9394,
+        "numeric_patterns": 588,
+        "pipe_lines": 20
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260415_교보증권_제약_자가면역질환 경쟁의 승자는 누구인가.pdf",
+      "raw": {
+        "chars": 79960,
+        "numeric_patterns": 4198,
+        "pipe_lines": 48
+      },
+      "A": {
+        "chars": 34968,
+        "numeric_patterns": 893,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 77648,
+        "numeric_patterns": 4198,
+        "pipe_lines": 48
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260415_교보증권_증권_거래대금이 이렇다면야.pdf",
+      "raw": {
+        "chars": 17299,
+        "numeric_patterns": 1424,
+        "pipe_lines": 43
+      },
+      "A": {
+        "chars": 3009,
+        "numeric_patterns": 85,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 16854,
+        "numeric_patterns": 1424,
+        "pipe_lines": 43
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_교보증권_IT_2026년 4월 셋째 주 반도체 Weekly.pdf",
+      "raw": {
+        "chars": 7280,
+        "numeric_patterns": 573,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 1398,
+        "numeric_patterns": 37,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6738,
+        "numeric_patterns": 573,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_교보증권_에너지_Re-NEWable Weekly_ 4월 4주차.pdf",
+      "raw": {
+        "chars": 4045,
+        "numeric_patterns": 176,
+        "pipe_lines": 19
+      },
+      "A": {
+        "chars": 2473,
+        "numeric_patterns": 73,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3982,
+        "numeric_patterns": 176,
+        "pipe_lines": 19
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260421_교보증권_자동차_2026년 4월 셋째 주 자동차_이차전지 Weekly.pdf",
+      "raw": {
+        "chars": 20703,
+        "numeric_patterns": 1473,
+        "pipe_lines": 37
+      },
+      "A": {
+        "chars": 1797,
+        "numeric_patterns": 59,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 19968,
+        "numeric_patterns": 1473,
+        "pipe_lines": 37
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260422_교보증권_IT_2026년 4월 넷째 주 전기전자 Weekly.pdf",
+      "raw": {
+        "chars": 9547,
+        "numeric_patterns": 586,
+        "pipe_lines": 20
+      },
+      "A": {
+        "chars": 1663,
+        "numeric_patterns": 27,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9373,
+        "numeric_patterns": 586,
+        "pipe_lines": 20
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260422_교보증권_보험_기다림이 필요한 시기.pdf",
+      "raw": {
+        "chars": 20418,
+        "numeric_patterns": 1718,
+        "pipe_lines": 64
+      },
+      "A": {
+        "chars": 4293,
+        "numeric_patterns": 304,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 19938,
+        "numeric_patterns": 1718,
+        "pipe_lines": 64
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260422_교보증권_유통_전국 백화점 자랑.pdf",
+      "raw": {
+        "chars": 62609,
+        "numeric_patterns": 5260,
+        "pipe_lines": 293
+      },
+      "A": {
+        "chars": 18825,
+        "numeric_patterns": 896,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 61437,
+        "numeric_patterns": 5260,
+        "pipe_lines": 293
+      },
+      "unverified_tables": 23,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_대신증권_IT_IT Weekly.pdf",
+      "raw": {
+        "chars": 29370,
+        "numeric_patterns": 2364,
+        "pipe_lines": 23
+      },
+      "A": {
+        "chars": 8607,
+        "numeric_patterns": 171,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 28383,
+        "numeric_patterns": 2364,
+        "pipe_lines": 23
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_대신증권_IT_가격 상승의 기대감은 높아지고 있다.pdf",
+      "raw": {
+        "chars": 2520,
+        "numeric_patterns": 58,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1442,
+        "numeric_patterns": 12,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2433,
+        "numeric_patterns": 58,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260324_대신증권_기타_우주, 이벤트와 기술혁신이 만드는 장기 성장...pdf",
+      "raw": {
+        "chars": 156818,
+        "numeric_patterns": 7392,
+        "pipe_lines": 12
+      },
+      "A": {
+        "chars": 62044,
+        "numeric_patterns": 1391,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 153576,
+        "numeric_patterns": 7392,
+        "pipe_lines": 12
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_대신증권_자동차_자동차 세미나 자료.pdf",
+      "raw": {
+        "chars": 34221,
+        "numeric_patterns": 1726,
+        "pipe_lines": 226
+      },
+      "A": {
+        "chars": 10501,
+        "numeric_patterns": 262,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 33238,
+        "numeric_patterns": 1726,
+        "pipe_lines": 226
+      },
+      "unverified_tables": 18,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_대신증권_통신_장기 투자의 중요성.pdf",
+      "raw": {
+        "chars": 32776,
+        "numeric_patterns": 3194,
+        "pipe_lines": 22
+      },
+      "A": {
+        "chars": 11609,
+        "numeric_patterns": 754,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 31997,
+        "numeric_patterns": 3194,
+        "pipe_lines": 22
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260326_대신증권_기타_글로벌 원전 패권전쟁 Phase3 K-원전, 내가 ...pdf",
+      "raw": {
+        "chars": 92618,
+        "numeric_patterns": 5774,
+        "pipe_lines": 313
+      },
+      "A": {
+        "chars": 29679,
+        "numeric_patterns": 683,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 88046,
+        "numeric_patterns": 5528,
+        "pipe_lines": 313
+      },
+      "unverified_tables": 27,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_대신증권_반도체_반도체 2월 Update 새로운 역사에, 새로운 가...pdf",
+      "raw": {
+        "chars": 22207,
+        "numeric_patterns": 1203,
+        "pipe_lines": 49
+      },
+      "A": {
+        "chars": 8731,
+        "numeric_patterns": 138,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 21726,
+        "numeric_patterns": 1203,
+        "pipe_lines": 49
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260327_대신증권_제약_비만은 선택, 생존은 필수 (Feat. K-항암제).pdf",
+      "raw": {
+        "chars": 63672,
+        "numeric_patterns": 3822,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 39063,
+        "numeric_patterns": 1481,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 62319,
+        "numeric_patterns": 3822,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_대신증권_기타_글로벌 원전 패권전쟁 Phase3 K-원전, 내가 ...pdf",
+      "raw": {
+        "chars": 92618,
+        "numeric_patterns": 5774,
+        "pipe_lines": 313
+      },
+      "A": {
+        "chars": 29679,
+        "numeric_patterns": 683,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 88046,
+        "numeric_patterns": 5528,
+        "pipe_lines": 313
+      },
+      "unverified_tables": 27,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_대신증권_IT_1Q 실적 상향, 믿고 가자.pdf",
+      "raw": {
+        "chars": 2778,
+        "numeric_patterns": 70,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1735,
+        "numeric_patterns": 23,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2718,
+        "numeric_patterns": 70,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_대신증권_IT_IT Weekly.pdf",
+      "raw": {
+        "chars": 28403,
+        "numeric_patterns": 2365,
+        "pipe_lines": 23
+      },
+      "A": {
+        "chars": 7646,
+        "numeric_patterns": 172,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 27422,
+        "numeric_patterns": 2365,
+        "pipe_lines": 23
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_대신증권_반도체_견고해지는 이익의 성벽.pdf",
+      "raw": {
+        "chars": 23107,
+        "numeric_patterns": 2189,
+        "pipe_lines": 60
+      },
+      "A": {
+        "chars": 2107,
+        "numeric_patterns": 47,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 22691,
+        "numeric_patterns": 2189,
+        "pipe_lines": 60
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_대신증권_자동차부품_자동차 1Q26 Preview _ 저점 매수 & 비중확대.pdf",
+      "raw": {
+        "chars": 94794,
+        "numeric_patterns": 8020,
+        "pipe_lines": 255
+      },
+      "A": {
+        "chars": 13813,
+        "numeric_patterns": 610,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 92812,
+        "numeric_patterns": 8020,
+        "pipe_lines": 255
+      },
+      "unverified_tables": 36,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260407_대신증권_기타_바뀐 네트워크의 중심 Everything Goes Optic...pdf",
+      "raw": {
+        "chars": 30364,
+        "numeric_patterns": 829,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 20252,
+        "numeric_patterns": 188,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 28627,
+        "numeric_patterns": 816,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260407_대신증권_지주회사_’26년 정기주주총회 리뷰 - 의결권 전쟁.pdf",
+      "raw": {
+        "chars": 15819,
+        "numeric_patterns": 965,
+        "pipe_lines": 9
+      },
+      "A": {
+        "chars": 6081,
+        "numeric_patterns": 135,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 15447,
+        "numeric_patterns": 965,
+        "pipe_lines": 9
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260408_대신증권_기타_폴더블폰, AI 수혜 찾기.pdf",
+      "raw": {
+        "chars": 98207,
+        "numeric_patterns": 10164,
+        "pipe_lines": 91
+      },
+      "A": {
+        "chars": 33051,
+        "numeric_patterns": 2681,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 95693,
+        "numeric_patterns": 10164,
+        "pipe_lines": 91
+      },
+      "unverified_tables": 18,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260410_대신증권_자동차부품_타이어_ 먼저 맞은 매가 먼저 낫는다.pdf",
+      "raw": {
+        "chars": 49356,
+        "numeric_patterns": 4736,
+        "pipe_lines": 73
+      },
+      "A": {
+        "chars": 7653,
+        "numeric_patterns": 397,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 48514,
+        "numeric_patterns": 4736,
+        "pipe_lines": 73
+      },
+      "unverified_tables": 13,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_대신증권_IT_AI 서버향 비중이 높은 기업에 주목.pdf",
+      "raw": {
+        "chars": 2649,
+        "numeric_patterns": 85,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1566,
+        "numeric_patterns": 38,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2562,
+        "numeric_patterns": 85,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_대신증권_IT_IT Weekly.pdf",
+      "raw": {
+        "chars": 28779,
+        "numeric_patterns": 2423,
+        "pipe_lines": 27
+      },
+      "A": {
+        "chars": 7265,
+        "numeric_patterns": 155,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 27768,
+        "numeric_patterns": 2423,
+        "pipe_lines": 27
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_대신증권_유통_유통_의류 세미나.pdf",
+      "raw": {
+        "chars": 48393,
+        "numeric_patterns": 5857,
+        "pipe_lines": 68
+      },
+      "A": {
+        "chars": 22197,
+        "numeric_patterns": 3710,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 47684,
+        "numeric_patterns": 5857,
+        "pipe_lines": 68
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_대신증권_기타_글로벌 표준을 향해.pdf",
+      "raw": {
+        "chars": 108311,
+        "numeric_patterns": 7101,
+        "pipe_lines": 125
+      },
+      "A": {
+        "chars": 50627,
+        "numeric_patterns": 1300,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 106084,
+        "numeric_patterns": 7101,
+        "pipe_lines": 125
+      },
+      "unverified_tables": 25,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_대신증권_증권_브로커리지가 견인하는 어닝 서프라이즈.pdf",
+      "raw": {
+        "chars": 19018,
+        "numeric_patterns": 1476,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 6020,
+        "numeric_patterns": 199,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 18276,
+        "numeric_patterns": 1476,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_대신증권_보험_손해율, 추세적 하락은 아니었음.pdf",
+      "raw": {
+        "chars": 20259,
+        "numeric_patterns": 2054,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 2530,
+        "numeric_patterns": 75,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 19495,
+        "numeric_patterns": 2054,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260421_대신증권_기타_글로벌 표준을 향해.pdf",
+      "raw": {
+        "chars": 108299,
+        "numeric_patterns": 7101,
+        "pipe_lines": 125
+      },
+      "A": {
+        "chars": 50621,
+        "numeric_patterns": 1300,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 106074,
+        "numeric_patterns": 7101,
+        "pipe_lines": 125
+      },
+      "unverified_tables": 25,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260421_대신증권_기타_호르무즈 이후, LNG 인프라의 시대 지정학적 ...pdf",
+      "raw": {
+        "chars": 21699,
+        "numeric_patterns": 1002,
+        "pipe_lines": 47
+      },
+      "A": {
+        "chars": 10246,
+        "numeric_patterns": 145,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20254,
+        "numeric_patterns": 989,
+        "pipe_lines": 47
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260421_대신증권_유통_유통_의류 세미나.pdf",
+      "raw": {
+        "chars": 48393,
+        "numeric_patterns": 5857,
+        "pipe_lines": 68
+      },
+      "A": {
+        "chars": 22197,
+        "numeric_patterns": 3710,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 47686,
+        "numeric_patterns": 5857,
+        "pipe_lines": 68
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_유안타증권_통신_통신 Weekly - 이변은 없었다.pdf",
+      "raw": {
+        "chars": 16771,
+        "numeric_patterns": 1254,
+        "pipe_lines": 35
+      },
+      "A": {
+        "chars": 3323,
+        "numeric_patterns": 104,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 16128,
+        "numeric_patterns": 1252,
+        "pipe_lines": 35
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 2
+    },
+    {
+      "filename": "260327_유안타증권_항공운송_항공 1Q26 Preview_ 강한 여객 수요, 부담스...pdf",
+      "raw": {
+        "chars": 28138,
+        "numeric_patterns": 2068,
+        "pipe_lines": 48
+      },
+      "A": {
+        "chars": 6373,
+        "numeric_patterns": 136,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 27421,
+        "numeric_patterns": 2068,
+        "pipe_lines": 48
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_유안타증권_기타_주목받고 있는 차세대 전력반도체.pdf",
+      "raw": {
+        "chars": 27474,
+        "numeric_patterns": 1025,
+        "pipe_lines": 62
+      },
+      "A": {
+        "chars": 14562,
+        "numeric_patterns": 261,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 26800,
+        "numeric_patterns": 1025,
+        "pipe_lines": 62
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_유안타증권_반도체_Semicon China 2026_ 중국의 공급 병목과 한...pdf",
+      "raw": {
+        "chars": 86141,
+        "numeric_patterns": 3608,
+        "pipe_lines": 298
+      },
+      "A": {
+        "chars": 31294,
+        "numeric_patterns": 283,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 84909,
+        "numeric_patterns": 3608,
+        "pipe_lines": 298
+      },
+      "unverified_tables": 26,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_유안타증권_자동차_지배구조 개편_ 핵심은 재원, 해법은 BD.pdf",
+      "raw": {
+        "chars": 19616,
+        "numeric_patterns": 868,
+        "pipe_lines": 70
+      },
+      "A": {
+        "chars": 9705,
+        "numeric_patterns": 140,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 19149,
+        "numeric_patterns": 868,
+        "pipe_lines": 70
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260331_유안타증권_전기전자_E-GACHA GAME _ 프리미엄을 갖기 위한 4라운...pdf",
+      "raw": {
+        "chars": 56490,
+        "numeric_patterns": 4102,
+        "pipe_lines": 441
+      },
+      "A": {
+        "chars": 9248,
+        "numeric_patterns": 236,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 55466,
+        "numeric_patterns": 4102,
+        "pipe_lines": 441
+      },
+      "unverified_tables": 39,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260401_유안타증권_반도체_2026년 4월 Preview_ 확증(確證).pdf",
+      "raw": {
+        "chars": 32375,
+        "numeric_patterns": 2196,
+        "pipe_lines": 136
+      },
+      "A": {
+        "chars": 2345,
+        "numeric_patterns": 61,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 31960,
+        "numeric_patterns": 2196,
+        "pipe_lines": 136
+      },
+      "unverified_tables": 12,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260401_유안타증권_지주회사_지주회사, 할인점에서 백화점으로.pdf",
+      "raw": {
+        "chars": 60329,
+        "numeric_patterns": 4071,
+        "pipe_lines": 263
+      },
+      "A": {
+        "chars": 11531,
+        "numeric_patterns": 193,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 59108,
+        "numeric_patterns": 4071,
+        "pipe_lines": 263
+      },
+      "unverified_tables": 14,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260401_유안타증권_통신_통신 Weekly - 아직 총알은 남아있다.pdf",
+      "raw": {
+        "chars": 17693,
+        "numeric_patterns": 1257,
+        "pipe_lines": 53
+      },
+      "A": {
+        "chars": 3399,
+        "numeric_patterns": 90,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 17062,
+        "numeric_patterns": 1255,
+        "pipe_lines": 53
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 2
+    },
+    {
+      "filename": "260402_유안타증권_기타_지금은 에너지, 결국은 전력 효율화 전쟁 _ A...pdf",
+      "raw": {
+        "chars": 179154,
+        "numeric_patterns": 8778,
+        "pipe_lines": 949
+      },
+      "A": {
+        "chars": 60790,
+        "numeric_patterns": 889,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 175846,
+        "numeric_patterns": 8778,
+        "pipe_lines": 949
+      },
+      "unverified_tables": 74,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260403_유안타증권_기타_#광 트랜시버 #CPO #실리콘 포토닉스.pdf",
+      "raw": {
+        "chars": 14262,
+        "numeric_patterns": 521,
+        "pipe_lines": 31
+      },
+      "A": {
+        "chars": 7842,
+        "numeric_patterns": 127,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13889,
+        "numeric_patterns": 521,
+        "pipe_lines": 31
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_유안타증권_기타_기대되는 GVC 30 선정효과.pdf",
+      "raw": {
+        "chars": 9364,
+        "numeric_patterns": 395,
+        "pipe_lines": 43
+      },
+      "A": {
+        "chars": 2783,
+        "numeric_patterns": 57,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9183,
+        "numeric_patterns": 395,
+        "pipe_lines": 43
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_유안타증권_증권_1Q26 Preview_ 위기는 기회다.pdf",
+      "raw": {
+        "chars": 94226,
+        "numeric_patterns": 8730,
+        "pipe_lines": 355
+      },
+      "A": {
+        "chars": 8536,
+        "numeric_patterns": 288,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 92146,
+        "numeric_patterns": 8730,
+        "pipe_lines": 355
+      },
+      "unverified_tables": 36,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260408_유안타증권_통신_통신 Weekly - 정점을 지나 안정 궤도에 진입.pdf",
+      "raw": {
+        "chars": 16911,
+        "numeric_patterns": 1279,
+        "pipe_lines": 41
+      },
+      "A": {
+        "chars": 3333,
+        "numeric_patterns": 116,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 16290,
+        "numeric_patterns": 1277,
+        "pipe_lines": 41
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 2
+    },
+    {
+      "filename": "260409_유안타증권_기타_유안타 1Q26 Preview_ 컨센 상회 부합 하회 ...pdf",
+      "raw": {
+        "chars": 431168,
+        "numeric_patterns": 34342,
+        "pipe_lines": 2482
+      },
+      "A": {
+        "chars": 50118,
+        "numeric_patterns": 1333,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 426106,
+        "numeric_patterns": 34342,
+        "pipe_lines": 2482
+      },
+      "unverified_tables": 169,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_유안타증권_기타_1Q26 Pre_ 실적은 분기별 편차, 수주는 레벨...pdf",
+      "raw": {
+        "chars": 121598,
+        "numeric_patterns": 9648,
+        "pipe_lines": 268
+      },
+      "A": {
+        "chars": 4926,
+        "numeric_patterns": 99,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 120230,
+        "numeric_patterns": 9648,
+        "pipe_lines": 268
+      },
+      "unverified_tables": 32,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_유안타증권_기타_ECM 스킨부스터 시장, 이제 실적으로 증명한...pdf",
+      "raw": {
+        "chars": 27145,
+        "numeric_patterns": 1786,
+        "pipe_lines": 177
+      },
+      "A": {
+        "chars": 7629,
+        "numeric_patterns": 91,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 26738,
+        "numeric_patterns": 1786,
+        "pipe_lines": 177
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260416_유안타증권_기타_미토스가 유발한 사이버 보안 우려감.pdf",
+      "raw": {
+        "chars": 8941,
+        "numeric_patterns": 390,
+        "pipe_lines": 31
+      },
+      "A": {
+        "chars": 3505,
+        "numeric_patterns": 44,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 8713,
+        "numeric_patterns": 390,
+        "pipe_lines": 31
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_유안타증권_기타_2차전지 섹터 비중확대 유지, 다만 선별적 대...pdf",
+      "raw": {
+        "chars": 21937,
+        "numeric_patterns": 1614,
+        "pipe_lines": 58
+      },
+      "A": {
+        "chars": 4909,
+        "numeric_patterns": 113,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 21389,
+        "numeric_patterns": 1614,
+        "pipe_lines": 58
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260421_유안타증권_석유화학_Chemicals Monthly Data (2026년 4월, xls데...pdf",
+      "raw": {
+        "chars": 88461,
+        "numeric_patterns": 4724,
+        "pipe_lines": 116
+      },
+      "A": {
+        "chars": 6952,
+        "numeric_patterns": 205,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 87983,
+        "numeric_patterns": 4724,
+        "pipe_lines": 116
+      },
+      "unverified_tables": 13,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260423_유안타증권_통신_유안타 1Q26 Preview_ 컨센 상회 부합 하회 ...pdf",
+      "raw": {
+        "chars": 222874,
+        "numeric_patterns": 18785,
+        "pipe_lines": 1644
+      },
+      "A": {
+        "chars": 31801,
+        "numeric_patterns": 742,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 219468,
+        "numeric_patterns": 18785,
+        "pipe_lines": 1644
+      },
+      "unverified_tables": 100,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_유진투자증권_건설_건설_부동산 Weekly - 2026년 공동주택 공시...pdf",
+      "raw": {
+        "chars": 48168,
+        "numeric_patterns": 1529,
+        "pipe_lines": 258
+      },
+      "A": {
+        "chars": 2055,
+        "numeric_patterns": 48,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 47302,
+        "numeric_patterns": 1525,
+        "pipe_lines": 258
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_유진투자증권_건설_주가 급등 comment_ 모멘텀이 너무 많다.pdf",
+      "raw": {
+        "chars": 2308,
+        "numeric_patterns": 17,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1287,
+        "numeric_patterns": 10,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1564,
+        "numeric_patterns": 12,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_유진투자증권_기타_공개된 중국 로봇 대장 ‘유니트리’의 어마...pdf",
+      "raw": {
+        "chars": 4752,
+        "numeric_patterns": 105,
+        "pipe_lines": 20
+      },
+      "A": {
+        "chars": 1936,
+        "numeric_patterns": 52,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3926,
+        "numeric_patterns": 100,
+        "pipe_lines": 20
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_유진투자증권_기타_광(光), OFC 2026 으로 주도 섹터 굳히기.pdf",
+      "raw": {
+        "chars": 4715,
+        "numeric_patterns": 54,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2877,
+        "numeric_patterns": 38,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3842,
+        "numeric_patterns": 48,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_유진투자증권_기타_국내 재생에너지 중심 전환 정책 빨라진다.pdf",
+      "raw": {
+        "chars": 14671,
+        "numeric_patterns": 1049,
+        "pipe_lines": 48
+      },
+      "A": {
+        "chars": 1652,
+        "numeric_patterns": 52,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7610,
+        "numeric_patterns": 241,
+        "pipe_lines": 39
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_유진투자증권_기타_안녕하세요 위클리에요(로봇_방산_항공_조선_...pdf",
+      "raw": {
+        "chars": 5261,
+        "numeric_patterns": 79,
+        "pipe_lines": 7
+      },
+      "A": {
+        "chars": 2902,
+        "numeric_patterns": 64,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4269,
+        "numeric_patterns": 79,
+        "pipe_lines": 7
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_유진투자증권_반도체_Memory Watch - 견고한 펀더멘털 vs. 호르무...pdf",
+      "raw": {
+        "chars": 10791,
+        "numeric_patterns": 1048,
+        "pipe_lines": 139
+      },
+      "A": {
+        "chars": 1720,
+        "numeric_patterns": 58,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10047,
+        "numeric_patterns": 1042,
+        "pipe_lines": 139
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_유진투자증권_에너지_Next Energy(Power & Battery Weekly) - 혁신...pdf",
+      "raw": {
+        "chars": 10834,
+        "numeric_patterns": 825,
+        "pipe_lines": 95
+      },
+      "A": {
+        "chars": 2106,
+        "numeric_patterns": 63,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9810,
+        "numeric_patterns": 821,
+        "pipe_lines": 95
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260324_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260324_유진투자증권_미디어_미디어_엔터_레저 Weekly_ 2026_03_17~2026_0...pdf",
+      "raw": {
+        "chars": 2843,
+        "numeric_patterns": 118,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2161,
+        "numeric_patterns": 116,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2263,
+        "numeric_patterns": 116,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260324_유진투자증권_석유화학_호르무즈 해협 봉쇄와 영향.pdf",
+      "raw": {
+        "chars": 4707,
+        "numeric_patterns": 377,
+        "pipe_lines": 13
+      },
+      "A": {
+        "chars": 1799,
+        "numeric_patterns": 69,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4603,
+        "numeric_patterns": 377,
+        "pipe_lines": 13
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_유진투자증권_자동차_유럽 전기차 판매 견조, 국내도 큰 폭 증가.pdf",
+      "raw": {
+        "chars": 4334,
+        "numeric_patterns": 260,
+        "pipe_lines": 24
+      },
+      "A": {
+        "chars": 1585,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3599,
+        "numeric_patterns": 255,
+        "pipe_lines": 24
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_유진투자증권_반도체_Memory Watch - AI Agent 시대에 새롭게 주목...pdf",
+      "raw": {
+        "chars": 7398,
+        "numeric_patterns": 141,
+        "pipe_lines": 38
+      },
+      "A": {
+        "chars": 4222,
+        "numeric_patterns": 56,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6652,
+        "numeric_patterns": 135,
+        "pipe_lines": 38
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_유진투자증권_건설_건설_부동산 Weekly - FOBO vs FOMO.pdf",
+      "raw": {
+        "chars": 47885,
+        "numeric_patterns": 1514,
+        "pipe_lines": 258
+      },
+      "A": {
+        "chars": 1851,
+        "numeric_patterns": 33,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 47083,
+        "numeric_patterns": 1510,
+        "pipe_lines": 258
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_유진투자증권_기타_안녕하세요 위클리에요(로봇_방산_항공_조선_...pdf",
+      "raw": {
+        "chars": 5150,
+        "numeric_patterns": 58,
+        "pipe_lines": 5
+      },
+      "A": {
+        "chars": 3047,
+        "numeric_patterns": 54,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4163,
+        "numeric_patterns": 58,
+        "pipe_lines": 5
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_유진투자증권_기타_재생에너지 - 국내 해상풍력 공사 GW 시대 열...pdf",
+      "raw": {
+        "chars": 8021,
+        "numeric_patterns": 485,
+        "pipe_lines": 20
+      },
+      "A": {
+        "chars": 1497,
+        "numeric_patterns": 33,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3616,
+        "numeric_patterns": 67,
+        "pipe_lines": 14
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_유진투자증권_반도체_Memory Watch - TurboQuant 에 대한 오해와 ...pdf",
+      "raw": {
+        "chars": 18475,
+        "numeric_patterns": 1029,
+        "pipe_lines": 140
+      },
+      "A": {
+        "chars": 8650,
+        "numeric_patterns": 39,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 17515,
+        "numeric_patterns": 1023,
+        "pipe_lines": 140
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_유진투자증권_에너지_Next Energy(Power & Battery Weekly) - 한화...pdf",
+      "raw": {
+        "chars": 10931,
+        "numeric_patterns": 825,
+        "pipe_lines": 91
+      },
+      "A": {
+        "chars": 2254,
+        "numeric_patterns": 61,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9908,
+        "numeric_patterns": 821,
+        "pipe_lines": 91
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_유진투자증권_자동차_이란 전쟁 장기화와 공급망 충격.pdf",
+      "raw": {
+        "chars": 4543,
+        "numeric_patterns": 258,
+        "pipe_lines": 12
+      },
+      "A": {
+        "chars": 1450,
+        "numeric_patterns": 21,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3786,
+        "numeric_patterns": 253,
+        "pipe_lines": 12
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_유진투자증권_미디어_미디어_엔터_레저 Weekly_ 2026_03_24~2026_0...pdf",
+      "raw": {
+        "chars": 2567,
+        "numeric_patterns": 91,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1933,
+        "numeric_patterns": 89,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1996,
+        "numeric_patterns": 89,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_유진투자증권_석유화학_여전히 보수적.pdf",
+      "raw": {
+        "chars": 11535,
+        "numeric_patterns": 945,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 2228,
+        "numeric_patterns": 51,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10280,
+        "numeric_patterns": 942,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260401_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260401_유진투자증권_자동차_2월 Auto Sales DataBook.pdf",
+      "raw": {
+        "chars": 43607,
+        "numeric_patterns": 4310,
+        "pipe_lines": 100
+      },
+      "A": {
+        "chars": 20414,
+        "numeric_patterns": 2074,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 41581,
+        "numeric_patterns": 4310,
+        "pipe_lines": 100
+      },
+      "unverified_tables": 14,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260402_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_유진투자증권_기타_일본 기업 탐방기 - 변화의 시대, 성장을 꿈...pdf",
+      "raw": {
+        "chars": 55714,
+        "numeric_patterns": 1606,
+        "pipe_lines": 349
+      },
+      "A": {
+        "chars": 15830,
+        "numeric_patterns": 235,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 53160,
+        "numeric_patterns": 1592,
+        "pipe_lines": 349
+      },
+      "unverified_tables": 28,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_유진투자증권_건설_해외 EPC 기업 실적 및 동향.pdf",
+      "raw": {
+        "chars": 12127,
+        "numeric_patterns": 480,
+        "pipe_lines": 27
+      },
+      "A": {
+        "chars": 6767,
+        "numeric_patterns": 177,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 11062,
+        "numeric_patterns": 475,
+        "pipe_lines": 27
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_유진투자증권_기타_SpaceX IPO 비공개 신청서 제출.pdf",
+      "raw": {
+        "chars": 5474,
+        "numeric_patterns": 157,
+        "pipe_lines": 23
+      },
+      "A": {
+        "chars": 1420,
+        "numeric_patterns": 27,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4736,
+        "numeric_patterns": 153,
+        "pipe_lines": 23
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_유진투자증권_반도체_클로드 코드 소스 유출에 나타난 시사점_ AI...pdf",
+      "raw": {
+        "chars": 8118,
+        "numeric_patterns": 16,
+        "pipe_lines": 10
+      },
+      "A": {
+        "chars": 4394,
+        "numeric_patterns": 7,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7362,
+        "numeric_patterns": 10,
+        "pipe_lines": 10
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_유진투자증권_자동차_3월 미국 신차 판매.pdf",
+      "raw": {
+        "chars": 4791,
+        "numeric_patterns": 279,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 1882,
+        "numeric_patterns": 78,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3930,
+        "numeric_patterns": 274,
+        "pipe_lines": 4
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_유진투자증권_건설_건설_부동산 Weekly - 실적 추정치 하향 vs ...pdf",
+      "raw": {
+        "chars": 47576,
+        "numeric_patterns": 1498,
+        "pipe_lines": 260
+      },
+      "A": {
+        "chars": 2109,
+        "numeric_patterns": 42,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 46704,
+        "numeric_patterns": 1495,
+        "pipe_lines": 260
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_유진투자증권_기타_안녕하세요 위클리에요(로봇_방산_항공_조선_...pdf",
+      "raw": {
+        "chars": 7549,
+        "numeric_patterns": 281,
+        "pipe_lines": 10
+      },
+      "A": {
+        "chars": 3772,
+        "numeric_patterns": 117,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6557,
+        "numeric_patterns": 281,
+        "pipe_lines": 10
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_유진투자증권_기타_유럽의 교훈 대한민국 에너지 대전환.pdf",
+      "raw": {
+        "chars": 2552,
+        "numeric_patterns": 31,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1581,
+        "numeric_patterns": 23,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1798,
+        "numeric_patterns": 26,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_유진투자증권_반도체_노이즈 vs. 펀더멘털 vs. AI 발전 방향.pdf",
+      "raw": {
+        "chars": 10773,
+        "numeric_patterns": 1024,
+        "pipe_lines": 140
+      },
+      "A": {
+        "chars": 1655,
+        "numeric_patterns": 31,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10024,
+        "numeric_patterns": 1018,
+        "pipe_lines": 140
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_유진투자증권_에너지_Next Energy(Power & Battery Weekly) - 본격...pdf",
+      "raw": {
+        "chars": 10830,
+        "numeric_patterns": 823,
+        "pipe_lines": 86
+      },
+      "A": {
+        "chars": 2164,
+        "numeric_patterns": 67,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9801,
+        "numeric_patterns": 819,
+        "pipe_lines": 86
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_유진투자증권_자동차_현대차_기아 3월 글로벌 판매.pdf",
+      "raw": {
+        "chars": 15597,
+        "numeric_patterns": 1552,
+        "pipe_lines": 8
+      },
+      "A": {
+        "chars": 3822,
+        "numeric_patterns": 314,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6753,
+        "numeric_patterns": 582,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260407_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260407_유진투자증권_미디어_미디어_엔터_레저 Weekly_ 2026_03_31~2026_0...pdf",
+      "raw": {
+        "chars": 2632,
+        "numeric_patterns": 95,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1994,
+        "numeric_patterns": 93,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2057,
+        "numeric_patterns": 93,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260407_유진투자증권_석유화학_수요 감소 외에는 답이 안보이는 상황.pdf",
+      "raw": {
+        "chars": 11467,
+        "numeric_patterns": 951,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 2292,
+        "numeric_patterns": 76,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10217,
+        "numeric_patterns": 948,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_유진투자증권_건설_원전, 조연은 없다.pdf",
+      "raw": {
+        "chars": 36387,
+        "numeric_patterns": 2555,
+        "pipe_lines": 119
+      },
+      "A": {
+        "chars": 12936,
+        "numeric_patterns": 501,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 34617,
+        "numeric_patterns": 2487,
+        "pipe_lines": 119
+      },
+      "unverified_tables": 12,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260409_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_유진투자증권_게임_3월 게임시장 Review.pdf",
+      "raw": {
+        "chars": 10405,
+        "numeric_patterns": 580,
+        "pipe_lines": 70
+      },
+      "A": {
+        "chars": 4562,
+        "numeric_patterns": 121,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9468,
+        "numeric_patterns": 574,
+        "pipe_lines": 70
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_유진투자증권_기타_아마존의 글로벌스타 90억 달러 인수 시나리...pdf",
+      "raw": {
+        "chars": 2369,
+        "numeric_patterns": 22,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1562,
+        "numeric_patterns": 18,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1659,
+        "numeric_patterns": 19,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_유진투자증권_자동차_기아 2026 CID_ Good to Smart.pdf",
+      "raw": {
+        "chars": 7109,
+        "numeric_patterns": 575,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 1619,
+        "numeric_patterns": 43,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1953,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_유진투자증권_건설_건설_부동산 Weekly - 사람이 미래다.pdf",
+      "raw": {
+        "chars": 47575,
+        "numeric_patterns": 1509,
+        "pipe_lines": 261
+      },
+      "A": {
+        "chars": 2000,
+        "numeric_patterns": 43,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 46689,
+        "numeric_patterns": 1506,
+        "pipe_lines": 261
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_유진투자증권_기타_안녕하세요 위클리에요(로봇_방산_항공_조선_...pdf",
+      "raw": {
+        "chars": 3461,
+        "numeric_patterns": 49,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1811,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2501,
+        "numeric_patterns": 49,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_유진투자증권_기타_재생에너지 - 국내 태양광 시장 10GW 시대가 ...pdf",
+      "raw": {
+        "chars": 3609,
+        "numeric_patterns": 58,
+        "pipe_lines": 12
+      },
+      "A": {
+        "chars": 1498,
+        "numeric_patterns": 26,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2862,
+        "numeric_patterns": 53,
+        "pipe_lines": 12
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_유진투자증권_반도체_Memory Watch - AI 추론 확대로 재조명되는 ...pdf",
+      "raw": {
+        "chars": 12753,
+        "numeric_patterns": 1015,
+        "pipe_lines": 153
+      },
+      "A": {
+        "chars": 2762,
+        "numeric_patterns": 20,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 11980,
+        "numeric_patterns": 1009,
+        "pipe_lines": 153
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_유진투자증권_에너지_Next Energy(Power & Battery Weekly) - 핵잠...pdf",
+      "raw": {
+        "chars": 10785,
+        "numeric_patterns": 809,
+        "pipe_lines": 91
+      },
+      "A": {
+        "chars": 2137,
+        "numeric_patterns": 43,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9767,
+        "numeric_patterns": 805,
+        "pipe_lines": 91
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_유진투자증권_항공운송_Aviation Industry - 3월 항공 데이터_ 3월은...pdf",
+      "raw": {
+        "chars": 3077,
+        "numeric_patterns": 65,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1564,
+        "numeric_patterns": 58,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2225,
+        "numeric_patterns": 60,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260414_유진투자증권_기타_미디어_엔터_레저 Weekly_ 2026_04_07~2026_0...pdf",
+      "raw": {
+        "chars": 2889,
+        "numeric_patterns": 118,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2254,
+        "numeric_patterns": 116,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2317,
+        "numeric_patterns": 116,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260414_유진투자증권_석유화학_정유화학 Weekly - 불확실성이 점점 해소되는...pdf",
+      "raw": {
+        "chars": 11427,
+        "numeric_patterns": 923,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 2402,
+        "numeric_patterns": 63,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10176,
+        "numeric_patterns": 920,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260415_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260415_유진투자증권_에너지_핵잠수함이 재평가한 K-원전 밸류체인 한미 ...pdf",
+      "raw": {
+        "chars": 231992,
+        "numeric_patterns": 14047,
+        "pipe_lines": 929
+      },
+      "A": {
+        "chars": 73243,
+        "numeric_patterns": 2831,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 225384,
+        "numeric_patterns": 13464,
+        "pipe_lines": 929
+      },
+      "unverified_tables": 81,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260416_유진투자증권_기타_방산 1Q26 프리뷰 모음.pdf",
+      "raw": {
+        "chars": 26657,
+        "numeric_patterns": 2813,
+        "pipe_lines": 83
+      },
+      "A": {
+        "chars": 4956,
+        "numeric_patterns": 457,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 18117,
+        "numeric_patterns": 2043,
+        "pipe_lines": 71
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260416_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_유진투자증권_기타_레저 1Q26 Preview.pdf",
+      "raw": {
+        "chars": 20060,
+        "numeric_patterns": 2276,
+        "pipe_lines": 19
+      },
+      "A": {
+        "chars": 4127,
+        "numeric_patterns": 415,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 14916,
+        "numeric_patterns": 1914,
+        "pipe_lines": 9
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_유진투자증권_기타_블루 오리진의 뉴 글렌, 재사용 준비 완료.pdf",
+      "raw": {
+        "chars": 3484,
+        "numeric_patterns": 44,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2578,
+        "numeric_patterns": 40,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2751,
+        "numeric_patterns": 40,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_유진투자증권_미디어_미디어 1Q26 Preview.pdf",
+      "raw": {
+        "chars": 17357,
+        "numeric_patterns": 1873,
+        "pipe_lines": 15
+      },
+      "A": {
+        "chars": 3897,
+        "numeric_patterns": 353,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 11826,
+        "numeric_patterns": 1384,
+        "pipe_lines": 9
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_유진투자증권_건설_건설_부동산 Weekly - Captive Premium.pdf",
+      "raw": {
+        "chars": 47399,
+        "numeric_patterns": 1486,
+        "pipe_lines": 259
+      },
+      "A": {
+        "chars": 2149,
+        "numeric_patterns": 44,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 46540,
+        "numeric_patterns": 1482,
+        "pipe_lines": 259
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_유진투자증권_기타_안녕하세요 위클리에요(로봇_방산_항공_조선_...pdf",
+      "raw": {
+        "chars": 3389,
+        "numeric_patterns": 42,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1720,
+        "numeric_patterns": 38,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2427,
+        "numeric_patterns": 42,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_유진투자증권_기타_앞서 나가는 중국 로봇, 대항마로 떠오를 한...pdf",
+      "raw": {
+        "chars": 3025,
+        "numeric_patterns": 41,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1986,
+        "numeric_patterns": 34,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2320,
+        "numeric_patterns": 36,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_유진투자증권_반도체_Memory Watch - Semiconductor_ From Cyclica...pdf",
+      "raw": {
+        "chars": 10400,
+        "numeric_patterns": 1037,
+        "pipe_lines": 139
+      },
+      "A": {
+        "chars": 1376,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9648,
+        "numeric_patterns": 1031,
+        "pipe_lines": 139
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_유진투자증권_에너지_Next Energy(Power & Battery Weekly) - 한화...pdf",
+      "raw": {
+        "chars": 10855,
+        "numeric_patterns": 818,
+        "pipe_lines": 86
+      },
+      "A": {
+        "chars": 2291,
+        "numeric_patterns": 59,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9821,
+        "numeric_patterns": 814,
+        "pipe_lines": 86
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260421_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260421_유진투자증권_자동차_EV_Mobility - Physical AI Moment_ 현대차가...pdf",
+      "raw": {
+        "chars": 72438,
+        "numeric_patterns": 4487,
+        "pipe_lines": 186
+      },
+      "A": {
+        "chars": 20764,
+        "numeric_patterns": 709,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 71041,
+        "numeric_patterns": 4487,
+        "pipe_lines": 186
+      },
+      "unverified_tables": 28,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260422_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260422_유진투자증권_기타_일본의 무기 수출 해금, 한국 방산에 영향은_.pdf",
+      "raw": {
+        "chars": 4909,
+        "numeric_patterns": 53,
+        "pipe_lines": 21
+      },
+      "A": {
+        "chars": 2240,
+        "numeric_patterns": 29,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4044,
+        "numeric_patterns": 47,
+        "pipe_lines": 21
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260423_유진투자증권_건설_밸류에이션 부담 속 종목 선택.pdf",
+      "raw": {
+        "chars": 3493,
+        "numeric_patterns": 35,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2253,
+        "numeric_patterns": 27,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2722,
+        "numeric_patterns": 29,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260423_유진투자증권_기타_안녕하세요 데일리에요(로봇_방산_조선).pdf",
+      "raw": {
+        "chars": 393,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 0,
+        "numeric_patterns": 0,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260423_유진투자증권_조선_조선과 AI(Feat. HD 현대중공업의 데이터센터...pdf",
+      "raw": {
+        "chars": 4466,
+        "numeric_patterns": 217,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 1737,
+        "numeric_patterns": 37,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1998,
+        "numeric_patterns": 39,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_키움증권_건설_대미투자특별법, 중동 재건, 저PBR 정책이 이...pdf",
+      "raw": {
+        "chars": 6149,
+        "numeric_patterns": 299,
+        "pipe_lines": 32
+      },
+      "A": {
+        "chars": 1712,
+        "numeric_patterns": 17,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6053,
+        "numeric_patterns": 299,
+        "pipe_lines": 32
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_키움증권_음식료_키움 음식료 Weekly (3_23).pdf",
+      "raw": {
+        "chars": 12733,
+        "numeric_patterns": 1223,
+        "pipe_lines": 16
+      },
+      "A": {
+        "chars": 2011,
+        "numeric_patterns": 67,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 12418,
+        "numeric_patterns": 1223,
+        "pipe_lines": 16
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_키움증권_기타_Value 이전 효과.pdf",
+      "raw": {
+        "chars": 35154,
+        "numeric_patterns": 1300,
+        "pipe_lines": 7
+      },
+      "A": {
+        "chars": 372,
+        "numeric_patterns": 19,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 341,
+        "numeric_patterns": 20,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260325_키움증권_자동차_휴머노이드 시대 개화_ 수혜 업종 옥석 가리...pdf",
+      "raw": {
+        "chars": 174319,
+        "numeric_patterns": 8057,
+        "pipe_lines": 299
+      },
+      "A": {
+        "chars": 760,
+        "numeric_patterns": 35,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 771,
+        "numeric_patterns": 38,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_키움증권_보험_업종보다는 개별 모멘텀이 더 유의미한 구간.pdf",
+      "raw": {
+        "chars": 1623,
+        "numeric_patterns": 160,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 255,
+        "numeric_patterns": 5,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1542,
+        "numeric_patterns": 160,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_키움증권_음식료_키움 음식료 Weekly (3_30).pdf",
+      "raw": {
+        "chars": 12679,
+        "numeric_patterns": 1207,
+        "pipe_lines": 16
+      },
+      "A": {
+        "chars": 1970,
+        "numeric_patterns": 50,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 12363,
+        "numeric_patterns": 1207,
+        "pipe_lines": 16
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260330_키움증권_제약_제약_바이오_의료기기_ Kiwoom Healthcare 종...pdf",
+      "raw": {
+        "chars": 24696,
+        "numeric_patterns": 2380,
+        "pipe_lines": 28
+      },
+      "A": {
+        "chars": 7138,
+        "numeric_patterns": 392,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 23541,
+        "numeric_patterns": 2380,
+        "pipe_lines": 28
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_키움증권_기타_3월 실적은 아쉽지만 주가 낙폭은 과도하다.pdf",
+      "raw": {
+        "chars": 11063,
+        "numeric_patterns": 663,
+        "pipe_lines": 8
+      },
+      "A": {
+        "chars": 5503,
+        "numeric_patterns": 155,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10497,
+        "numeric_patterns": 663,
+        "pipe_lines": 8
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_키움증권_음식료_키움 음식료 Weekly (4_6).pdf",
+      "raw": {
+        "chars": 12542,
+        "numeric_patterns": 1208,
+        "pipe_lines": 16
+      },
+      "A": {
+        "chars": 1930,
+        "numeric_patterns": 57,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 12234,
+        "numeric_patterns": 1208,
+        "pipe_lines": 16
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_키움증권_제약_제약_바이오_의료기기_ Kiwoom Healthcare 종...pdf",
+      "raw": {
+        "chars": 24909,
+        "numeric_patterns": 2394,
+        "pipe_lines": 28
+      },
+      "A": {
+        "chars": 7035,
+        "numeric_patterns": 395,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 23748,
+        "numeric_patterns": 2394,
+        "pipe_lines": 28
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260408_키움증권_제약_가치의 귀환.pdf",
+      "raw": {
+        "chars": 80757,
+        "numeric_patterns": 4132,
+        "pipe_lines": 117
+      },
+      "A": {
+        "chars": 372,
+        "numeric_patterns": 18,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 343,
+        "numeric_patterns": 21,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_키움증권_증권_1Q26 Pre_ 모두 사이좋게 역대급 실적.pdf",
+      "raw": {
+        "chars": 7031,
+        "numeric_patterns": 555,
+        "pipe_lines": 7
+      },
+      "A": {
+        "chars": 2459,
+        "numeric_patterns": 62,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6754,
+        "numeric_patterns": 555,
+        "pipe_lines": 7
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260409_키움증권_유틸리티_양수겸장_ 태양광 개발_발전 사업에서 찾는 ...pdf",
+      "raw": {
+        "chars": 60443,
+        "numeric_patterns": 2102,
+        "pipe_lines": 19
+      },
+      "A": {
+        "chars": 538,
+        "numeric_patterns": 24,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 486,
+        "numeric_patterns": 23,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_키움증권_반도체_반도체_ 2027년~2028년, AI CapEx 증가율 둔...pdf",
+      "raw": {
+        "chars": 4197,
+        "numeric_patterns": 251,
+        "pipe_lines": 15
+      },
+      "A": {
+        "chars": 693,
+        "numeric_patterns": 14,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3482,
+        "numeric_patterns": 247,
+        "pipe_lines": 15
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_키움증권_음식료_키움 음식료 Weekly (4_13).pdf",
+      "raw": {
+        "chars": 12515,
+        "numeric_patterns": 1214,
+        "pipe_lines": 16
+      },
+      "A": {
+        "chars": 1938,
+        "numeric_patterns": 63,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 12213,
+        "numeric_patterns": 1214,
+        "pipe_lines": 16
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_키움증권_제약_제약_바이오_의료기기_ Kiwoom Healthcare 종...pdf",
+      "raw": {
+        "chars": 25065,
+        "numeric_patterns": 2427,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 7394,
+        "numeric_patterns": 393,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 23917,
+        "numeric_patterns": 2427,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_키움증권_유통_1Q26 Preview_ 추정치 상향을 주도하는 백화...pdf",
+      "raw": {
+        "chars": 36051,
+        "numeric_patterns": 3670,
+        "pipe_lines": 81
+      },
+      "A": {
+        "chars": 4911,
+        "numeric_patterns": 119,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 35521,
+        "numeric_patterns": 3670,
+        "pipe_lines": 81
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260417_키움증권_건설_건설 코멘트_ 영국 내 SMR 사업 본격화 속 DL...pdf",
+      "raw": {
+        "chars": 1921,
+        "numeric_patterns": 31,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1176,
+        "numeric_patterns": 24,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1218,
+        "numeric_patterns": 27,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_키움증권_음식료_키움 음식료 Weekly (4_20).pdf",
+      "raw": {
+        "chars": 12746,
+        "numeric_patterns": 1213,
+        "pipe_lines": 16
+      },
+      "A": {
+        "chars": 2019,
+        "numeric_patterns": 56,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 12430,
+        "numeric_patterns": 1213,
+        "pipe_lines": 16
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_키움증권_제약_제약_바이오_의료기기_ Kiwoom Healthcare 종...pdf",
+      "raw": {
+        "chars": 25855,
+        "numeric_patterns": 2563,
+        "pipe_lines": 10
+      },
+      "A": {
+        "chars": 6869,
+        "numeric_patterns": 446,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 24636,
+        "numeric_patterns": 2563,
+        "pipe_lines": 10
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260422_키움증권_음식료_음식료 1Q26 Preview_ 전분기 부진에서 반등...pdf",
+      "raw": {
+        "chars": 50632,
+        "numeric_patterns": 4896,
+        "pipe_lines": 102
+      },
+      "A": {
+        "chars": 6847,
+        "numeric_patterns": 138,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 50018,
+        "numeric_patterns": 4896,
+        "pipe_lines": 102
+      },
+      "unverified_tables": 12,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260423_키움증권_제약_제약_바이오 인싸이트_ 1Q26 기술 거래 트렌...pdf",
+      "raw": {
+        "chars": 4127,
+        "numeric_patterns": 170,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2724,
+        "numeric_patterns": 97,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3352,
+        "numeric_patterns": 167,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_하나증권_기타_태양열은 호르무즈를 건너지 않는다.pdf",
+      "raw": {
+        "chars": 57607,
+        "numeric_patterns": 4647,
+        "pipe_lines": 171
+      },
+      "A": {
+        "chars": 11468,
+        "numeric_patterns": 615,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 56291,
+        "numeric_patterns": 4647,
+        "pipe_lines": 171
+      },
+      "unverified_tables": 18,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_하나증권_반도체_좋은 업황과 Capex 증가.pdf",
+      "raw": {
+        "chars": 63095,
+        "numeric_patterns": 5606,
+        "pipe_lines": 359
+      },
+      "A": {
+        "chars": 3943,
+        "numeric_patterns": 105,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 61738,
+        "numeric_patterns": 5606,
+        "pipe_lines": 359
+      },
+      "unverified_tables": 24,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_하나증권_에너지_에너지 가격 급등과 수요 탄력도.pdf",
+      "raw": {
+        "chars": 42699,
+        "numeric_patterns": 2043,
+        "pipe_lines": 39
+      },
+      "A": {
+        "chars": 25891,
+        "numeric_patterns": 1099,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 39893,
+        "numeric_patterns": 2043,
+        "pipe_lines": 39
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_하나증권_은행_PBR 아직도 낮고, 실적도 편안하다.pdf",
+      "raw": {
+        "chars": 10849,
+        "numeric_patterns": 660,
+        "pipe_lines": 35
+      },
+      "A": {
+        "chars": 3828,
+        "numeric_patterns": 76,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10518,
+        "numeric_patterns": 660,
+        "pipe_lines": 35
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_하나증권_음식료_1~2월 분위기 + 자산 효율화 현황.pdf",
+      "raw": {
+        "chars": 21062,
+        "numeric_patterns": 1306,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 3761,
+        "numeric_patterns": 96,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20583,
+        "numeric_patterns": 1306,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_하나증권_자동차_자동차 업종 내 저PBR을 주목하자.pdf",
+      "raw": {
+        "chars": 2797,
+        "numeric_patterns": 75,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1823,
+        "numeric_patterns": 51,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2476,
+        "numeric_patterns": 75,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_하나증권_철강금속_중국철강협회, 올해 중국 철강 수요 소폭 감...pdf",
+      "raw": {
+        "chars": 70513,
+        "numeric_patterns": 5136,
+        "pipe_lines": 152
+      },
+      "A": {
+        "chars": 3097,
+        "numeric_patterns": 135,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 69822,
+        "numeric_patterns": 5136,
+        "pipe_lines": 152
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260324_하나증권_건설_저PBR 관심 부각 vs 자재 수급 우려.pdf",
+      "raw": {
+        "chars": 15935,
+        "numeric_patterns": 1345,
+        "pipe_lines": 116
+      },
+      "A": {
+        "chars": 3429,
+        "numeric_patterns": 98,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 15515,
+        "numeric_patterns": 1345,
+        "pipe_lines": 116
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260324_하나증권_자동차_중국 유니트리의 상장 사전심사 통과.pdf",
+      "raw": {
+        "chars": 8267,
+        "numeric_patterns": 442,
+        "pipe_lines": 22
+      },
+      "A": {
+        "chars": 2963,
+        "numeric_patterns": 176,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7668,
+        "numeric_patterns": 433,
+        "pipe_lines": 22
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260325_하나증권_유틸리티_REC 기준가격 안정화 예상.pdf",
+      "raw": {
+        "chars": 7782,
+        "numeric_patterns": 444,
+        "pipe_lines": 10
+      },
+      "A": {
+        "chars": 1594,
+        "numeric_patterns": 47,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7480,
+        "numeric_patterns": 444,
+        "pipe_lines": 10
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260325_하나증권_음식료_전쟁이 촉발한 영업환경 변화 및 투자 전략.pdf",
+      "raw": {
+        "chars": 2592,
+        "numeric_patterns": 62,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1486,
+        "numeric_patterns": 25,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2191,
+        "numeric_patterns": 62,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260325_하나증권_증권_위기를 기회로.pdf",
+      "raw": {
+        "chars": 4639,
+        "numeric_patterns": 195,
+        "pipe_lines": 9
+      },
+      "A": {
+        "chars": 1546,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4266,
+        "numeric_patterns": 195,
+        "pipe_lines": 9
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_하나증권_기타_KF-21, 꿈★은 이루어져야만 한다.pdf",
+      "raw": {
+        "chars": 63034,
+        "numeric_patterns": 3048,
+        "pipe_lines": 377
+      },
+      "A": {
+        "chars": 22804,
+        "numeric_patterns": 611,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 61758,
+        "numeric_patterns": 3048,
+        "pipe_lines": 377
+      },
+      "unverified_tables": 21,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260326_하나증권_통신_이번엔 길게 많이 오릅니다.pdf",
+      "raw": {
+        "chars": 2767,
+        "numeric_patterns": 69,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1826,
+        "numeric_patterns": 54,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2439,
+        "numeric_patterns": 69,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_하나증권_건설_해외EPC 4Q25 실발 분석_ 좋은 실적 유지 중.pdf",
+      "raw": {
+        "chars": 6091,
+        "numeric_patterns": 190,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 2920,
+        "numeric_patterns": 102,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5441,
+        "numeric_patterns": 190,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_하나증권_반도체_Google의 Turbo Quant와 AI생태계 및 메모리 ...pdf",
+      "raw": {
+        "chars": 4091,
+        "numeric_patterns": 57,
+        "pipe_lines": 8
+      },
+      "A": {
+        "chars": 2730,
+        "numeric_patterns": 25,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3699,
+        "numeric_patterns": 57,
+        "pipe_lines": 8
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_하나증권_반도체_Trend Force 메모리 가격 전망치 상향 조정.pdf",
+      "raw": {
+        "chars": 3987,
+        "numeric_patterns": 301,
+        "pipe_lines": 24
+      },
+      "A": {
+        "chars": 1898,
+        "numeric_patterns": 105,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3711,
+        "numeric_patterns": 301,
+        "pipe_lines": 24
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_하나증권_유틸리티_노후 석탄 폐지 일정 연기 가능성.pdf",
+      "raw": {
+        "chars": 14582,
+        "numeric_patterns": 931,
+        "pipe_lines": 45
+      },
+      "A": {
+        "chars": 5314,
+        "numeric_patterns": 144,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13983,
+        "numeric_patterns": 931,
+        "pipe_lines": 45
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_하나증권_통신_하루라도 빨리 통신장비주 사세요.pdf",
+      "raw": {
+        "chars": 12026,
+        "numeric_patterns": 568,
+        "pipe_lines": 21
+      },
+      "A": {
+        "chars": 4412,
+        "numeric_patterns": 143,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 11291,
+        "numeric_patterns": 568,
+        "pipe_lines": 21
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_하나증권_기타_AI 에이전트, 대중화와 함께 경쟁 심화.pdf",
+      "raw": {
+        "chars": 2699,
+        "numeric_patterns": 27,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1863,
+        "numeric_patterns": 15,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2398,
+        "numeric_patterns": 27,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_하나증권_기타_수급보다는 가격.pdf",
+      "raw": {
+        "chars": 57285,
+        "numeric_patterns": 4642,
+        "pipe_lines": 170
+      },
+      "A": {
+        "chars": 11292,
+        "numeric_patterns": 613,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 55969,
+        "numeric_patterns": 4642,
+        "pipe_lines": 170
+      },
+      "unverified_tables": 18,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_하나증권_반도체_흔들리는 센티먼트. 견고한 펀더멘털.pdf",
+      "raw": {
+        "chars": 62507,
+        "numeric_patterns": 5586,
+        "pipe_lines": 358
+      },
+      "A": {
+        "chars": 3436,
+        "numeric_patterns": 80,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 61166,
+        "numeric_patterns": 5586,
+        "pipe_lines": 358
+      },
+      "unverified_tables": 23,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_하나증권_에너지_이란 전쟁 장기화 전망 우세.pdf",
+      "raw": {
+        "chars": 42792,
+        "numeric_patterns": 2033,
+        "pipe_lines": 39
+      },
+      "A": {
+        "chars": 26102,
+        "numeric_patterns": 1091,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 40014,
+        "numeric_patterns": 2033,
+        "pipe_lines": 39
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_하나증권_은행_국내 기관 은행주 순매수 확대 중.pdf",
+      "raw": {
+        "chars": 10913,
+        "numeric_patterns": 667,
+        "pipe_lines": 35
+      },
+      "A": {
+        "chars": 3779,
+        "numeric_patterns": 77,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10582,
+        "numeric_patterns": 667,
+        "pipe_lines": 35
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_하나증권_자동차_미국 안보 로보틱스 법 발의의 의미.pdf",
+      "raw": {
+        "chars": 2832,
+        "numeric_patterns": 39,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 2035,
+        "numeric_patterns": 25,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2548,
+        "numeric_patterns": 39,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260330_하나증권_철강금속_아시아 철강 가격 한동안 강세 지속 전망.pdf",
+      "raw": {
+        "chars": 70253,
+        "numeric_patterns": 5144,
+        "pipe_lines": 152
+      },
+      "A": {
+        "chars": 3138,
+        "numeric_patterns": 140,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 69562,
+        "numeric_patterns": 5144,
+        "pipe_lines": 152
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_하나증권_건설_호르무즈 해협 폐쇄 장기화 영향.pdf",
+      "raw": {
+        "chars": 16165,
+        "numeric_patterns": 1305,
+        "pipe_lines": 116
+      },
+      "A": {
+        "chars": 3828,
+        "numeric_patterns": 82,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 15729,
+        "numeric_patterns": 1305,
+        "pipe_lines": 116
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_하나증권_기타_Battery_ Pivot to Security.pdf",
+      "raw": {
+        "chars": 8037,
+        "numeric_patterns": 548,
+        "pipe_lines": 46
+      },
+      "A": {
+        "chars": 2115,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7673,
+        "numeric_patterns": 548,
+        "pipe_lines": 46
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_하나증권_기타_알아두면 쓸모있는 콘텐츠 캘린더.pdf",
+      "raw": {
+        "chars": 994,
+        "numeric_patterns": 29,
+        "pipe_lines": 5
+      },
+      "A": {
+        "chars": 401,
+        "numeric_patterns": 8,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 966,
+        "numeric_patterns": 29,
+        "pipe_lines": 5
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260331_하나증권_통신_1분기 실적_배당이 주가 방향성 결정할 전망.pdf",
+      "raw": {
+        "chars": 14778,
+        "numeric_patterns": 472,
+        "pipe_lines": 35
+      },
+      "A": {
+        "chars": 8730,
+        "numeric_patterns": 190,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 14042,
+        "numeric_patterns": 472,
+        "pipe_lines": 35
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_하나증권_항공운송_전쟁 장기화 시나리오에서의 운송주 투자 전...pdf",
+      "raw": {
+        "chars": 2179,
+        "numeric_patterns": 28,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1219,
+        "numeric_patterns": 14,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1811,
+        "numeric_patterns": 28,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260401_하나증권_자동차_글로벌 친환경차_2차전지 Monthly(2026년 2월...pdf",
+      "raw": {
+        "chars": 35876,
+        "numeric_patterns": 2806,
+        "pipe_lines": 113
+      },
+      "A": {
+        "chars": 5531,
+        "numeric_patterns": 375,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 35186,
+        "numeric_patterns": 2806,
+        "pipe_lines": 113
+      },
+      "unverified_tables": 10,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260401_하나증권_자동차_현대차 자율주행 로드맵과 엔비디아와의 협업.pdf",
+      "raw": {
+        "chars": 5188,
+        "numeric_patterns": 44,
+        "pipe_lines": 14
+      },
+      "A": {
+        "chars": 1876,
+        "numeric_patterns": 11,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4874,
+        "numeric_patterns": 44,
+        "pipe_lines": 14
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_하나증권_기타_유럽_북미로 확장되는 한화에어로스페이스의 ...pdf",
+      "raw": {
+        "chars": 3187,
+        "numeric_patterns": 97,
+        "pipe_lines": 34
+      },
+      "A": {
+        "chars": 1745,
+        "numeric_patterns": 45,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2900,
+        "numeric_patterns": 97,
+        "pipe_lines": 34
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_하나증권_증권_3월 업종 Check.pdf",
+      "raw": {
+        "chars": 4405,
+        "numeric_patterns": 186,
+        "pipe_lines": 5
+      },
+      "A": {
+        "chars": 1694,
+        "numeric_patterns": 64,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4004,
+        "numeric_patterns": 186,
+        "pipe_lines": 5
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_하나증권_기타_미국의 NATO 탈퇴 위협 시즌2.pdf",
+      "raw": {
+        "chars": 5396,
+        "numeric_patterns": 46,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 4570,
+        "numeric_patterns": 32,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5076,
+        "numeric_patterns": 46,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_하나증권_기타_이 가격에선 FOLD는 없습니다.pdf",
+      "raw": {
+        "chars": 26862,
+        "numeric_patterns": 2773,
+        "pipe_lines": 43
+      },
+      "A": {
+        "chars": 6579,
+        "numeric_patterns": 452,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 26359,
+        "numeric_patterns": 2773,
+        "pipe_lines": 43
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_하나증권_바이오_하나 Biweekly 제약_바이오_ 정상화 되어 돌...pdf",
+      "raw": {
+        "chars": 36166,
+        "numeric_patterns": 1206,
+        "pipe_lines": 66
+      },
+      "A": {
+        "chars": 23645,
+        "numeric_patterns": 553,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 35111,
+        "numeric_patterns": 1206,
+        "pipe_lines": 66
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_하나증권_유틸리티_2주만 지나면 좋아질까.pdf",
+      "raw": {
+        "chars": 14475,
+        "numeric_patterns": 907,
+        "pipe_lines": 45
+      },
+      "A": {
+        "chars": 5319,
+        "numeric_patterns": 137,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13869,
+        "numeric_patterns": 907,
+        "pipe_lines": 45
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_하나증권_자동차_완성차 도매판매 동향(2026년 3월).pdf",
+      "raw": {
+        "chars": 7023,
+        "numeric_patterns": 518,
+        "pipe_lines": 20
+      },
+      "A": {
+        "chars": 2728,
+        "numeric_patterns": 172,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6717,
+        "numeric_patterns": 518,
+        "pipe_lines": 20
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260403_하나증권_통신_무선 통신장비주 매수 서둘러야.pdf",
+      "raw": {
+        "chars": 12255,
+        "numeric_patterns": 514,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 4773,
+        "numeric_patterns": 100,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 11503,
+        "numeric_patterns": 514,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_하나증권_기타_ESS 성장 지속, 기대감 없는 EV의 반등.pdf",
+      "raw": {
+        "chars": 56427,
+        "numeric_patterns": 4550,
+        "pipe_lines": 156
+      },
+      "A": {
+        "chars": 10900,
+        "numeric_patterns": 572,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 55083,
+        "numeric_patterns": 4550,
+        "pipe_lines": 156
+      },
+      "unverified_tables": 16,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_하나증권_반도체_삼성전자 잠정 실적 발표. 숫자로 입증될 업...pdf",
+      "raw": {
+        "chars": 63222,
+        "numeric_patterns": 5641,
+        "pipe_lines": 358
+      },
+      "A": {
+        "chars": 4096,
+        "numeric_patterns": 113,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 61868,
+        "numeric_patterns": 5641,
+        "pipe_lines": 358
+      },
+      "unverified_tables": 23,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_하나증권_에너지_남아도는 가스를 태워 없애는 미국.pdf",
+      "raw": {
+        "chars": 46790,
+        "numeric_patterns": 2200,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 28560,
+        "numeric_patterns": 1153,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 43932,
+        "numeric_patterns": 2200,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_하나증권_은행_1Q 호실적 지속 기대. 다만 자본비율은 한시...pdf",
+      "raw": {
+        "chars": 41741,
+        "numeric_patterns": 3543,
+        "pipe_lines": 120
+      },
+      "A": {
+        "chars": 5006,
+        "numeric_patterns": 271,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 40514,
+        "numeric_patterns": 3543,
+        "pipe_lines": 120
+      },
+      "unverified_tables": 15,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_하나증권_은행_편안한 흐름 지속될 전망.pdf",
+      "raw": {
+        "chars": 10837,
+        "numeric_patterns": 676,
+        "pipe_lines": 35
+      },
+      "A": {
+        "chars": 3820,
+        "numeric_patterns": 92,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10506,
+        "numeric_patterns": 676,
+        "pipe_lines": 35
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_하나증권_음식료_CJ제일제당 주가 반등과 아미노산 가격 + 3월...pdf",
+      "raw": {
+        "chars": 21285,
+        "numeric_patterns": 1330,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 4107,
+        "numeric_patterns": 121,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20792,
+        "numeric_patterns": 1330,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260406_하나증권_철강금속_최근 지정학적 리스크의 철강 산업 영향(Pros...pdf",
+      "raw": {
+        "chars": 71368,
+        "numeric_patterns": 5159,
+        "pipe_lines": 152
+      },
+      "A": {
+        "chars": 4052,
+        "numeric_patterns": 130,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 70667,
+        "numeric_patterns": 5159,
+        "pipe_lines": 152
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260407_하나증권_건설_테마는 재건 기대감으로.pdf",
+      "raw": {
+        "chars": 16412,
+        "numeric_patterns": 1333,
+        "pipe_lines": 119
+      },
+      "A": {
+        "chars": 3656,
+        "numeric_patterns": 74,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 15979,
+        "numeric_patterns": 1333,
+        "pipe_lines": 119
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260407_하나증권_여행_여행 가기 쉽지 않네요.pdf",
+      "raw": {
+        "chars": 15651,
+        "numeric_patterns": 1663,
+        "pipe_lines": 32
+      },
+      "A": {
+        "chars": 2745,
+        "numeric_patterns": 226,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 15194,
+        "numeric_patterns": 1663,
+        "pipe_lines": 32
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_하나증권_미디어_15개 분기 연속 하락세인 TV광고.pdf",
+      "raw": {
+        "chars": 19591,
+        "numeric_patterns": 2066,
+        "pipe_lines": 58
+      },
+      "A": {
+        "chars": 3357,
+        "numeric_patterns": 264,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 19213,
+        "numeric_patterns": 2066,
+        "pipe_lines": 58
+      },
+      "unverified_tables": 8,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_하나증권_자동차_완성차 1분기 프리뷰_ 로봇 및 자율주행 모멘...pdf",
+      "raw": {
+        "chars": 7856,
+        "numeric_patterns": 646,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 1937,
+        "numeric_patterns": 62,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7557,
+        "numeric_patterns": 646,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260408_하나증권_통신_스페이스X가 통신산업에 진출한다면_.pdf",
+      "raw": {
+        "chars": 2653,
+        "numeric_patterns": 28,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1839,
+        "numeric_patterns": 17,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2367,
+        "numeric_patterns": 28,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260409_하나증권_기타_[CERAWeek 2026 참관기] Reshaping the Energ...pdf",
+      "raw": {
+        "chars": 51528,
+        "numeric_patterns": 1222,
+        "pipe_lines": 174
+      },
+      "A": {
+        "chars": 29348,
+        "numeric_patterns": 488,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 49585,
+        "numeric_patterns": 1222,
+        "pipe_lines": 174
+      },
+      "unverified_tables": 22,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260409_하나증권_기타_중동 무기수출에 우호적인 환경.pdf",
+      "raw": {
+        "chars": 2557,
+        "numeric_patterns": 36,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1662,
+        "numeric_patterns": 17,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2192,
+        "numeric_patterns": 36,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260409_하나증권_기타_형 만한 아우를 기다리며.pdf",
+      "raw": {
+        "chars": 31395,
+        "numeric_patterns": 2860,
+        "pipe_lines": 51
+      },
+      "A": {
+        "chars": 7336,
+        "numeric_patterns": 429,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 30743,
+        "numeric_patterns": 2860,
+        "pipe_lines": 51
+      },
+      "unverified_tables": 12,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260409_하나증권_인터넷포탈_결국 관심은 돌아옵니다.pdf",
+      "raw": {
+        "chars": 22783,
+        "numeric_patterns": 1894,
+        "pipe_lines": 40
+      },
+      "A": {
+        "chars": 5513,
+        "numeric_patterns": 275,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 22187,
+        "numeric_patterns": 1894,
+        "pipe_lines": 40
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_하나증권_건설_건설 Monthly_ 4월_ 이란 그 이후.pdf",
+      "raw": {
+        "chars": 86685,
+        "numeric_patterns": 8535,
+        "pipe_lines": 548
+      },
+      "A": {
+        "chars": 8507,
+        "numeric_patterns": 302,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 84759,
+        "numeric_patterns": 8535,
+        "pipe_lines": 548
+      },
+      "unverified_tables": 27,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_하나증권_유틸리티_유틸리티 Weekly.pdf",
+      "raw": {
+        "chars": 13971,
+        "numeric_patterns": 854,
+        "pipe_lines": 45
+      },
+      "A": {
+        "chars": 5120,
+        "numeric_patterns": 127,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13370,
+        "numeric_patterns": 854,
+        "pipe_lines": 45
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_하나증권_통신_5G SA를 준비하는 자세 견지해야.pdf",
+      "raw": {
+        "chars": 12142,
+        "numeric_patterns": 546,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 4689,
+        "numeric_patterns": 132,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 11386,
+        "numeric_patterns": 546,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260410_하나증권_항공운송_3월 인천공항 수송실적_ 1분기 좋다, 하지만...pdf",
+      "raw": {
+        "chars": 30590,
+        "numeric_patterns": 2217,
+        "pipe_lines": 79
+      },
+      "A": {
+        "chars": 1259,
+        "numeric_patterns": 54,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 30225,
+        "numeric_patterns": 2217,
+        "pipe_lines": 79
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_하나증권_기타_고유가만 해결되면 가파른 반등 전망.pdf",
+      "raw": {
+        "chars": 13029,
+        "numeric_patterns": 1349,
+        "pipe_lines": 23
+      },
+      "A": {
+        "chars": 2447,
+        "numeric_patterns": 184,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 12533,
+        "numeric_patterns": 1349,
+        "pipe_lines": 23
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_하나증권_기타_배터리 비중 확대 필요.pdf",
+      "raw": {
+        "chars": 56546,
+        "numeric_patterns": 4474,
+        "pipe_lines": 154
+      },
+      "A": {
+        "chars": 11096,
+        "numeric_patterns": 535,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 55212,
+        "numeric_patterns": 4474,
+        "pipe_lines": 154
+      },
+      "unverified_tables": 16,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_하나증권_반도체_1분기 가격 강세 확인. 2분기도 상향 가능성 ...pdf",
+      "raw": {
+        "chars": 63292,
+        "numeric_patterns": 5659,
+        "pipe_lines": 358
+      },
+      "A": {
+        "chars": 4199,
+        "numeric_patterns": 109,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 61979,
+        "numeric_patterns": 5659,
+        "pipe_lines": 358
+      },
+      "unverified_tables": 23,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_하나증권_에너지_단기 불확실성이 중장기 반사수혜보다 크다.pdf",
+      "raw": {
+        "chars": 49695,
+        "numeric_patterns": 2304,
+        "pipe_lines": 53
+      },
+      "A": {
+        "chars": 30870,
+        "numeric_patterns": 1229,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 46684,
+        "numeric_patterns": 2304,
+        "pipe_lines": 53
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_하나증권_유틸리티_2월 전력통계월보_ 53개월만에 판매단가 하락.pdf",
+      "raw": {
+        "chars": 7736,
+        "numeric_patterns": 675,
+        "pipe_lines": 9
+      },
+      "A": {
+        "chars": 1632,
+        "numeric_patterns": 76,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7431,
+        "numeric_patterns": 675,
+        "pipe_lines": 9
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_하나증권_은행_시중금리 하락전환했지만 환율도 큰폭 하락.pdf",
+      "raw": {
+        "chars": 10842,
+        "numeric_patterns": 685,
+        "pipe_lines": 35
+      },
+      "A": {
+        "chars": 3897,
+        "numeric_patterns": 101,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10512,
+        "numeric_patterns": 685,
+        "pipe_lines": 35
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_하나증권_음식료_Weekly Comment_ 1분기 동향_ 2분기 전망 → ...pdf",
+      "raw": {
+        "chars": 21279,
+        "numeric_patterns": 1302,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 4207,
+        "numeric_patterns": 95,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20902,
+        "numeric_patterns": 1302,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260413_하나증권_철강금속_철강금속 Weekly(2026.04.13)_ 글로벌 철강가...pdf",
+      "raw": {
+        "chars": 70371,
+        "numeric_patterns": 5127,
+        "pipe_lines": 152
+      },
+      "A": {
+        "chars": 3192,
+        "numeric_patterns": 126,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 69685,
+        "numeric_patterns": 5127,
+        "pipe_lines": 152
+      },
+      "unverified_tables": 11,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260414_하나증권_건설_건설 Weekly_ 단기 변동성 심화, 장기 방향성...pdf",
+      "raw": {
+        "chars": 16049,
+        "numeric_patterns": 1327,
+        "pipe_lines": 114
+      },
+      "A": {
+        "chars": 3623,
+        "numeric_patterns": 89,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 15630,
+        "numeric_patterns": 1327,
+        "pipe_lines": 114
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260414_하나증권_기타_알아두면 쓸모있는 콘텐츠 캘린더.pdf",
+      "raw": {
+        "chars": 1055,
+        "numeric_patterns": 30,
+        "pipe_lines": 5
+      },
+      "A": {
+        "chars": 414,
+        "numeric_patterns": 9,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1019,
+        "numeric_patterns": 30,
+        "pipe_lines": 5
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_하나증권_통신_진짜는 이제부터 시작입니다.pdf",
+      "raw": {
+        "chars": 2654,
+        "numeric_patterns": 46,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1813,
+        "numeric_patterns": 35,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2362,
+        "numeric_patterns": 46,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260416_하나증권_기타_3월 ESS Battery _ 유럽 Grid ESS 증가.pdf",
+      "raw": {
+        "chars": 7153,
+        "numeric_patterns": 273,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 3696,
+        "numeric_patterns": 157,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6682,
+        "numeric_patterns": 273,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260416_하나증권_유틸리티_SMP 상한제 재시행 시 발동 조건은 충족 가능...pdf",
+      "raw": {
+        "chars": 2604,
+        "numeric_patterns": 94,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1698,
+        "numeric_patterns": 69,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2261,
+        "numeric_patterns": 94,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_하나증권_바이오_하나 Biweekly 제약_바이오_ 뛰어오르려면 발...pdf",
+      "raw": {
+        "chars": 30051,
+        "numeric_patterns": 1074,
+        "pipe_lines": 77
+      },
+      "A": {
+        "chars": 16189,
+        "numeric_patterns": 407,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 29012,
+        "numeric_patterns": 1074,
+        "pipe_lines": 77
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_하나증권_에너지_1Q26 Pre_ 내가 웃는게 웃는게 아냐.pdf",
+      "raw": {
+        "chars": 147545,
+        "numeric_patterns": 13266,
+        "pipe_lines": 217
+      },
+      "A": {
+        "chars": 20142,
+        "numeric_patterns": 1541,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 146450,
+        "numeric_patterns": 13266,
+        "pipe_lines": 217
+      },
+      "unverified_tables": 32,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260417_하나증권_유틸리티_재생열 의무화 제도와 LNG 발전소.pdf",
+      "raw": {
+        "chars": 14054,
+        "numeric_patterns": 841,
+        "pipe_lines": 45
+      },
+      "A": {
+        "chars": 5156,
+        "numeric_patterns": 107,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 13452,
+        "numeric_patterns": 841,
+        "pipe_lines": 45
+      },
+      "unverified_tables": 6,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_하나증권_기타_Arsenal of Democracy.pdf",
+      "raw": {
+        "chars": 56063,
+        "numeric_patterns": 4548,
+        "pipe_lines": 135
+      },
+      "A": {
+        "chars": 12182,
+        "numeric_patterns": 587,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 54704,
+        "numeric_patterns": 4548,
+        "pipe_lines": 135
+      },
+      "unverified_tables": 16,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_하나증권_반도체_실적 시즌 진입. 기대되는 호실적.pdf",
+      "raw": {
+        "chars": 62835,
+        "numeric_patterns": 5658,
+        "pipe_lines": 358
+      },
+      "A": {
+        "chars": 3718,
+        "numeric_patterns": 99,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 61520,
+        "numeric_patterns": 5658,
+        "pipe_lines": 358
+      },
+      "unverified_tables": 23,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_하나증권_에너지_이번 주가 중요한 분수령.pdf",
+      "raw": {
+        "chars": 49260,
+        "numeric_patterns": 2267,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 30856,
+        "numeric_patterns": 1214,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 46293,
+        "numeric_patterns": 2267,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_하나증권_은행_자본규제 추가 완화로 2분기 CET 1 상당폭 상...pdf",
+      "raw": {
+        "chars": 10833,
+        "numeric_patterns": 683,
+        "pipe_lines": 35
+      },
+      "A": {
+        "chars": 3887,
+        "numeric_patterns": 99,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 10503,
+        "numeric_patterns": 683,
+        "pipe_lines": 35
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_하나증권_음식료_오리온 간담회 시사점.pdf",
+      "raw": {
+        "chars": 21321,
+        "numeric_patterns": 1294,
+        "pipe_lines": 52
+      },
+      "A": {
+        "chars": 4059,
+        "numeric_patterns": 89,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20821,
+        "numeric_patterns": 1294,
+        "pipe_lines": 52
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260420_하나증권_철강금속_WSA, 올해 전세계 철강 수요 소폭 증가 전망.pdf",
+      "raw": {
+        "chars": 70140,
+        "numeric_patterns": 5165,
+        "pipe_lines": 143
+      },
+      "A": {
+        "chars": 3053,
+        "numeric_patterns": 140,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 69440,
+        "numeric_patterns": 5165,
+        "pipe_lines": 143
+      },
+      "unverified_tables": 10,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260421_하나증권_건설_건설 Weekly_ 이번주 미국 이란간 합의가 변...pdf",
+      "raw": {
+        "chars": 16303,
+        "numeric_patterns": 1365,
+        "pipe_lines": 117
+      },
+      "A": {
+        "chars": 3630,
+        "numeric_patterns": 104,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 15873,
+        "numeric_patterns": 1365,
+        "pipe_lines": 117
+      },
+      "unverified_tables": 7,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260422_하나증권_기타_Patriot 요격미사일 수요와 공급_ 수급 불균...pdf",
+      "raw": {
+        "chars": 10178,
+        "numeric_patterns": 797,
+        "pipe_lines": 18
+      },
+      "A": {
+        "chars": 3761,
+        "numeric_patterns": 175,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 9786,
+        "numeric_patterns": 797,
+        "pipe_lines": 18
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260423_하나증권_조선_데이터센터향 중속엔진 공급계약 확인.pdf",
+      "raw": {
+        "chars": 1920,
+        "numeric_patterns": 29,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 1280,
+        "numeric_patterns": 20,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 1646,
+        "numeric_patterns": 29,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_한국IR협의회_기타_STO 플랫폼으로 선제적 진입은 경쟁 우위 요...pdf",
+      "raw": {
+        "chars": 74855,
+        "numeric_patterns": 1574,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 60679,
+        "numeric_patterns": 832,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 72707,
+        "numeric_patterns": 1573,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260327_한국IR협의회_기타_법제화 마무리, 진검승부의 시작.pdf",
+      "raw": {
+        "chars": 74849,
+        "numeric_patterns": 1574,
+        "pipe_lines": 0
+      },
+      "A": {
+        "chars": 60679,
+        "numeric_patterns": 832,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 72707,
+        "numeric_patterns": 1573,
+        "pipe_lines": 0
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_한국IR협의회_미디어_재평가의 조건.pdf",
+      "raw": {
+        "chars": 96544,
+        "numeric_patterns": 2331,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 82428,
+        "numeric_patterns": 1514,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 93871,
+        "numeric_patterns": 2330,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260323_한화투자증권_건설_퍼지는 온기 (주가 코멘트).pdf",
+      "raw": {
+        "chars": 5243,
+        "numeric_patterns": 260,
+        "pipe_lines": 14
+      },
+      "A": {
+        "chars": 1569,
+        "numeric_patterns": 23,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5067,
+        "numeric_patterns": 260,
+        "pipe_lines": 14
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_한화투자증권_반도체_차세대 통신 연결 기술 CPO(Co-Packaged Opti...pdf",
+      "raw": {
+        "chars": 5861,
+        "numeric_patterns": 33,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 4289,
+        "numeric_patterns": 8,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5797,
+        "numeric_patterns": 33,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260323_한화투자증권_은행_1월 연체율_ 모수 효과도 없이, 완연하게 둔...pdf",
+      "raw": {
+        "chars": 4354,
+        "numeric_patterns": 219,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 2682,
+        "numeric_patterns": 68,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4162,
+        "numeric_patterns": 219,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260324_한화투자증권_기타_[ESG & Transition] 통키[通 Keys] Transitio...pdf",
+      "raw": {
+        "chars": 7745,
+        "numeric_patterns": 628,
+        "pipe_lines": 32
+      },
+      "A": {
+        "chars": 1025,
+        "numeric_patterns": 34,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7425,
+        "numeric_patterns": 628,
+        "pipe_lines": 32
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260324_한화투자증권_기타_배터리 기술 평준화 시대, 서방권의 정책이 ...pdf",
+      "raw": {
+        "chars": 84306,
+        "numeric_patterns": 6453,
+        "pipe_lines": 232
+      },
+      "A": {
+        "chars": 28534,
+        "numeric_patterns": 1019,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 82858,
+        "numeric_patterns": 6453,
+        "pipe_lines": 232
+      },
+      "unverified_tables": 32,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_한화투자증권_기타_[RWA Weekly] Resolv 사태로 드러난 설계 리...pdf",
+      "raw": {
+        "chars": 3030,
+        "numeric_patterns": 33,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 2642,
+        "numeric_patterns": 22,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2973,
+        "numeric_patterns": 33,
+        "pipe_lines": 4
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260325_한화투자증권_지주회사_패러다임 시프트.pdf",
+      "raw": {
+        "chars": 95640,
+        "numeric_patterns": 5691,
+        "pipe_lines": 322
+      },
+      "A": {
+        "chars": 31785,
+        "numeric_patterns": 800,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 93989,
+        "numeric_patterns": 5691,
+        "pipe_lines": 322
+      },
+      "unverified_tables": 36,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260326_한화투자증권_기타_同中有異_ 같은 코인, 다른 시장.pdf",
+      "raw": {
+        "chars": 38381,
+        "numeric_patterns": 1410,
+        "pipe_lines": 145
+      },
+      "A": {
+        "chars": 28074,
+        "numeric_patterns": 768,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 37885,
+        "numeric_patterns": 1410,
+        "pipe_lines": 145
+      },
+      "unverified_tables": 21,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260326_한화투자증권_유통_2월 주요 유통업체 매출 동향 - 이런 성장률...pdf",
+      "raw": {
+        "chars": 8149,
+        "numeric_patterns": 903,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 1634,
+        "numeric_patterns": 46,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7738,
+        "numeric_patterns": 903,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260327_한화투자증권_은행_2월 은행 금리_ 월 평균 NIS는 전분기보다 5b...pdf",
+      "raw": {
+        "chars": 7408,
+        "numeric_patterns": 526,
+        "pipe_lines": 12
+      },
+      "A": {
+        "chars": 2728,
+        "numeric_patterns": 98,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7239,
+        "numeric_patterns": 526,
+        "pipe_lines": 12
+      },
+      "unverified_tables": 2,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260327_한화투자증권_항공운송_전쟁이라는 트리거.pdf",
+      "raw": {
+        "chars": 53156,
+        "numeric_patterns": 3932,
+        "pipe_lines": 92
+      },
+      "A": {
+        "chars": 12928,
+        "numeric_patterns": 244,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 50450,
+        "numeric_patterns": 3928,
+        "pipe_lines": 92
+      },
+      "unverified_tables": 15,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260331_한화투자증권_기타_[ESG & Transition] 통키[通 Keys] Transitio...pdf",
+      "raw": {
+        "chars": 7736,
+        "numeric_patterns": 623,
+        "pipe_lines": 32
+      },
+      "A": {
+        "chars": 1035,
+        "numeric_patterns": 34,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7400,
+        "numeric_patterns": 623,
+        "pipe_lines": 32
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260331_한화투자증권_기타_중국인 인바운드와 한국인 아웃바운드는 다릅...pdf",
+      "raw": {
+        "chars": 3849,
+        "numeric_patterns": 148,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 1753,
+        "numeric_patterns": 38,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3755,
+        "numeric_patterns": 148,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260331_한화투자증권_화장품_대형 제조사 우위 재부각 가능성.pdf",
+      "raw": {
+        "chars": 3019,
+        "numeric_patterns": 28,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 2741,
+        "numeric_patterns": 17,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 2998,
+        "numeric_patterns": 28,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260401_한화투자증권_보험_1Q26 Preview_ 제각각의 요인으로 부진한 실...pdf",
+      "raw": {
+        "chars": 32499,
+        "numeric_patterns": 2851,
+        "pipe_lines": 89
+      },
+      "A": {
+        "chars": 8636,
+        "numeric_patterns": 280,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 31987,
+        "numeric_patterns": 2851,
+        "pipe_lines": 89
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260401_한화투자증권_유통_백화점 전성시대_ 지금은 일본백화점의 24년...pdf",
+      "raw": {
+        "chars": 31815,
+        "numeric_patterns": 2916,
+        "pipe_lines": 53
+      },
+      "A": {
+        "chars": 6199,
+        "numeric_patterns": 98,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 30982,
+        "numeric_patterns": 2912,
+        "pipe_lines": 53
+      },
+      "unverified_tables": 9,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260402_한화투자증권_기타_[RWA Weekly] 양자 리스크, 시장은 ‘합의 ...pdf",
+      "raw": {
+        "chars": 5110,
+        "numeric_patterns": 27,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 4764,
+        "numeric_patterns": 16,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 5044,
+        "numeric_patterns": 27,
+        "pipe_lines": 4
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260402_한화투자증권_기타_EV Tracker 79.pdf",
+      "raw": {
+        "chars": 21341,
+        "numeric_patterns": 2059,
+        "pipe_lines": 26
+      },
+      "A": {
+        "chars": 3229,
+        "numeric_patterns": 138,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 20862,
+        "numeric_patterns": 2059,
+        "pipe_lines": 26
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260402_한화투자증권_기타_위성, 패권 전쟁의 다음 승부처.pdf",
+      "raw": {
+        "chars": 79277,
+        "numeric_patterns": 4374,
+        "pipe_lines": 168
+      },
+      "A": {
+        "chars": 38274,
+        "numeric_patterns": 887,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 78091,
+        "numeric_patterns": 4374,
+        "pipe_lines": 168
+      },
+      "unverified_tables": 23,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260403_한화투자증권_기타_[ESG] 상법 개정 이후 정기주총 - 지배구조, ...pdf",
+      "raw": {
+        "chars": 50092,
+        "numeric_patterns": 1547,
+        "pipe_lines": 99
+      },
+      "A": {
+        "chars": 29567,
+        "numeric_patterns": 483,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 49340,
+        "numeric_patterns": 1547,
+        "pipe_lines": 99
+      },
+      "unverified_tables": 13,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260406_한화투자증권_기타_Apr, ‘26_ 1Q OP 추정치 하향 필요. 비수기...pdf",
+      "raw": {
+        "chars": 52782,
+        "numeric_patterns": 4485,
+        "pipe_lines": 146
+      },
+      "A": {
+        "chars": 7697,
+        "numeric_patterns": 220,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 51877,
+        "numeric_patterns": 4485,
+        "pipe_lines": 146
+      },
+      "unverified_tables": 16,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260407_한화투자증권_기타_[ESG & Transition] 통키[通 Keys] Transitio...pdf",
+      "raw": {
+        "chars": 7787,
+        "numeric_patterns": 616,
+        "pipe_lines": 32
+      },
+      "A": {
+        "chars": 1039,
+        "numeric_patterns": 33,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7446,
+        "numeric_patterns": 616,
+        "pipe_lines": 32
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260407_한화투자증권_기타_월간 디지털자산 시장 동향 기관자금, RWA, D...pdf",
+      "raw": {
+        "chars": 9337,
+        "numeric_patterns": 167,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 7191,
+        "numeric_patterns": 139,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 6480,
+        "numeric_patterns": 152,
+        "pipe_lines": 1
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 1
+    },
+    {
+      "filename": "260407_한화투자증권_자동차_1Q25 실적 기저, 신차 효과 통한 증익 전환 ...pdf",
+      "raw": {
+        "chars": 20352,
+        "numeric_patterns": 1474,
+        "pipe_lines": 84
+      },
+      "A": {
+        "chars": 1898,
+        "numeric_patterns": 52,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 19798,
+        "numeric_patterns": 1474,
+        "pipe_lines": 84
+      },
+      "unverified_tables": 13,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260408_한화투자증권_은행_1Q26 Preview_ 실적 시즌 전후로 갖고 있어야...pdf",
+      "raw": {
+        "chars": 72899,
+        "numeric_patterns": 6523,
+        "pipe_lines": 192
+      },
+      "A": {
+        "chars": 15090,
+        "numeric_patterns": 608,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 71646,
+        "numeric_patterns": 6523,
+        "pipe_lines": 192
+      },
+      "unverified_tables": 23,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260409_한화투자증권_기타_[RWA Weekly] FDIC, 스테이블코인 감독 체계 ...pdf",
+      "raw": {
+        "chars": 3930,
+        "numeric_patterns": 24,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 3610,
+        "numeric_patterns": 13,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3870,
+        "numeric_patterns": 24,
+        "pipe_lines": 4
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260409_한화투자증권_기타_[디지털자산] AI x 블록체인 컨버전스.pdf",
+      "raw": {
+        "chars": 38691,
+        "numeric_patterns": 166,
+        "pipe_lines": 29
+      },
+      "A": {
+        "chars": 33049,
+        "numeric_patterns": 104,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 38172,
+        "numeric_patterns": 166,
+        "pipe_lines": 29
+      },
+      "unverified_tables": 4,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260409_한화투자증권_은행_3월 여수신_ 가계대 -0.1% YTD.pdf",
+      "raw": {
+        "chars": 4848,
+        "numeric_patterns": 192,
+        "pipe_lines": 11
+      },
+      "A": {
+        "chars": 2077,
+        "numeric_patterns": 46,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4717,
+        "numeric_patterns": 192,
+        "pipe_lines": 11
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260413_한화투자증권_자동차_HMG 미래 모빌리티(로봇_SDV) 전략의 수혜.pdf",
+      "raw": {
+        "chars": 3705,
+        "numeric_patterns": 42,
+        "pipe_lines": 4
+      },
+      "A": {
+        "chars": 1524,
+        "numeric_patterns": 15,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3619,
+        "numeric_patterns": 42,
+        "pipe_lines": 4
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_한화투자증권_기타_[ESG & Transition] 통키[通 Keys] Transitio...pdf",
+      "raw": {
+        "chars": 7731,
+        "numeric_patterns": 624,
+        "pipe_lines": 32
+      },
+      "A": {
+        "chars": 1029,
+        "numeric_patterns": 34,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7403,
+        "numeric_patterns": 624,
+        "pipe_lines": 32
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260414_한화투자증권_기타_KOSDAQ UNBOXING #1. 섹터별 유망종목.pdf",
+      "raw": {
+        "chars": 106616,
+        "numeric_patterns": 10052,
+        "pipe_lines": 294
+      },
+      "A": {
+        "chars": 31281,
+        "numeric_patterns": 1937,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 104872,
+        "numeric_patterns": 10052,
+        "pipe_lines": 294
+      },
+      "unverified_tables": 39,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260415_한화투자증권_기타_4월_ 디지털자산 정책 인사이트.pdf",
+      "raw": {
+        "chars": 19055,
+        "numeric_patterns": 311,
+        "pipe_lines": 60
+      },
+      "A": {
+        "chars": 12848,
+        "numeric_patterns": 155,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 18840,
+        "numeric_patterns": 311,
+        "pipe_lines": 60
+      },
+      "unverified_tables": 5,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260415_한화투자증권_기타_[RWA Weekly] SEC, ‘프론트엔드’ 선 긋기…...pdf",
+      "raw": {
+        "chars": 3476,
+        "numeric_patterns": 28,
+        "pipe_lines": 3
+      },
+      "A": {
+        "chars": 3128,
+        "numeric_patterns": 16,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 3419,
+        "numeric_patterns": 28,
+        "pipe_lines": 3
+      },
+      "unverified_tables": 0,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260417_한화투자증권_기타_양극재 3월 수출액 코멘트.pdf",
+      "raw": {
+        "chars": 12244,
+        "numeric_patterns": 1211,
+        "pipe_lines": 9
+      },
+      "A": {
+        "chars": 2136,
+        "numeric_patterns": 57,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 11931,
+        "numeric_patterns": 1211,
+        "pipe_lines": 9
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260420_한화투자증권_은행_2월 연체율_ 1월보다는 나쁘고, 근 3년래에선...pdf",
+      "raw": {
+        "chars": 4945,
+        "numeric_patterns": 299,
+        "pipe_lines": 13
+      },
+      "A": {
+        "chars": 2722,
+        "numeric_patterns": 77,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 4759,
+        "numeric_patterns": 299,
+        "pipe_lines": 13
+      },
+      "unverified_tables": 1,
+      "removed_blocks": 0
+    },
+    {
+      "filename": "260421_한화투자증권_기타_[ESG & Transition] 통키[通 Keys] Transitio...pdf",
+      "raw": {
+        "chars": 7724,
+        "numeric_patterns": 625,
+        "pipe_lines": 32
+      },
+      "A": {
+        "chars": 1020,
+        "numeric_patterns": 35,
+        "pipe_lines": 0
+      },
+      "B": {
+        "chars": 7394,
+        "numeric_patterns": 625,
+        "pipe_lines": 32
+      },
+      "unverified_tables": 3,
+      "removed_blocks": 0
+    }
+  ]
+}

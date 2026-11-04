@@ -1,0 +1,574 @@
+{
+  "summary": {
+    "pymupdf4llm": {
+      "mean_anchor_score": 0.385,
+      "pages_full_pass": 5,
+      "total_seconds": 3.1
+    },
+    "docling": {
+      "mean_anchor_score": 0.846,
+      "pages_full_pass": 11,
+      "total_seconds": 97.7
+    },
+    "docling+pic": {
+      "mean_anchor_score": 1.0,
+      "pages_full_pass": 13,
+      "total_seconds": 97.7
+    }
+  },
+  "pages": [
+    {
+      "id": "fixed_lng_table",
+      "mode": "row",
+      "anchors": [
+        "Papua LNG",
+        "PNG",
+        "2029",
+        "5.6",
+        "3.2",
+        "57"
+      ],
+      "pymupdf4llm": {
+        "score": 0.0,
+        "missing": [
+          "Papua LNG",
+          "PNG",
+          "2029",
+          "5.6",
+          "3.2",
+          "57"
+        ],
+        "seconds": 0.16,
+        "tables": 1,
+        "colN": 7,
+        "br": 52,
+        "chars": 1663
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 7.98,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 3322
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 7.98,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 3324
+      }
+    },
+    {
+      "id": "packed_1",
+      "mode": "row",
+      "anchors": [
+        "허경욱",
+        "예"
+      ],
+      "pymupdf4llm": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 0.15,
+        "tables": 1,
+        "colN": 2,
+        "br": 36,
+        "chars": 1439
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 3.55,
+        "tables": 2,
+        "colN": 0,
+        "br": 0,
+        "chars": 3372
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 3.55,
+        "tables": 2,
+        "colN": 0,
+        "br": 0,
+        "chars": 3374
+      }
+    },
+    {
+      "id": "packed_2",
+      "mode": "row",
+      "anchors": [
+        "#1,2",
+        "1970~1983",
+        "현대, 동아"
+      ],
+      "pymupdf4llm": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 0.46,
+        "tables": 1,
+        "colN": 1,
+        "br": 63,
+        "chars": 1756
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 9.02,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 3279
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 9.02,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 3281
+      }
+    },
+    {
+      "id": "misaligned_1",
+      "mode": "row",
+      "anchors": [
+        "301,500",
+        "177,000",
+        "28,700",
+        "47.88"
+      ],
+      "pymupdf4llm": {
+        "score": 0.0,
+        "missing": [
+          "301,500",
+          "177,000",
+          "28,700",
+          "47.88"
+        ],
+        "seconds": 0.46,
+        "tables": 1,
+        "colN": 0,
+        "br": 286,
+        "chars": 2839
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 15.34,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 5471
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 15.34,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 5473
+      }
+    },
+    {
+      "id": "misaligned_2",
+      "mode": "row",
+      "anchors": [
+        "TOYOTA",
+        "321,242",
+        "20.3",
+        "-0.2",
+        "6.3"
+      ],
+      "pymupdf4llm": {
+        "score": 0.0,
+        "missing": [
+          "TOYOTA",
+          "321,242",
+          "20.3",
+          "-0.2",
+          "6.3"
+        ],
+        "seconds": 0.27,
+        "tables": 1,
+        "colN": 0,
+        "br": 219,
+        "chars": 2396
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 9.37,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 3922
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 9.37,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 4272
+      }
+    },
+    {
+      "id": "aligned_2",
+      "mode": "row",
+      "anchors": [
+        "삼천당제약",
+        "648,000",
+        "152,004"
+      ],
+      "pymupdf4llm": {
+        "score": 0.0,
+        "missing": [
+          "삼천당제약",
+          "648,000",
+          "152,004"
+        ],
+        "seconds": 0.2,
+        "tables": 1,
+        "colN": 4,
+        "br": 54,
+        "chars": 1302
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 7.35,
+        "tables": 2,
+        "colN": 0,
+        "br": 0,
+        "chars": 3179
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 7.35,
+        "tables": 2,
+        "colN": 0,
+        "br": 0,
+        "chars": 3724
+      }
+    },
+    {
+      "id": "fixed_timeline_table",
+      "mode": "present",
+      "anchors": [
+        "Lattice",
+        "CFIUS"
+      ],
+      "pymupdf4llm": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 0.23,
+        "tables": 1,
+        "colN": 0,
+        "br": 20,
+        "chars": 2003
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 5.11,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 4479
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 5.11,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 4481
+      }
+    },
+    {
+      "id": "ok_2",
+      "mode": "row",
+      "anchors": [
+        "글로벌",
+        "1,351",
+        "1,308",
+        "-3.1",
+        "272",
+        "270"
+      ],
+      "pymupdf4llm": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 0.25,
+        "tables": 1,
+        "colN": 6,
+        "br": 0,
+        "chars": 1126
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 8.09,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 3994
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 8.09,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 4150
+      }
+    },
+    {
+      "id": "fin_multiheader_3",
+      "mode": "row",
+      "anchors": [
+        "매출액",
+        "44,408.0",
+        "48,287.0",
+        "46,721.0",
+        "46,839.0"
+      ],
+      "pymupdf4llm": {
+        "score": 0.0,
+        "missing": [
+          "매출액",
+          "44,408.0",
+          "48,287.0",
+          "46,721.0",
+          "46,839.0"
+        ],
+        "seconds": 0.3,
+        "tables": 1,
+        "colN": 1,
+        "br": 272,
+        "chars": 3184
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 15.61,
+        "tables": 3,
+        "colN": 0,
+        "br": 0,
+        "chars": 4122
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 15.61,
+        "tables": 3,
+        "colN": 0,
+        "br": 0,
+        "chars": 4124
+      }
+    },
+    {
+      "id": "graph_1",
+      "mode": "row",
+      "anchors": [
+        "순영업수익",
+        "515.1",
+        "605.6",
+        "628.6",
+        "691.4"
+      ],
+      "pymupdf4llm": {
+        "score": 0.0,
+        "missing": [
+          "순영업수익",
+          "515.1",
+          "605.6",
+          "628.6",
+          "691.4"
+        ],
+        "seconds": 0.32,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 611
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 12.5,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 3190
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 12.5,
+        "tables": 1,
+        "colN": 0,
+        "br": 0,
+        "chars": 3194
+      }
+    },
+    {
+      "id": "graph_2",
+      "mode": "present",
+      "anchors": [
+        "1,539",
+        "-342",
+        "-112",
+        "-19",
+        "-265",
+        "-5"
+      ],
+      "pymupdf4llm": {
+        "score": 0.0,
+        "missing": [
+          "1,539",
+          "-342",
+          "-112",
+          "-19",
+          "-265",
+          "-5"
+        ],
+        "seconds": 0.17,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 413
+      },
+      "docling": {
+        "score": 0.0,
+        "missing": [
+          "1,539",
+          "-342",
+          "-112",
+          "-19",
+          "-265",
+          "-5"
+        ],
+        "seconds": 1.52,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 408
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 1.52,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 1042
+      }
+    },
+    {
+      "id": "fixed_graph_missing",
+      "mode": "present",
+      "anchors": [
+        "4,011",
+        "3,987"
+      ],
+      "pymupdf4llm": {
+        "score": 0.0,
+        "missing": [
+          "4,011",
+          "3,987"
+        ],
+        "seconds": 0.04,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 160
+      },
+      "docling": {
+        "score": 0.0,
+        "missing": [
+          "4,011",
+          "3,987"
+        ],
+        "seconds": 1.03,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 134
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 1.03,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 388
+      }
+    },
+    {
+      "id": "fixed_prose_numbers",
+      "mode": "present",
+      "anchors": [
+        "6,271",
+        "684MW"
+      ],
+      "pymupdf4llm": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 0.12,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 1227
+      },
+      "docling": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 1.18,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 1386
+      },
+      "docling+pic": {
+        "score": 1.0,
+        "missing": [],
+        "seconds": 1.18,
+        "tables": 0,
+        "colN": 0,
+        "br": 0,
+        "chars": 1454
+      }
+    }
+  ],
+  "versions": {
+    "pymupdf4llm": {
+      "pymupdf4llm": "0.3.4",
+      "pymupdf": "1.27.2.2",
+      "call": "to_markdown(page_chunks=True) — Loader.py와 동일"
+    },
+    "docling": {
+      "docling": "2.146.0",
+      "docling-ibm-models": "4.0.4",
+      "options": "do_ocr=False, table=ACCURATE, cell_matching=True, CPU",
+      "warmup_seconds_excluded": 67.3
+    },
+    "docling+pic": {
+      "docling": "2.146.0",
+      "docling-ibm-models": "4.0.4",
+      "options": "do_ocr=False, table=ACCURATE, cell_matching=True, CPU",
+      "warmup_seconds_excluded": 67.3
+    }
+  }
+}
