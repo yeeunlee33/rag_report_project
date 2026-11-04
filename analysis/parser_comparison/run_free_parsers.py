@@ -3,6 +3,7 @@
   split   : final_selection.json의 페이지를 sample_pdfs/<id>.pdf로 분리 (원본 PDF는 읽기만)
   pymupdf : 프로젝트 .venv에서 실행. Loader.py와 같은 호출(to_markdown, page_chunks=True)
   docling : .venv-docling에서 실행. OCR 끔(디지털 PDF 텍스트 레이어 사용), 표 구조 ACCURATE
+  docling_acc16 / docling_fast16 : 설정 비교용. 스레드 16, 표 구조 ACCURATE / FAST
 
 출력: outputs/<parser>/<id>.md (+ docling은 .json), outputs/<parser>/timing.json
 """
@@ -57,8 +58,9 @@ def run_pymupdf():
                                  'call': 'to_markdown(page_chunks=True) — Loader.py와 동일'})
 
 
-def run_docling():
+def run_docling(mode='ACCURATE', threads=None, name='docling'):
     import importlib.metadata as m
+    from docling.datamodel.accelerator_options import AcceleratorOptions
     from docling.datamodel.base_models import InputFormat
     from docling.datamodel.pipeline_options import PdfPipelineOptions, TableFormerMode
     from docling.document_converter import DocumentConverter, PdfFormatOption
@@ -66,7 +68,9 @@ def run_docling():
     opts = PdfPipelineOptions()
     opts.do_ocr = False
     opts.do_table_structure = True
-    opts.table_structure_options.mode = TableFormerMode.ACCURATE
+    opts.table_structure_options.mode = TableFormerMode[mode]
+    if threads:
+        opts.accelerator_options = AcceleratorOptions(num_threads=threads, device='cpu')
     opts.table_structure_options.do_cell_matching = True
     conv = DocumentConverter(format_options={InputFormat.PDF: PdfFormatOption(pipeline_options=opts)})
     t0 = time.perf_counter()
@@ -76,10 +80,13 @@ def run_docling():
     def convert(p):
         doc = conv.convert(p).document
         return doc.export_to_markdown(), json.dumps(doc.export_to_dict(), ensure_ascii=False)
-    run('docling', convert, {'docling': m.version('docling'), 'docling-ibm-models': m.version('docling-ibm-models'),
-                             'options': 'do_ocr=False, table=ACCURATE, cell_matching=True, CPU',
+    run(name, convert, {'docling': m.version('docling'), 'docling-ibm-models': m.version('docling-ibm-models'),
+                        'options': f'do_ocr=False, table={mode}, cell_matching=True, CPU, threads={threads or "default"}',
                              'warmup_seconds_excluded': warmup})
 
 
 if __name__ == '__main__':
-    {'split': split, 'pymupdf': run_pymupdf, 'docling': run_docling}[sys.argv[1]]()
+    {'split': split, 'pymupdf': run_pymupdf, 'docling': run_docling,
+     # 설정 비교용: 같은 스레드 수(16)에서 ACCURATE vs FAST
+     'docling_acc16': lambda: run_docling('ACCURATE', 16, 'docling_acc16'),
+     'docling_fast16': lambda: run_docling('FAST', 16, 'docling_fast16')}[sys.argv[1]]()
