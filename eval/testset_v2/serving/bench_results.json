@@ -1,0 +1,81 @@
+{
+ "machine": {
+  "cpu": "Intel Core i5-1340P (12코어 16스레드)",
+  "ram_gb": 15.6
+ },
+ "reference_pytorch": {
+  "hit@5": {
+   "questions": 0.777,
+   "questions_para": 0.766
+  }
+ },
+ "A_onnx": {
+  "query_ms_median": 91.8,
+  "query_ms_p95": 187.6,
+  "query_ms_max": 250.9,
+  "mem_after_queries_mb": 1483,
+  "bulk_100_chunks_s": 179.2,
+  "bulk_full_est_min": 762,
+  "mem_after_bulk_mb": 4346,
+  "cos_questions_min": 1.0,
+  "cos_questions_mean": 1.0,
+  "cos_questions_para_min": 1.0,
+  "cos_questions_para_mean": 1.0,
+  "cos_chunks_min": 1.0,
+  "cos_chunks_mean": 1.0,
+  "vector_ok": true,
+  "load_s": 2.6,
+  "mem_after_load_mb": 1466,
+  "hit5": {
+   "questions": 0.777,
+   "questions_para": 0.766
+  },
+  "extra_programs": 0
+ },
+ "B_ollama": {
+  "query_ms_median": 161.1,
+  "query_ms_p95": 213.3,
+  "query_ms_max": 253.1,
+  "mem_after_queries_mb": 1280,
+  "bulk_100_chunks_s": 149.1,
+  "bulk_full_est_min": 634,
+  "mem_after_bulk_mb": 1300,
+  "cos_questions_min": 0.99999,
+  "cos_questions_mean": 0.99999,
+  "cos_questions_para_min": 0.99999,
+  "cos_questions_para_mean": 0.99999,
+  "cos_chunks_min": 0.99992,
+  "cos_chunks_mean": 0.99999,
+  "vector_ok": true,
+  "load_s": 3.3,
+  "mem_after_load_mb": 1278,
+  "hit5": {
+   "questions": 0.766,
+   "questions_para": 0.766
+  },
+  "extra_programs": 1
+ },
+ "C_server": {
+  "query_ms_median": 150.1,
+  "query_ms_p95": 204.3,
+  "query_ms_max": 241.2,
+  "mem_after_queries_mb": 3073,
+  "bulk_100_chunks_s": 168.7,
+  "bulk_full_est_min": 718,
+  "mem_after_bulk_mb": 3174,
+  "cos_questions_min": 1.0,
+  "cos_questions_mean": 1.0,
+  "cos_questions_para_min": 1.0,
+  "cos_questions_para_mean": 1.0,
+  "cos_chunks_min": 1.0,
+  "cos_chunks_mean": 1.0,
+  "vector_ok": true,
+  "load_s": 22.7,
+  "mem_after_load_mb": 3060,
+  "hit5": {
+   "questions": 0.777,
+   "questions_para": 0.766
+  },
+  "extra_programs": 1
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "chroma": {
+  "bm25_rebuild_s": 1.2,
+  "exact": {
+   "questions": {
+    "vector": 0.766,
+    "exact_convex_0.8": 0.83,
+    "exact_cand_0.8": 0.798,
+    "bm25_ours": 0.755
+   },
+   "questions_para": {
+    "vector": 0.766,
+    "exact_convex_0.8": 0.83,
+    "exact_cand_0.8": 0.787,
+    "bm25_ours": 0.638
+   }
+  },
+  "build_s": 57.8,
+  "count": 26333,
+  "disk_mb": 323,
+  "open_s": 0.0,
+  "open_mem_mb": 0,
+  "questions": {
+   "recall@10": 0.9702,
+   "recall@100": 0.9489,
+   "hit@5": {
+    "vector": 0.713,
+    "cand_0.8": 0.734
+   },
+   "vector_ms_median": 50.3
+  },
+  "questions_para": {
+   "recall@10": 0.9766,
+   "recall@100": 0.9506,
+   "hit@5": {
+    "vector": 0.723,
+    "cand_0.8": 0.745
+   }
+  },
+  "delete_s": 0.89,
+  "readd_s": 1.38,
+  "readd": {
+   "report": "260421_iM증권_금융_Financial_ Capital, Risk and Return.pdf",
+   "chunks": 748,
+   "count_after_delete": 25585,
+   "count_after_readd": 26333
+  }
+ },
+ "qdrant": {
+  "bm25_rebuild_s": 1.2,
+  "exact": {
+   "questions": {
+    "vector": 0.766,
+    "exact_convex_0.8": 0.83,
+    "exact_cand_0.8": 0.798,
+    "bm25_ours": 0.755
+   },
+   "questions_para": {
+    "vector": 0.766,
+    "exact_convex_0.8": 0.83,
+    "exact_cand_0.8": 0.787,
+    "bm25_ours": 0.638
+   }
+  },
+  "build_s": 91.1,
+  "count": 26333,
+  "disk_mb": 336,
+  "open_s": 13.0,
+  "open_mem_mb": 1360,
+  "questions": {
+   "recall@10": 0.9968,
+   "recall@100": 0.9978,
+   "hit@5": {
+    "vector": 0.777,
+    "cand_0.8": 0.798,
+    "q_sparse": 0.755,
+    "q_cand_0.8": 0.798,
+    "q_dbsf": 0.84,
+    "q_rrf": 0.83
+   },
+   "vector_ms_median": 442.5,
+   "sparse_ms_median": 1141.6,
+   "fused_ms_median": 1644.0,
+   "sparse_top10_overlap_with_ours": 0.935
+  },
+  "questions_para": {
+   "recall@10": 0.9989,
+   "recall@100": 0.9977,
+   "hit@5": {
+    "vector": 0.766,
+    "cand_0.8": 0.787,
+    "q_sparse": 0.649,
+    "q_cand_0.8": 0.787,
+    "q_dbsf": 0.809,
+    "q_rrf": 0.766
+   },
+   "sparse_top10_overlap_with_ours": 0.921
+  },
+  "delete_s": 1.82,
+  "readd_s": 2.05,
+  "readd": {
+   "report": "260421_iM증권_금융_Financial_ Capital, Risk and Return.pdf",
+   "chunks": 748,
+   "count_after_delete": 25585,
+   "count_after_readd": 26333
+  }
+ },
+ "chroma_ef100": {
+  "bm25_rebuild_s": 1.1,
+  "exact": {
+   "questions": {
+    "vector": 0.766,
+    "exact_convex_0.8": 0.83,
+    "exact_cand_0.8": 0.798,
+    "bm25_ours": 0.755
+   },
+   "questions_para": {
+    "vector": 0.766,
+    "exact_convex_0.8": 0.83,
+    "exact_cand_0.8": 0.787,
+    "bm25_ours": 0.638
+   }
+  },
+  "build_s": 52.6,
+  "count": 26333,
+  "disk_mb": 323,
+  "open_s": 0.0,
+  "open_mem_mb": 0,
+  "questions": {
+   "recall@10": 0.9745,
+   "recall@100": 0.9471,
+   "hit@5": {
+    "vector": 0.713,
+    "cand_0.8": 0.734
+   },
+   "vector_ms_median": 47.5
+  },
+  "questions_para": {
+   "recall@10": 0.9777,
+   "recall@100": 0.9491,
+   "hit@5": {
+    "vector": 0.713,
+    "cand_0.8": 0.734
+   }
+  },
+  "delete_s": 0.83,
+  "readd_s": 1.38,
+  "readd": {
+   "report": "260421_iM증권_금융_Financial_ Capital, Risk and Return.pdf",
+   "chunks": 748,
+   "count_after_delete": 25585,
+   "count_after_readd": 26333
+  }
+ },
+ "chroma_ef400": {
+  "bm25_rebuild_s": 1.1,
+  "exact": {
+   "questions": {
+    "vector": 0.766,
+    "exact_convex_0.8": 0.83,
+    "exact_cand_0.8": 0.798,
+    "bm25_ours": 0.755
+   },
+   "questions_para": {
+    "vector": 0.766,
+    "exact_convex_0.8": 0.83,
+    "exact_cand_0.8": 0.787,
+    "bm25_ours": 0.638
+   }
+  },
+  "build_s": 53.0,
+  "count": 26333,
+  "disk_mb": 323,
+  "open_s": 0.0,
+  "open_mem_mb": 0,
+  "questions": {
+   "recall@10": 0.9947,
+   "recall@100": 0.9962,
+   "hit@5": {
+    "vector": 0.766,
+    "cand_0.8": 0.787
+   },
+   "vector_ms_median": 50.1
+  },
+  "questions_para": {
+   "recall@10": 0.9936,
+   "recall@100": 0.9959,
+   "hit@5": {
+    "vector": 0.755,
+    "cand_0.8": 0.777
+   }
+  },
+  "delete_s": 0.84,
+  "readd_s": 1.32,
+  "readd": {
+   "report": "260421_iM증권_금융_Financial_ Capital, Risk and Return.pdf",
+   "chunks": 748,
+   "count_after_delete": 25585,
+   "count_after_readd": 26333
+  }
+ }
+}

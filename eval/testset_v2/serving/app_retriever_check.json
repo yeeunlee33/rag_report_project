@@ -1,0 +1,18 @@
+{
+ "questions": {
+  "hit@1": 0.628,
+  "hit@5": 0.83,
+  "hit@10": 0.904,
+  "mrr@10": 0.722,
+  "search_ms_median": 323,
+  "search_ms_p95": 431
+ },
+ "questions_para": {
+  "hit@1": 0.5,
+  "hit@5": 0.83,
+  "hit@10": 0.851,
+  "mrr@10": 0.618,
+  "search_ms_median": 320,
+  "search_ms_p95": 422
+ }
+}
