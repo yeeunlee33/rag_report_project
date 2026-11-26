@@ -19,6 +19,19 @@ from src.reranker.reranker_01_crossencoder import rerank as _default_rerank
 from .common import normalize_sector, _get_firm
 
 
+def _build_filtered(retrievers, vectorstore, pre_filtered, k, filter_arg):
+    """사전 필터링한 청크(pre_filtered) 안에서만 찾는 리트리버 두 개(ret1 자리, ret2 자리).
+    KURE 하이브리드(retriever_03_kure_hybrid)면 다시 만들지 않고 범위만 좁힌다.
+    예전 방식이면 LangChain BM25+벡터 앙상블을 그 범위로 새로 만든다."""
+    if hasattr(retrievers[0], "restrict"):
+        r = retrievers[0].restrict(pre_filtered, k=k)
+        return r, r
+    from src.retriever import retriever_01_ensemble as ret1
+    from src.retriever import retriever_02_balanced as ret2
+    return (ret1.build_retriever(vectorstore, pre_filtered, k=k, vector_filter=filter_arg),
+            ret2.build_retriever(vectorstore, pre_filtered, k=k, vector_filter=filter_arg))
+
+
 # ── Step 2: 다중 쿼리 검색 + 중복 제거 + Rerank ───────────────────────────────
 
 def _collect_chunks(
@@ -88,8 +101,7 @@ def _collect_chunks(
             else:
                 filter_arg = None
 
-            ret1_new = ret1.build_retriever(vectorstore, pre_filtered, k=k_per_query, vector_filter=filter_arg)
-            ret2_new = ret2.build_retriever(vectorstore, pre_filtered, k=k_per_query, vector_filter=filter_arg)
+            ret1_new, ret2_new = _build_filtered(retrievers, vectorstore, pre_filtered, k_per_query, filter_arg)
 
             all_candidates = []
             seen = set()
@@ -163,8 +175,7 @@ def _collect_chunks(
 
         filter_arg = conditions[0] if len(conditions) == 1 else {"$and": conditions} if conditions else None
 
-        ret1_new = ret1.build_retriever(vectorstore, pre_filtered, k=k_per_query, vector_filter=filter_arg)
-        ret2_new = ret2.build_retriever(vectorstore, pre_filtered, k=k_per_query, vector_filter=filter_arg)
+        ret1_new, ret2_new = _build_filtered(retrievers, vectorstore, pre_filtered, k_per_query, filter_arg)
 
         all_candidates = []
         seen = set()

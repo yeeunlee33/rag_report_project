@@ -66,6 +66,8 @@ logger = logging.getLogger("rag.api")
 REPORT_TIMEOUT_SEC = int(os.getenv("REPORT_TIMEOUT_SEC", "120"))  # LLM 호출 타임아웃
 SEARCH_TIMEOUT_SEC = int(os.getenv("SEARCH_TIMEOUT_SEC", "30"))   # 검색 타임아웃
 MAX_QUESTION_LEN   = int(os.getenv("MAX_QUESTION_LEN",   "500"))  # 최대 질문 길이
+# 검색 방식: "kure"(기본) = KURE(ONNX) + ChromaDB + BM25 결합, "legacy" = 예전 OpenAI 3-small + LangChain 앙상블
+SEARCH_BACKEND     = os.getenv("SEARCH_BACKEND", "kure")
 
 
 # ── 글로벌 상태 (startup에서 초기화) ─────────────────────────────────────────
@@ -112,6 +114,9 @@ def _load_pipeline() -> bool:
     실패하면 False 반환 → /health에서 503 반환.
     """
     try:
+        if SEARCH_BACKEND == "kure":
+            return _load_kure_pipeline()
+
         from langchain.schema import Document
 
         from src.processing.chunking import chunking_03_hybrid    as CHUNKING
@@ -163,6 +168,34 @@ def _load_pipeline() -> bool:
         logger.error("파이프라인 초기화 실패:\n%s", traceback.format_exc())
         _state["ready"] = False
         return False
+
+
+def _load_kure_pipeline() -> bool:
+    """KURE(ONNX) + ChromaDB + BM25 결합 검색. router·보고서 코드는 그대로 쓴다."""
+    from src.embedding   import embedding_05_kure_onnx   as EMBEDDING
+    from src.vectorstore import vectorstore_01_chroma    as VECTORSTORE
+    from src.retriever   import retriever_03_kure_hybrid as KURE
+    from src.reranker    import reranker_01_crossencoder as RERANKER
+
+    if not KURE.exists():
+        logger.warning("KURE ChromaDB 없음: %s — pipeline/ingest_kure.py build 필요, /health 503 반환", KURE.DB_PATH)
+        _state["ready"] = False
+        return False
+
+    logger.info("KURE 검색 준비 중... (ONNX 모델 + ChromaDB + BM25)")
+    retrievers, total = KURE.build_app_backend(k=40)
+    _state.update(
+        retrievers   = retrievers,
+        reranker     = RERANKER,
+        total_chunks = total,
+        db_path      = str(KURE.DB_PATH),
+        chunking     = KURE.CHUNKING_NAME,
+        embedding    = EMBEDDING.STRATEGY_NAME,
+        vectorstore  = VECTORSTORE.STRATEGY_NAME,
+        ready        = True,
+    )
+    logger.info("파이프라인 초기화 완료 — 총 %d개 청크 (%s)", total, KURE.STRATEGY_NAME)
+    return True
 
 
 # ── Lifespan (startup / shutdown) ─────────────────────────────────────────────

@@ -384,8 +384,15 @@ st.markdown("""
 
 # ── 백엔드 로드 (app.py와 동일) ───────────────────────────────────────────────
 
+# 검색 방식: "kure"(기본) = KURE(ONNX) + ChromaDB + BM25 결합 (src/retriever/retriever_03_kure_hybrid.py)
+#            "legacy"     = 예전 방식(OpenAI 3-small + ChromaDB + LangChain 앙상블)
+SEARCH_BACKEND = os.getenv("SEARCH_BACKEND", "kure")
+
+
 @st.cache_resource(show_spinner=False)
 def load_backend():
+    if SEARCH_BACKEND == "kure":
+        return _load_kure_backend()
     from src.processing.chunking import chunking_01_recursive as CHUNKING
     from src.embedding import embedding_01_openai as EMBEDDING
     from src.vectorstore import vectorstore_01_chroma as VECTORSTORE
@@ -408,6 +415,22 @@ def load_backend():
     ]
     retriever_tuple = ROUTER.build_retriever(vectorstore, all_docs, k=40)
     return retriever_tuple, ROUTER, RERANKER, EMBEDDING, VECTORSTORE, CHUNKING, len(all_docs)
+
+
+def _load_kure_backend():
+    from types import SimpleNamespace
+    from src.embedding import embedding_05_kure_onnx as EMBEDDING
+    from src.vectorstore import vectorstore_01_chroma as VECTORSTORE
+    from src.retriever import router as ROUTER
+    from src.retriever import retriever_03_kure_hybrid as KURE
+    from src.reranker import reranker_01_crossencoder as RERANKER
+
+    if not KURE.exists():
+        return None, None, None, None, None, None, 0
+    # router가 받는 (ret1, ret2, all_docs, vectorstore) 튜플. 라우터·보고서 코드는 그대로 쓴다.
+    retriever_tuple, total = KURE.build_app_backend(k=40)
+    CHUNKING = SimpleNamespace(STRATEGY_NAME=KURE.CHUNKING_NAME)
+    return retriever_tuple, ROUTER, RERANKER, EMBEDDING, VECTORSTORE, CHUNKING, total
 
 
 # ── 헬퍼 ───────────────────────────────────────────────────────────────────────
@@ -469,12 +492,13 @@ with st.sidebar:
           <div style="color:#C87B52;font-weight:700;margin-bottom:0.3rem;">● 연결됨</div>
           <div>청크 <b>{total_chunks:,}개</b></div>
           <div>청킹 <b>{CHUNKING.STRATEGY_NAME}</b></div>
+          <div>임베딩 <b>{EMBEDDING.STRATEGY_NAME}</b></div>
           <div>리트리버 <b>router</b></div>
           <div>리랭커 <b>{RERANKER.STRATEGY_NAME}</b></div>
         </div>
         """, unsafe_allow_html=True)
     else:
-        st.error("DB 없음 — ingest.py 실행 필요")
+        st.error("DB 없음 — ingest_kure.py build 실행 필요" if SEARCH_BACKEND == "kure" else "DB 없음 — ingest.py 실행 필요")
 
 
 # ── 페이지: 대시보드 ───────────────────────────────────────────────────────────
@@ -503,7 +527,7 @@ if page == "대시보드":
     stat(c1, "📦", "총 청크 수", f"{total_chunks:,}" if db_ok else "—")
     stat(c2, "🏢", "커버 증권사", "12")
     stat(c3, "🧩", "질문 유형", "7")
-    stat(c4, "⚡", "임베딩", "3-small")
+    stat(c4, "⚡", "임베딩", "KURE" if SEARCH_BACKEND == "kure" else "3-small")
 
     st.markdown("<br>", unsafe_allow_html=True)
     left, right = st.columns([3, 2], gap="large")
