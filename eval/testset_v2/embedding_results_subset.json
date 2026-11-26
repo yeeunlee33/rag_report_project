@@ -1,0 +1,524 @@
+{
+ "questions": {
+  "openai-small": {
+   "vector": {
+    "hit@1": 0.227,
+    "hit@5": 0.523,
+    "hit@10": 0.659,
+    "mrr@10": 0.353,
+    "hit@5_ci95": [
+     0.42,
+     0.625
+    ],
+    "hit@5_table": "18/37",
+    "hit@5_chart": "6/14",
+    "hit@5_prose": "22/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.5,
+    "hit@5": 0.818,
+    "hit@10": 0.909,
+    "mrr@10": 0.628,
+    "hit@5_ci95": [
+     0.739,
+     0.898
+    ],
+    "hit@5_table": "26/37",
+    "hit@5_chart": "9/14",
+    "hit@5_prose": "37/37"
+   }
+  },
+  "bge-m3": {
+   "vector": {
+    "hit@1": 0.375,
+    "hit@5": 0.727,
+    "hit@10": 0.818,
+    "mrr@10": 0.523,
+    "hit@5_ci95": [
+     0.636,
+     0.818
+    ],
+    "hit@5_table": "25/37",
+    "hit@5_chart": "8/14",
+    "hit@5_prose": "31/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.545,
+    "hit@5": 0.773,
+    "hit@10": 0.898,
+    "mrr@10": 0.659,
+    "hit@5_ci95": [
+     0.682,
+     0.852
+    ],
+    "hit@5_table": "24/37",
+    "hit@5_chart": "7/14",
+    "hit@5_prose": "37/37"
+   }
+  },
+  "kure": {
+   "vector": {
+    "hit@1": 0.42,
+    "hit@5": 0.761,
+    "hit@10": 0.841,
+    "mrr@10": 0.574,
+    "hit@5_ci95": [
+     0.67,
+     0.841
+    ],
+    "hit@5_table": "26/37",
+    "hit@5_chart": "10/14",
+    "hit@5_prose": "31/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.591,
+    "hit@5": 0.807,
+    "hit@10": 0.92,
+    "mrr@10": 0.696,
+    "hit@5_ci95": [
+     0.727,
+     0.886
+    ],
+    "hit@5_table": "26/37",
+    "hit@5_chart": "8/14",
+    "hit@5_prose": "37/37"
+   }
+  },
+  "e5": {
+   "vector": {
+    "hit@1": 0.295,
+    "hit@5": 0.727,
+    "hit@10": 0.841,
+    "mrr@10": 0.482,
+    "hit@5_ci95": [
+     0.636,
+     0.818
+    ],
+    "hit@5_table": "21/37",
+    "hit@5_chart": "9/14",
+    "hit@5_prose": "34/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.5,
+    "hit@5": 0.773,
+    "hit@10": 0.909,
+    "mrr@10": 0.618,
+    "hit@5_ci95": [
+     0.682,
+     0.852
+    ],
+    "hit@5_table": "25/37",
+    "hit@5_chart": "8/14",
+    "hit@5_prose": "35/37"
+   }
+  },
+  "openai-large": {
+   "vector": {
+    "hit@1": 0.398,
+    "hit@5": 0.682,
+    "hit@10": 0.761,
+    "mrr@10": 0.51,
+    "hit@5_ci95": [
+     0.58,
+     0.773
+    ],
+    "hit@5_table": "22/37",
+    "hit@5_chart": "10/14",
+    "hit@5_prose": "28/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.568,
+    "hit@5": 0.795,
+    "hit@10": 0.875,
+    "mrr@10": 0.659,
+    "hit@5_ci95": [
+     0.705,
+     0.875
+    ],
+    "hit@5_table": "25/37",
+    "hit@5_chart": "9/14",
+    "hit@5_prose": "36/37"
+   }
+  },
+  "upstage": {
+   "vector": {
+    "hit@1": 0.386,
+    "hit@5": 0.739,
+    "hit@10": 0.818,
+    "mrr@10": 0.522,
+    "hit@5_ci95": [
+     0.648,
+     0.83
+    ],
+    "hit@5_table": "26/37",
+    "hit@5_chart": "8/14",
+    "hit@5_prose": "31/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.477,
+    "hit@5": 0.83,
+    "hit@10": 0.909,
+    "mrr@10": 0.626,
+    "hit@5_ci95": [
+     0.75,
+     0.909
+    ],
+    "hit@5_table": "27/37",
+    "hit@5_chart": "9/14",
+    "hit@5_prose": "37/37"
+   }
+  }
+ },
+ "questions_para": {
+  "openai-small": {
+   "vector": {
+    "hit@1": 0.182,
+    "hit@5": 0.466,
+    "hit@10": 0.568,
+    "mrr@10": 0.291,
+    "hit@5_ci95": [
+     0.364,
+     0.568
+    ],
+    "hit@5_table": "17/37",
+    "hit@5_chart": "4/14",
+    "hit@5_prose": "20/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.409,
+    "hit@5": 0.67,
+    "hit@10": 0.739,
+    "mrr@10": 0.511,
+    "hit@5_ci95": [
+     0.568,
+     0.761
+    ],
+    "hit@5_table": "19/37",
+    "hit@5_chart": "5/14",
+    "hit@5_prose": "35/37"
+   }
+  },
+  "bge-m3": {
+   "vector": {
+    "hit@1": 0.386,
+    "hit@5": 0.705,
+    "hit@10": 0.773,
+    "mrr@10": 0.515,
+    "hit@5_ci95": [
+     0.602,
+     0.795
+    ],
+    "hit@5_table": "25/37",
+    "hit@5_chart": "7/14",
+    "hit@5_prose": "30/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.455,
+    "hit@5": 0.716,
+    "hit@10": 0.807,
+    "mrr@10": 0.565,
+    "hit@5_ci95": [
+     0.625,
+     0.807
+    ],
+    "hit@5_table": "21/37",
+    "hit@5_chart": "5/14",
+    "hit@5_prose": "37/37"
+   }
+  },
+  "kure": {
+   "vector": {
+    "hit@1": 0.432,
+    "hit@5": 0.773,
+    "hit@10": 0.818,
+    "mrr@10": 0.563,
+    "hit@5_ci95": [
+     0.682,
+     0.852
+    ],
+    "hit@5_table": "28/37",
+    "hit@5_chart": "8/14",
+    "hit@5_prose": "32/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.489,
+    "hit@5": 0.693,
+    "hit@10": 0.852,
+    "mrr@10": 0.593,
+    "hit@5_ci95": [
+     0.602,
+     0.784
+    ],
+    "hit@5_table": "20/37",
+    "hit@5_chart": "5/14",
+    "hit@5_prose": "36/37"
+   }
+  },
+  "e5": {
+   "vector": {
+    "hit@1": 0.341,
+    "hit@5": 0.659,
+    "hit@10": 0.761,
+    "mrr@10": 0.478,
+    "hit@5_ci95": [
+     0.557,
+     0.75
+    ],
+    "hit@5_table": "19/37",
+    "hit@5_chart": "7/14",
+    "hit@5_prose": "32/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.409,
+    "hit@5": 0.693,
+    "hit@10": 0.807,
+    "mrr@10": 0.53,
+    "hit@5_ci95": [
+     0.591,
+     0.784
+    ],
+    "hit@5_table": "21/37",
+    "hit@5_chart": "6/14",
+    "hit@5_prose": "34/37"
+   }
+  },
+  "openai-large": {
+   "vector": {
+    "hit@1": 0.33,
+    "hit@5": 0.58,
+    "hit@10": 0.682,
+    "mrr@10": 0.441,
+    "hit@5_ci95": [
+     0.477,
+     0.682
+    ],
+    "hit@5_table": "21/37",
+    "hit@5_chart": "5/14",
+    "hit@5_prose": "25/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.443,
+    "hit@5": 0.716,
+    "hit@10": 0.795,
+    "mrr@10": 0.558,
+    "hit@5_ci95": [
+     0.614,
+     0.807
+    ],
+    "hit@5_table": "22/37",
+    "hit@5_chart": "5/14",
+    "hit@5_prose": "36/37"
+   }
+  },
+  "upstage": {
+   "vector": {
+    "hit@1": 0.386,
+    "hit@5": 0.693,
+    "hit@10": 0.818,
+    "mrr@10": 0.518,
+    "hit@5_ci95": [
+     0.591,
+     0.784
+    ],
+    "hit@5_table": "24/37",
+    "hit@5_chart": "7/14",
+    "hit@5_prose": "30/37"
+   },
+   "convex_0.5": {
+    "hit@1": 0.443,
+    "hit@5": 0.75,
+    "hit@10": 0.83,
+    "mrr@10": 0.565,
+    "hit@5_ci95": [
+     0.659,
+     0.841
+    ],
+    "hit@5_table": "23/37",
+    "hit@5_chart": "6/14",
+    "hit@5_prose": "37/37"
+   }
+  }
+ },
+ "paired_hit@5_vs_openai-small": {
+  "questions vector bge-m3": {
+   "diff": 0.205,
+   "ci95": [
+    0.102,
+    0.307
+   ],
+   "only_model": 22,
+   "only_base": 4
+  },
+  "questions convex_0.5 bge-m3": {
+   "diff": -0.045,
+   "ci95": [
+    -0.102,
+    0.0
+   ],
+   "only_model": 1,
+   "only_base": 5
+  },
+  "questions vector kure": {
+   "diff": 0.239,
+   "ci95": [
+    0.148,
+    0.33
+   ],
+   "only_model": 22,
+   "only_base": 1
+  },
+  "questions convex_0.5 kure": {
+   "diff": -0.011,
+   "ci95": [
+    -0.068,
+    0.045
+   ],
+   "only_model": 3,
+   "only_base": 4
+  },
+  "questions vector e5": {
+   "diff": 0.205,
+   "ci95": [
+    0.091,
+    0.318
+   ],
+   "only_model": 24,
+   "only_base": 6
+  },
+  "questions convex_0.5 e5": {
+   "diff": -0.045,
+   "ci95": [
+    -0.114,
+    0.011
+   ],
+   "only_model": 2,
+   "only_base": 6
+  },
+  "questions vector openai-large": {
+   "diff": 0.159,
+   "ci95": [
+    0.057,
+    0.261
+   ],
+   "only_model": 18,
+   "only_base": 4
+  },
+  "questions convex_0.5 openai-large": {
+   "diff": -0.023,
+   "ci95": [
+    -0.091,
+    0.034
+   ],
+   "only_model": 3,
+   "only_base": 5
+  },
+  "questions vector upstage": {
+   "diff": 0.216,
+   "ci95": [
+    0.125,
+    0.318
+   ],
+   "only_model": 21,
+   "only_base": 2
+  },
+  "questions convex_0.5 upstage": {
+   "diff": 0.011,
+   "ci95": [
+    -0.023,
+    0.057
+   ],
+   "only_model": 2,
+   "only_base": 1
+  },
+  "questions_para vector bge-m3": {
+   "diff": 0.239,
+   "ci95": [
+    0.125,
+    0.352
+   ],
+   "only_model": 27,
+   "only_base": 6
+  },
+  "questions_para convex_0.5 bge-m3": {
+   "diff": 0.045,
+   "ci95": [
+    0.0,
+    0.102
+   ],
+   "only_model": 5,
+   "only_base": 1
+  },
+  "questions_para vector kure": {
+   "diff": 0.307,
+   "ci95": [
+    0.182,
+    0.42
+   ],
+   "only_model": 32,
+   "only_base": 5
+  },
+  "questions_para convex_0.5 kure": {
+   "diff": 0.023,
+   "ci95": [
+    -0.034,
+    0.08
+   ],
+   "only_model": 4,
+   "only_base": 2
+  },
+  "questions_para vector e5": {
+   "diff": 0.193,
+   "ci95": [
+    0.08,
+    0.307
+   ],
+   "only_model": 24,
+   "only_base": 7
+  },
+  "questions_para convex_0.5 e5": {
+   "diff": 0.023,
+   "ci95": [
+    -0.034,
+    0.08
+   ],
+   "only_model": 4,
+   "only_base": 2
+  },
+  "questions_para vector openai-large": {
+   "diff": 0.114,
+   "ci95": [
+    -0.011,
+    0.239
+   ],
+   "only_model": 21,
+   "only_base": 11
+  },
+  "questions_para convex_0.5 openai-large": {
+   "diff": 0.045,
+   "ci95": [
+    0.011,
+    0.091
+   ],
+   "only_model": 4,
+   "only_base": 0
+  },
+  "questions_para vector upstage": {
+   "diff": 0.227,
+   "ci95": [
+    0.114,
+    0.341
+   ],
+   "only_model": 25,
+   "only_base": 5
+  },
+  "questions_para convex_0.5 upstage": {
+   "diff": 0.08,
+   "ci95": [
+    0.034,
+    0.136
+   ],
+   "only_model": 7,
+   "only_base": 0
+  }
+ }
+}
